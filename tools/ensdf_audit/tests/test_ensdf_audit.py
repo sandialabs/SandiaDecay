@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 
 import collections
 import tempfile
+import xml.etree.ElementTree as ET
 
 from ensdfaudit import ensdf, scheme, coinc, fetch, g4, placement, sdxml, xmledit, zipindex  # noqa: E402
 import coinc_plan  # noqa: E402
@@ -186,6 +187,7 @@ TOY_XML = """<?xml version="1.0"?>
 		</gamma>
 		<gamma energy="150.0" intensity="0.05">
 			<coincidentGamma id="0" intensity="0.2"/>
+			<coincidentGamma id="1" intensity="1.5"/>
 		</gamma>
 	</transition>
 </document>"""
@@ -216,19 +218,37 @@ class CoincPlan(unittest.TestCase):
     links = lambda e, i: {c['id']: float(c['intensity']) for c in g[(e, i)].coinc}
     # 300 -> 100: the 100 keV level emits a photon half the time (alpha = 1).
     self.assertEqual(links('200.0', 0.3), {'0': 0.5})
-    # 500 -> 300: the 300 keV level goes 3:1 to 200 vs 300 keV; the dangling id 7 is kept.
+    # 500 -> 300: the 300 keV level goes 3:1 to 200 vs 300 keV; the link to id 7 (no product) is dropped.
     top = links('200.0', 0.2)
     self.assertAlmostEqual(top['0'], 0.375, places=6)
     self.assertAlmostEqual(top['1'], 0.75, places=6)
     self.assertAlmostEqual(top['2'], 0.25, places=6)
-    self.assertEqual(top['7'], 0.5)
-    # A line ENSDF does not place keeps its list.
+    self.assertNotIn('7', top)
+    # A line ENSDF does not place keeps its list, less a link above 1.
     self.assertEqual(links('150.0', 0.05), {'0': 0.2})
     # Nothing references the top line, so it needs no id; regenerating again changes nothing.
     ops2 = []
     coinc_plan.plan_transition(sdxml.Library(out).transitions[0], scheme.Scheme(ensdf.Dataset(TOY, 'toy'), 100),
                                None, ops2, [], collections.Counter())
     self.assertEqual(ops2, [])
+
+  def test_impossible_link_is_recomputed_from_the_level_scheme(self):
+    # 150 keV is not in the ENSDF dataset, so its links are kept, but 1.5 is not a probability.  The
+    # enricher placed it into the 300 keV level (G4 index 2), which emits 200 keV (0.3) and 300 keV (0.1).
+    xml = TOY_XML.replace('<gamma energy="200.0" id="1" intensity="0.3"/>',
+                          '<gamma energy="200.0" id="1" intensity="0.3" fl="2" tl="1"/>').replace(
+      '<gamma energy="300.0" id="2" intensity="0.1"/>', '<gamma energy="300.0" id="2" intensity="0.1" fl="2" tl="0"/>').replace(
+      '<gamma energy="150.0" intensity="0.05">', '<gamma energy="150.0" intensity="0.05" fl="4" tl="2">')
+    with open(self.xml, 'w') as f:
+      f.write(xml)
+    tr = sdxml.Library(self.xml).transitions[0]
+    ops = []
+    coinc_plan.plan_transition(tr, scheme.Scheme(ensdf.Dataset(TOY, 'toy'), 100), None, ops, [],
+                               collections.Counter())
+    links = [o for o in ops if o['op'] == 'replace_coinc_list' and o['energy'] == '150.0'][0]['links']
+    self.assertEqual(links[0], ['0', '0.2'])                 # kept as it was
+    self.assertEqual(links[1][0], '1')
+    self.assertAlmostEqual(float(links[1][1]), 0.75, places=6)
 
   def test_split_transition_uses_one_intensity_scale(self):
     # The transition carries half the decay mode, so its intensities are twice the per-mode ones; the
@@ -308,6 +328,28 @@ class RemoveTransition(unittest.TestCase):
       lib = sdxml.Library(path)
       self.assertEqual(len(lib.transitions), 1)
       self.assertEqual(len(lib.transitions[0].products), 2)
+
+
+class XmleditChildren(unittest.TestCase):
+  def test_self_closing_gamma_gets_one_closing_tag_and_no_nesting(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = os.path.join(tmp, 'x.xml')
+      with open(path, 'w') as f:
+        f.write(TOY_XML)
+      tr = ['Par100', 'Toy100', 'b-']
+      ed = xmledit.Editor(path)
+      ed.apply({'ops': [
+        {'op': 'set_coinc', 'tr': tr, 'energy': '200.0', 'id': '1', 'id_of': {'id': '0'}, 'old': None, 'new': '0.5'},
+        {'op': 'set_coinc', 'tr': tr, 'energy': '200.0', 'id': '1', 'id_of': {'id': '2'}, 'old': None, 'new': '0.1'},
+        {'op': 'add_gamma', 'tr': tr, 'energy': '250.0', 'intensity': '0.01'}]})
+      ed.write(path)
+      ET.parse(path)                                  # well formed
+      gs = sdxml.Library(path).transitions[0].gammas
+      self.assertEqual([g.a['energy'] for g in gs], ['100.0', '200.0', '250.0', '300.0', '200.0', '150.0'])
+      self.assertEqual([c['id'] for c in gs[1].coinc], ['0', '2'])
+      with self.assertRaises(xmledit.EditError):     # a link to an id that names no gamma
+        xmledit.Editor(path).apply({'ops': [{'op': 'replace_coinc_list', 'tr': tr, 'energy': '300.0',
+                                             'links': [['42', '0.5']]}]})
 
 
 class ZipIndex(unittest.TestCase):

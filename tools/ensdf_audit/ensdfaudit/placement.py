@@ -83,6 +83,13 @@ def g4_edges(g4levels):
   return out
 
 
+def ensdf_pure_e0(p):
+  """True for an ENSDF line that is a pure E0 transition (multipolarity E0, no photon intensity): it emits
+  no photon, only conversion electrons (and pairs)."""
+  mult = re.sub(r'[\[\]()\s]', '', (p.g.mult or '').upper())
+  return mult == 'E0' and not (p.g.ri.val and p.g.ri.val > 0)
+
+
 def _ensdf_jpi(lv):
   """(J, parity) for a firm single ENSDF assignment such as '3/2-' or '0+'; None if tentative, multiple
   or absent."""
@@ -182,12 +189,14 @@ def consistent_edges(p, energy, cands, g4levels):
     # (Sn-104 148.1 keV feeds In-104's 93.48 keV isomer, not the 93.22 keV level).
     near = min(abs(g4levels[g].energy - p.ef) for g in cf)
     cf = {g: w for g, w in cf.items() if abs(g4levels[g].energy - p.ef) <= near + 0.1}
-  e0_ok = 'E0' in (p.g.mult or '').upper()     # only an ENSDF E0 line may sit on a photon-free edge
+  e0_ok = ensdf_pure_e0(p)      # only a pure ENSDF E0 line may sit on a photon-free edge
   out = []
   for a, wa in ci.items():
     for (fi, eg, ri, mult, mix, icc) in g4levels[a].gammas:
       if fi in cf and (e0_ok or not g4_is_e0(eg, mult, icc)) and abs(eg - energy) <= edge_tol(energy):
         conflict = _jpi_conflict(p.lvl_i, g4levels[a]) or _jpi_conflict(p.lvl_f, g4levels[fi])
+        # A pure E0 line prefers GEANT4's photon-free edge.
+        conflict = conflict or (e0_ok and not g4_is_e0(eg, mult, icc))
         out.append((conflict, -(wa * cf[fi]), abs(eg - (p.energy if p.energy is not None else energy)),
                     a, fi, eg))
   # An edge whose level spin/parity contradicts a firm ENSDF assignment is dropped when another edge

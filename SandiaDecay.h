@@ -1109,7 +1109,7 @@ namespace SandiaDecay
   struct CoincidenceData
   {
     unsigned short int first;  ///< index of the partner product within Transition::products
-    float second;              ///< coincidence fraction P(partner detected | this detected)
+    float second;              ///< coincidence fraction P(partner emitted | this emitted)
     float a2;                  ///< angular-correlation P2 coefficient (0 => isotropic)
     float a4;                  ///< angular-correlation P4 coefficient (0 => isotropic)
 

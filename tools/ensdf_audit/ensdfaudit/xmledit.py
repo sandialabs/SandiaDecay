@@ -68,6 +68,7 @@ class Editor:
     self.inserts = {}     # line index -> [new lines to insert BEFORE it]
     self.deletes = set()
     self.once = set()     # (gamma line, op) for ops that may touch a gamma only once per plan
+    self.opened = {}      # line of a self-closing gamma given children -> (closing tag, [child lines])
     self.log = []
 
   def _tr(self, key, occurrence=None):
@@ -100,6 +101,24 @@ class Editor:
   def _check(self, cond, msg):
     if not cond:
       raise EditError(msg)
+
+  def _append_children(self, g, new):
+    """Add child lines to gamma g.  A self-closing gamma is opened once; its children and closing tag are
+    written right after its own line, so nothing another op inserts before the next record ends up
+    inside it."""
+    if g.end_line != g.line:
+      self.inserts.setdefault(g.end_line, []).extend(new)
+      return
+    if g.line not in self.opened:
+      indent = re.match(r'^(\s*)', self.lines[g.line]).group(1)
+      self.lines[g.line] = re.sub(r'\s*/>\s*$', '>', self.lines[g.line])
+      self.opened[g.line] = (indent + '</gamma>', [])
+    self.opened[g.line][1].extend(new)
+
+  def _partner_ok(self, tr, pid):
+    """A link id must name a gamma of the transition (or one an earlier set_id gave), not a removed one."""
+    ids = {p.id for p in tr.gammas if p.id is not None} | getattr(tr, '_new_ids', set())
+    return pid in ids and pid not in getattr(tr, '_removed_ids', set())
 
   def _once(self, g, op):
     """Fail if this op already touched gamma g in this plan (its checks saw the original file)."""
@@ -140,9 +159,11 @@ class Editor:
     tr = self._tr(op['tr'], op.get('tr_occurrence'))
     g = self._gamma(tr, op)
     self._check(g.a.get('intensity') == op['old'], 'remove_gamma: intensity mismatch')
-    self._check(not any(l == g.line for l, _ in self.once)
+    self._check(not any(l == g.line for l, _ in self.once) and g.line not in self.opened
                 and not any(i in self.inserts for i in range(g.line, g.end_line + 1)),
                 'remove_gamma %s %s: an earlier op of this plan edited it' % (tr, op['energy']))
+    if g.id is not None:
+      tr._removed_ids = getattr(tr, '_removed_ids', set()) | {g.id}
     refs = [h for h in tr.gammas for c in h.coinc if g.id is not None and c['id'] == g.id]
     self._check(not refs or op.get('remove_incoming'),
                 'remove_gamma %s %s: referenced by %d coincidence links (set remove_incoming)' % (
@@ -196,6 +217,8 @@ class Editor:
       attrs += ' id="%s"' % op['id']
     attrs += ' intensity="%s"' % op['intensity']
     links = op.get('links') or []
+    for pid, _ in links:
+      self._check(self._partner_ok(tr, pid), 'add_gamma %s: link id %s names no gamma' % (op['energy'], pid))
     indent = re.match(r'^(\s*)', self.lines[tr.gammas[0].line]).group(1) if tr.gammas else '\t\t'
     if links:
       new = [indent + '<gamma %s>' % attrs]
@@ -218,16 +241,13 @@ class Editor:
     target = op['id_of']
     tid = target['id'] if target.get('id') else self._gamma(tr, target).id
     self._check(tid is not None, 'set_coinc: partner has no id')
+    self._check(op.get('new') is None or self._partner_ok(tr, tid),
+                'set_coinc %s: partner id %s names no gamma' % (op['energy'], tid))
     k = [i for i, c in enumerate(g.coinc) if c['id'] == tid]
     if op.get('old') is None:
       self._check(not k, 'set_coinc: link %s->%s already exists' % (op['energy'], tid))
       indent = re.match(r'^(\s*)', self.lines[g.line]).group(1) + '\t'
-      newl = indent + '<coincidentGamma id="%s" intensity="%s"/>' % (tid, op['new'])
-      if g.end_line == g.line:   # self-closing gamma: open it
-        self.lines[g.line] = re.sub(r'\s*/>\s*$', '>', self.lines[g.line])
-        self.inserts.setdefault(g.line + 1, []).extend([newl, re.match(r'^(\s*)', self.lines[g.line]).group(1) + '</gamma>'])
-      else:
-        self.inserts.setdefault(g.end_line, []).append(newl)
+      self._append_children(g, [indent + '<coincidentGamma id="%s" intensity="%s"/>' % (tid, op['new'])])
       return
     self._check(len(k) == 1, 'set_coinc %s: %d links to id %s' % (op['energy'], len(k), tid))
     self._check(g.coinc[k[0]]['intensity'] == op['old'],
@@ -254,20 +274,21 @@ class Editor:
       have = [[c['id'], c['intensity']] for c in g.coinc]
       self._check(have == [list(x) for x in op['old']], 'replace_coinc_list %s %s: current list differs from "old"' % (
         tr, op['energy']))
+    for pid, _ in op['links']:
+      self._check(self._partner_ok(tr, pid), 'replace_coinc_list %s %s: link id %s names no gamma' % (
+        tr, op['energy'], pid))
     for k in range(len(g.coinc)):
       self.deletes.add(self._coinc_line(g, k))
     indent = re.match(r'^(\s*)', self.lines[g.line]).group(1)
     newl = [indent + '\t<coincidentGamma id="%s" intensity="%s"/>' % (i, p) for i, p in op['links']]
     if not newl:
       if g.end_line != g.line:
+        self._check(g.end_line not in self.inserts, 'replace_coinc_list %s %s: an earlier op added children' % (
+          tr, op['energy']))
         self.lines[g.line] = re.sub(r'>\s*$', '/>', self.lines[g.line])
         self.deletes.add(g.end_line)
       return
-    if g.end_line == g.line:
-      self.lines[g.line] = re.sub(r'\s*/>\s*$', '>', self.lines[g.line])
-      self.inserts.setdefault(g.line + 1, []).extend(newl + [indent + '</gamma>'])
-    else:
-      self.inserts.setdefault(g.end_line, []).extend(newl)
+    self._append_children(g, newl)
 
   def op_set_id(self, op):
     """Give an id-less gamma the id `new`, which no product of the transition may use or reference
@@ -432,6 +453,10 @@ class Editor:
       out.extend(self.inserts.get(i, []))
       if i not in self.deletes:
         out.append(ln)
+        if i in self.opened:
+          closing, children = self.opened[i]
+          out.extend(children)
+          out.append(closing)
     out.extend(self.inserts.get(len(self.lines), []))
     return '\n'.join(out)
 

@@ -68,7 +68,11 @@ the library lacks keep ENSDF's flux, so the library's are scaled by branch ratio
 differ where SandiaDecay splits a mode by child isomer: Cs-136 -> Ba-136m 166.6 -> 176.6 keV is 0.143,
 not 0.58).  A link is only
 recomputed when ENSDF places both gammas (not uncertain, ambiguous or E0); every other link, and the whole list of a
-gamma ENSDF does not place, keeps its current value.  The new lists carry no `a2`/`a4`, so run
+gamma ENSDF does not place, keeps its current value, unless it is broken, in every transition, with or without
+a dataset: a partner id that names no product, or a link to or from a verified E0 record (no photon), is
+dropped; a value above 1 is recomputed from the enricher's level scheme (fl/tl, library intensities,
+conversion coefficients; Ir-186 146.2 -> 137.2 keV was 74, now 0.34), or dropped when the two gammas are not
+both placed in one cascade.  The new lists carry no `a2`/`a4`, so run
 `enrich_cascade_data` on the result.  Running it again on its own output gives an empty plan.
 
 The 2019 lists it replaced were often off, mostly through conversion: Th-228 131.6 -> 84.4 keV was
@@ -81,14 +85,17 @@ Eu-152 1408 -> 121.8 keV 0.17 vs 0.46; Am-241 43.4 -> 59.5 keV 3.6e-6 vs 0.36.  
 A plan is a JSON list of operations:
 - on gammas: `set_intensity`, `set_energy`, `set_attr`, `add_gamma`, `remove_gamma`;
 - on coincidences: `set_coinc`, `replace_coinc_list`, `drop_dangling_coinc`, `set_id` (give an id-less gamma
-  an id that no product uses or references);
+  an id that no product uses or references).  Link ids must name a gamma of the transition;
 - on the products of one kind (e.g. all betas): `replace_products`, asserting the current list exactly;
 - on transitions: `remove_transition` (one of several with the same parent, child and mode; it must be
   covered by another copy, or its products asserted).  Any op takes `tr_occurrence` to pick one of them;
 - on x-rays: `scale_xrays`, `set_xray_pattern`;
 - comments: `add_transition_comment`.
 
-Each operation names its transition and record, asserts the value it replaces, and carries a `why`.  An
+Each operation names its transition and record, asserts the value it replaces, and carries a `why`.  Every
+check runs against the file as parsed, so a plan may not touch a record an earlier op removed, nor apply
+`set_id`, `replace_coinc_list` or `set_intensity` twice to one gamma.  Children added to a self-closing gamma
+are written with it, so later inserts cannot end up inside it.  An
 `expect` dict of attribute values (e.g. the enriched `fl`/`tl`) pins which of several same-energy records an
 operation touches.  After applying a
 plan:

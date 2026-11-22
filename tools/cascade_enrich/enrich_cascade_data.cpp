@@ -544,7 +544,11 @@ const char* const kHeaderDoc =
 "                   following Eu-152 beta-minus decay (NDS 111, 2013), U-234\n"
 "                   810.0 keV [E0] following Pa-234 beta-minus decay (NDS 207,\n"
 "                   2026) and Th-230 634.9 keV [E0] following U-234 alpha\n"
-"                   decay (NDS 197, 2024).\n"
+"                   decay (NDS 197, 2024). It is also set where the ENSDF decay\n"
+"                   dataset (NNDC distribution of 5-Nov-2026) lists the line as a\n"
+"                   pure E0 transition with no photon intensity and it sits on\n"
+"                   GEANT4's photon-free E0 edge; its intensity is then the\n"
+"                   transition intensity, and no photon is emitted.\n"
 "   fl, tl          \"from level\" and \"to level\": indices of the nuclear levels\n"
 "                   (in the GEANT4 progeny level scheme) that this gamma\n"
 "                   connects. Together they give the cascade topology, i.e. which\n"
@@ -837,22 +841,25 @@ void check_sign_table_rows(const MixingSignTable& t,
     if (sit == schemes.end() || !sit->second.loaded)
       continue;
     const G4LevelScheme& s = sit->second;
-    auto has_edge = [&s](double level_keV, double gamma_keV) {
+    // A delta row only acts on a transition with a nonzero GEANT4 delta
+    // (resolve_mixing_sign returns early otherwise).
+    auto has_edge = [&s](double level_keV, double gamma_keV, bool mixed) {
       for (const G4Transition& tr : s.transitions) {
         const G4Level* l = s.level(tr.from_level);
-        if (l && same_edge(l->excitation_keV, tr.gamma_keV, level_keV, gamma_keV))
+        if (l && same_edge(l->excitation_keV, tr.gamma_keV, level_keV, gamma_keV) &&
+            (!mixed || tr.mixing_delta != 0.0))
           return true;
       }
       return false;
     };
     for (const MixingSignTable::Delta& d : za.second.deltas)
-      if (!has_edge(d.level_keV, d.gamma_keV))
+      if (!has_edge(d.level_keV, d.gamma_keV, true))
         throw std::runtime_error("Mixing-ratio sign table row (Z=" + std::to_string(s.Z) +
                                  ", A=" + std::to_string(s.A) + ", " +
                                  std::to_string(d.gamma_keV) +
-                                 " keV) matches no GEANT4 transition");
+                                 " keV) matches no mixed GEANT4 transition");
     for (const MixingSignTable::Pair& p : za.second.pairs)
-      if (!has_edge(p.level_keV, p.gamma_keV))
+      if (!has_edge(p.level_keV, p.gamma_keV, false))
         throw std::runtime_error("Mixing-ratio sign table pair (Z=" + std::to_string(s.Z) +
                                  ", A=" + std::to_string(s.A) + ", " +
                                  std::to_string(p.gamma_keV) +
@@ -877,6 +884,7 @@ struct PlacementTable {
     int occurrence = 0;
     std::string intensity;
     bool reject = false;
+    bool e0 = false;        // a pure-E0 line (an `e0` row): mark it e0Verified
     std::vector<Edge> edges;
     bool used = false;
   };
@@ -903,13 +911,14 @@ PlacementTable load_placement_table(const std::string& path) {
     std::istringstream is(line);
     for (std::string s; std::getline(is, s, '\t');)
       f.push_back(s);
-    if (f.size() < 9 || (f[0] != "select" && f[0] != "reject"))
+    if (f.size() < 9 || (f[0] != "select" && f[0] != "reject" && f[0] != "e0"))
       throw std::runtime_error("Malformed ENSDF placement table line: " + line);
     PlacementTable::Row row;
     row.energy = f[5];
     row.occurrence = std::atoi(f[6].c_str());
     row.intensity = f[7];
     row.reject = (f[0] == "reject");
+    row.e0 = (f[0] == "e0");
     if (!row.reject) {
       std::istringstream es(f[8]);
       for (std::string e; std::getline(es, e, ',');) {
@@ -938,15 +947,21 @@ PlacementTable load_placement_table(const std::string& path) {
 }
 
 // The GEANT4 transition a table edge names; fails closed if GEANT4 has none (the
-// table was written from other data).
+// table was written from other data). GEANT4 sometimes lists one edge twice, as a
+// pure and as a mixed multipole (Ne-22 3181.66 keV, Cd-108 2415.55 keV); the copy
+// with the mixing ratio is taken, so its multipolarity and sign-table row apply.
 int placement_edge_index(const G4LevelScheme& s, const PlacementTable::Edge& e,
                          const std::string& where) {
+  int found = -1;
   for (std::size_t t = 0; t < s.transitions.size(); ++t) {
     const G4Transition& g = s.transitions[t];
     if (g.from_level == e.from_level && g.to_level == e.to_level &&
-        std::fabs(g.gamma_keV - e.gamma_keV) < kTableEnergyTol)
-      return static_cast<int>(t);
+        std::fabs(g.gamma_keV - e.gamma_keV) < kTableEnergyTol &&
+        (found < 0 || (s.transitions[found].mixing_delta == 0.0 && g.mixing_delta != 0.0)))
+      found = static_cast<int>(t);
   }
+  if (found >= 0)
+    return found;
   throw std::runtime_error("ENSDF placement table edge " + std::to_string(e.from_level) +
                            "->" + std::to_string(e.to_level) + " (" + where +
                            ") is not a GEANT4 transition; regenerate the table");
@@ -1126,7 +1141,7 @@ int main(int argc, char** argv) {
          n_u238_alpha_feed_fixed = 0, n_u238_parent_branch = 0,
          n_level_feed_transitions = 0, n_level_feed_records = 0,
          n_level_feed_omitted = 0,
-         n_ensdf_rows = 0, n_ensdf_confirmed = 0, n_ensdf_changed = 0,
+         n_ensdf_rows = 0, n_ensdf_confirmed = 0, n_ensdf_changed = 0, n_e0_ensdf = 0,
          n_ensdf_added = 0, n_ensdf_vetoed = 0, n_ensdf_collision = 0;
     std::map<std::string, long> level_feed_omit_reasons;
     std::map<std::string, int> same_key_seen;   // <transition>s per parent/child/mode so far
@@ -1451,6 +1466,7 @@ int main(int argc, char** argv) {
       std::vector<int> pick(ng, -1);
       std::vector<PickWhy> pick_why(ng, PickWhy::Matcher);
       std::vector<char> by_ensdf(ng, 0);
+      std::vector<char> ensdf_e0(ng, 0);
       std::vector<std::vector<int>> ensdf_edges(ng);
       {
         const auto rows_it = placement_table.by_transition.find(placement_key);
@@ -1481,6 +1497,7 @@ int main(int argc, char** argv) {
             continue;
           ++n_ensdf_rows;
           by_ensdf[i] = 1;
+          ensdf_e0[i] = row->e0;
           if (row->reject) {
             if (pick[i] >= 0) ++n_ensdf_vetoed;
             pick[i] = -1;
@@ -1491,15 +1508,16 @@ int main(int argc, char** argv) {
           const std::string where = std::string(pa->value()) + " " + etext + " keV";
           for (const PlacementTable::Edge& e : row->edges)
             ensdf_edges[i].push_back(placement_edge_index(scheme, e, where));
-          bool confirmed = false;
+          int confirmed = -1;     // the table's edge between the matcher's two levels
           if (pick[i] >= 0) {
             const G4Transition& m = scheme.transitions[pick[i]];
             for (int t : ensdf_edges[i])
-              confirmed = confirmed ||
-                  (scheme.transitions[t].from_level == m.from_level &&
-                   scheme.transitions[t].to_level == m.to_level);
+              if (confirmed < 0 && scheme.transitions[t].from_level == m.from_level &&
+                  scheme.transitions[t].to_level == m.to_level)
+                confirmed = t;
           }
-          if (confirmed) {
+          if (confirmed >= 0) {
+            pick[i] = confirmed;  // the same levels; the table's copy if GEANT4 lists two
             ++n_ensdf_confirmed;
           } else {
             ++(pick[i] >= 0 ? n_ensdf_changed : n_ensdf_added);
@@ -1552,6 +1570,23 @@ int main(int argc, char** argv) {
         for (const auto& own : owners())
           if (own.second.size() > 1)
             for (std::size_t i : own.second) drop(i);
+
+        // GEANT4 sometimes lists one edge twice, as a pure and as a mixed multipole
+        // (Ne-22 3181.66 keV); take the copy with the mixing ratio when it is free.
+        const std::map<int, std::vector<std::size_t>> taken = owners();
+        for (std::size_t i = 0; i < ng; ++i) {
+          if (pick[i] < 0 || scheme.transitions[pick[i]].mixing_delta != 0.0) continue;
+          const G4Transition& p0 = scheme.transitions[pick[i]];
+          for (std::size_t t = 0; t < scheme.transitions.size(); ++t) {
+            const G4Transition& q = scheme.transitions[t];
+            if (q.from_level == p0.from_level && q.to_level == p0.to_level &&
+                q.mixing_delta != 0.0 && std::fabs(q.gamma_keV - p0.gamma_keV) < kTableEnergyTol &&
+                !taken.count(static_cast<int>(t))) {
+              pick[i] = static_cast<int>(t);
+              break;
+            }
+          }
+        }
       }
 
       std::vector<int> from_lvl(ng, -1), to_lvl(ng, -1);
@@ -1648,9 +1683,10 @@ int main(int argc, char** argv) {
             set_attr(doc, gs[i].node, "delta", gtr[i]->mixing_delta);
           ++n_mult;
         }
-        // Unlike `mult`, this flag is authoritative provenance. It comes only
-        // from the reviewed primary-evaluation table above and is attached after
-        // an accepted structure match has confirmed the expected level topology.
+        // Unlike `mult`, this flag is authoritative provenance. It comes from the
+        // reviewed primary-evaluation table above, or from an ENSDF decay-dataset
+        // placement of a pure E0 line on GEANT4's E0 edge (an `e0` table row), and
+        // is attached once the level topology is confirmed.
         if (e0_override) {
           set_attr_int(doc, gs[i].node, "e0Verified", 1);
           ++n_e0_verified;
@@ -1658,6 +1694,15 @@ int main(int argc, char** argv) {
           if (eu152_gd_branch) ++n_eu152_e0_verified;
           if (pa234_u234_branch) ++n_pa234_e0_verified;
           if (u234_th230_branch) ++n_u234_e0_verified;
+        } else if (ensdf_e0[i] && by_ensdf[i]) {
+          // ENSDF lists it as a pure E0 transition (no photon); the table only
+          // offers GEANT4's photon-free edges for it, so the edge must be one.
+          if (!(gtr[i]->alpha_total >= 1.0e4))
+            throw std::runtime_error("ENSDF placement e0 row (" + placement_key +
+                                     ") landed on a GEANT4 edge without the E0 sentinel");
+          set_attr_int(doc, gs[i].node, "e0Verified", 1);
+          ++n_e0_verified;
+          ++n_e0_ensdf;
         }
         // Level-scheme topology (G4 level indices) for the level-path cascade
         // realization: which progeny levels this gamma connects.
@@ -2477,8 +2522,8 @@ int main(int argc, char** argv) {
                 "ordinal-fallback=%ld no-match=%ld; nonordinal blocks=%ld\n",
                 n_sel_ground, n_sel_mass, n_sel_half, n_sel_drift, n_sel_ordinal,
                 n_sel_none, n_sel_nonordinal);
-    std::printf("  gammas with multipolarity written: %ld; verified E0: %ld\n",
-                n_mult, n_e0_verified);
+    std::printf("  gammas with multipolarity written: %ld; verified E0: %ld (%ld from ENSDF "
+                "pure-E0 placements)\n", n_mult, n_e0_verified, n_e0_ensdf);
     std::printf("  reviewed gamma-intensity corrections: %ld\n", n_intensity_fixed);
     std::printf("  reviewed Eu152 product-intensity conversions: %ld\n",
                 n_eu152_weak_converted);
