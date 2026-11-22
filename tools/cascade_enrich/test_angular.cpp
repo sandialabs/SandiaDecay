@@ -65,6 +65,72 @@ int main() {
     check_close(c.a4, 0.0, 1e-9, "0(E1)1(E1)0 a4 = 0");
   }
 
+  // --- Mixed first transition: Krane-Steffen sign (-2*delta1 cross term) ---
+  // Literature a2/a4 computed from ENSDF (Krane-Steffen) mixing ratios, as
+  // tabulated by J.K. Smith et al., NIM A 922, 47 (2019), Table 2. With the
+  // second-transition sign (+2*delta1) Zn-66 2+2+0 would give a2 = -0.31.
+  {
+    // Zn-66 2751.8 keV, 1+ -(M1+E2, d=-0.12)-> 2+ -(E2)-> 0+: a2=-0.112, a4=-0.0108.
+    AngularCorrCoeffs c = angular_correlation(2, 1, 2, -0.12, 4, 2, 2, 0.0, 0);
+    check_close(c.a2, -0.112, 0.001, "Zn-66 1+2+0 (d1=-0.12) a2");
+    check_close(c.a4, -0.0108, 0.0002, "Zn-66 1+2+0 (d1=-0.12) a4");
+    // Zn-66 833.5 keV, 2+ -(M1+E2, d=-1.6)-> 2+ -(E2)-> 0+: a2=+0.34, a4=+0.23.
+    c = angular_correlation(4, 1, 2, -1.6, 4, 2, 2, 0.0, 0);
+    check_close(c.a2, 0.34, 0.005, "Zn-66 2+2+0 (d1=-1.6) a2");
+    check_close(c.a4, 0.23, 0.005, "Zn-66 2+2+0 (d1=-1.6) a4");
+    // Gd-152 778.9 keV, 3- -(E1+M2, d=+0.003)-> 2+ -(E2)-> 0+: a2=-0.0691.
+    c = angular_correlation(6, 1, 2, 0.003, 4, 2, 2, 0.0, 0);
+    check_close(c.a2, -0.0691, 0.0002, "Gd-152 3-2+0 (d1=+0.003) a2");
+    // Co-60 with ENSDF's 1173 keV E2(+M3) d=-0.0025: a2=0.1005, a4=0.0094.
+    c = angular_correlation(8, 2, 3, -0.0025, 4, 2, 2, 0.0, 0);
+    check_close(c.a2, 0.1005, 0.0002, "Co-60 E2(+M3) d1=-0.0025 a2");
+    check_close(c.a4, 0.0094, 0.0001, "Co-60 E2(+M3) d1=-0.0025 a4");
+  }
+
+  // --- Mixed second transition: Ba-133 356 -> 81 keV, 1/2+ -(E2)-> 5/2+ -(M1+E2)-> 7/2+.
+  // With d(81) = -0.151 (gamma-gamma, ENSDF) a2 = +0.036; measured +0.033(2) to
+  // +0.042(5). An unsigned d = +0.158 would give a2 = -0.19.
+  {
+    AngularCorrCoeffs c = angular_correlation(1, 2, 2, 0.0, 5, 1, 2, -0.151, 7);
+    check_close(c.a2, 0.036, 0.001, "Ba-133 356-81 (d2=-0.151) a2");
+    check_close(c.a4, -0.0016, 0.0002, "Ba-133 356-81 (d2=-0.151) a4");
+  }
+
+  // --- GEANT4 multipolarity code + delta -> correlation multipoles ---
+  {
+    int L, Lp;
+    double d = -9.3;  // Eu-152 964 keV, E2+M1 (code 403): delta is E2/M1
+    bool ok = correlation_multipoles(403, d, L, Lp);
+    if (!ok || L != 1 || Lp != 2 || d != -9.3) {
+      std::cerr << "FAIL: 403 with delta -> L=1, Lp=2\n"; ++g_failures;
+    }
+    d = 0.0;  // no evaluated mixing: dominant first-listed E2, pure
+    ok = correlation_multipoles(403, d, L, Lp);
+    if (!ok || L != 2 || Lp != 2) {
+      std::cerr << "FAIL: 403 without delta -> pure E2\n"; ++g_failures;
+    }
+    d = 3.5;  // E0+M1+E2 (code 103): delta is E2/M1
+    ok = correlation_multipoles(103, d, L, Lp);
+    if (!ok || L != 1 || Lp != 2 || d != 3.5) {
+      std::cerr << "FAIL: 103 with delta -> L=1, Lp=2\n"; ++g_failures;
+    }
+    d = 0.0;  // E0+E2 without delta -> pure E2
+    ok = correlation_multipoles(104, d, L, Lp);
+    if (!ok || L != 2 || Lp != 2) {
+      std::cerr << "FAIL: 104 without delta -> pure E2\n"; ++g_failures;
+    }
+    d = 0.5;  // pure code with a stray delta: delta dropped
+    ok = correlation_multipoles(4, d, L, Lp);
+    if (!ok || L != 2 || Lp != 2 || d != 0.0) {
+      std::cerr << "FAIL: 4 with delta -> pure E2, delta zeroed\n"; ++g_failures;
+    }
+    d = 0.0;
+    if (correlation_multipoles(1, d, L, Lp) || correlation_multipoles(0, d, L, Lp)) {
+      std::cerr << "FAIL: E0 / unknown code should be rejected\n"; ++g_failures;
+    }
+    std::cout << "ok:   correlation_multipoles decodes\n";
+  }
+
   // --- Spin-0 intermediate -> isotropic ---
   {
     AngularCorrCoeffs c = angular_correlation(2, 1, 1, 0.0, 0, 1, 1, 0.0, 2);

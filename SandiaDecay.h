@@ -1096,8 +1096,15 @@ namespace SandiaDecay
       coefficients W(theta) = 1 + a2*P2(cos t) + a4*P4(cos t), measured between
       this particle and the partner; both zero means isotropic (the default, and
       the case for x-ray coincidences). These are populated from the
-      cascade-detail enrichment (GEANT4 PhotonEvaporation level data); they are
-      0 in databases generated before that enrichment.
+      cascade-detail enrichment (tools/cascade_enrich), only for a gamma and the
+      gamma that directly follows or precedes it: computed with the F-coefficient
+      formalism from the GEANT4 PhotonEvaporation level spins and
+      multipolarities, and ENSDF mixing ratios in the Krane-Steffen sign
+      convention. GEANT4 writes ENSDF's unsigned mixing ratios as positive, so the
+      signs come from ENSDF itself (mixing_ratio_signs.tsv), including measured
+      gamma-gamma values ENSDF gives only in comments; where ENSDF gives no sign,
+      the coefficients are the average over both signs. They are 0 in databases
+      generated before that enrichment.
   */
   struct CoincidenceData
   {
@@ -1153,7 +1160,10 @@ namespace SandiaDecay
                        whose L x-rays clear the 10 keV cut (high Z); 0 otherwise.
           multipole    GEANT4 multipolarity transition-type code (0 if unknown)
                        This is advisory metadata, not proof of a pure E0.
-          mixing_ratio multipole mixing ratio delta (0 if pure / unknown)
+          mixing_ratio GEANT4's multipole mixing ratio delta = <higher L>/<lower L>
+                       (0 if pure / unknown). Its sign is not reliable: GEANT4
+                       writes an unsigned ENSDF value, or an upper limit, as a
+                       positive value.
           e0_verified  true only when a reviewed primary nuclear-data evaluation
                        explicitly identifies this transition as pure E0. It is
                        independent of multipole and false when the optional XML

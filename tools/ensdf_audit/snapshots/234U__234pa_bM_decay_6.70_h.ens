@@ -1,0 +1,1797 @@
+234U     234PA B- DECAY (6.70 H)       1986AR05,1968BJ06         26NDS    202601
+234U   H TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$             
+234U  dL E$Least-squares fitting is done by GLSC (version 17-Jul-2025)          
+234U  cB IB$The |b-feeding intensities have been deduced by the evaluator from  
+234U 2cB intensity balance at each level. |S[I|b{+-}]>102.2% (summed over       
+234U 3cB all the decays but those given upper limits), instead of               
+234U 4cB 100%. This result (which does not include I|g limits) suggests that    
+234U 5cB the |g-ray intensity balance for some levels may be incomplete.        
+234U  cG $|b|g: 1962Bj01, 1967Wa26                                              
+234U  cG $|g|g: 1986Ar05, 1968Bj06, 1962Bj01                                    
+234U  cG $Thirty |g transitions with total photon intensity of 3.2% {I4} have   
+234U 2cG not been placed in the decay scheme.                                   
+234U  cG $Ice's measured by 1968Bj06 and 1967Wa26 are in fair agreement. Only   
+234U 2cG the measurements of 1968Bj06 are given here. The intensities were      
+234U 3cG normalized by 1968Bj06 to the integral of the |b{+-} continuum, which  
+234U 4cG is defined as 100%. The uncertainties on ce intensities are 20-30% on  
+234U 5cG an absolute scale; the relative intensities of the stronger lines may  
+234U 6cG be accurate to within 10%, and the weaker ones may be uncertain by as  
+234U 7cG much as a factor of 2 (1968Bj06).                                      
+234U  cG E$Measurements of 1986Ar05, unless otherwise noted. See also           
+234U 2cG 1968Bj06, 1968Go20, 1975Ar24, 1967Wa09, 1967Wa26, and 1964Br24. Early  
+234U 3cG measurements: 1954Jo19, 1956On07, 1959De30, 1962Fo11.                  
+234U  cG RI$Relative photon intensities, normalized to I(131.3|g)=17.5,         
+234U 2cG measured by 1986Ar05 are given here. See also 1990Sc09, 1968Bj06,      
+234U 3cG 1975Ar24, 1968Go20, 1967Wa09, 1967Wa26. Relative intensities in        
+234U 4cG 1968Bj06 were normalized by the authors using experimental Ice and     
+234U 5cG I|g and theoretical conversion coefficients.                           
+234U  cG RI$When the photon intensity of a transition is expected to be much    
+234U 2cG weaker than the other component(s) of a multiply placed |g ray, and    
+234U 3cG its intensity could not be estimated realistically, then no intensity  
+234U 4cG is given for such weak component.                                      
+234U  cG M$From ce measurements of 1968Bj06, 1967Wa26, 1964Br24. See also       
+234U 2cG {+234}Np |e decay, 1.159-min {+234}Pa |b{+-} decay and {+238}Pu |a     
+234U 3cG decay. Multipolarities in square brackets have not been                
+234U 4cG experimentally determined, they are expected from decay scheme. If M1  
+234U 5cG and E2 admixtures are expected, the multipolarity is presented as      
+234U 6cG [M1+E2]; however, if M1 and/or E2 multipolarities are possible, then   
+234U 7cG the |g-ray multipolarity is presented as [M1,E2].                      
+234U  cG E(E)$Measurement of 1972Sa06.                                          
+234U  cG RI(I)$Intensity may be lower than value given due to possible          
+234U 2cG residual summing effects (1986Ar05).                                   
+234U  cG E(S)$From Adopted Gammas. This transition was not observed in 6.70-h   
+234U 2cG {+234}Pa |b{+-} decay.                                                 
+234U  cL E$Deduced by evaluator from a least-squares fit to |g-ray energies.    
+234U  CL BAND(A)$KPI=0+ GS ROTATIONAL BAND.                                     
+234U  CL BAND(B)$KPI=0- OCTUPOLE-VIBRATIONAL BAND.                              
+234U  CL BAND(D)$KPI=0+ BETA-VIBRATIONAL BAND.                                  
+234U  CL BAND(E)$KPI=2+: |n5/2[633]-|n1/2[631]  COMPONENT in G-VIB BAND.        
+234U  CL BAND(F)$KPI=2-: |n7/2[743]-|n3/2[631]; |p5/2[642]-|p1/2[530]           
+234U 2CL component in octupole-vibrational band.                                
+234U  CL BAND(H)$KPI=2+: |n5/2[633]-|n1/2[631] COMPONENT in K=2 COLLECTIVE band 
+234U  CL BAND(G)$KPI=0- BAND.                                                   
+234U  CL BAND(J)$KPI=1-: |n7/2[743]-|n5/2[633] BAND.                            
+234U  CL BAND(K)$KPI=3+: |n5/2[633]+|n1/2[631] BAND.                            
+234U  CL BAND(M)$KPI=4+: |n5/2[633]+|n3/2[631]; |p3/2[651]+|p5/2[642] BAND.     
+234U  CL BAND(P)$KPI=3-: |p5/2[642]+|p1/2[530] BAND.                            
+234U  cL J(I)$K|p=6-: |n7/2[743]+|n5/2[633] state.                              
+234U  cL J(S)$K|p=(4+)?                                                         
+234U  cL J(L)$K|p=5+: |n5/2[622]+|n5/2[633] state.                              
+234U  cL J(N)$K|p=5-: |n7/2[743]+|n3/2[631] state.                              
+234U  cL J(R)$K|p=4+: |n7/2[743]+|n1/2[501] state.                              
+234U  cL J(T)$K|p=3 with |p1/2[530]+|p5/2[523] configuration was suggested by   
+234U 2cL 1986Ar05.                                                              
+234U  c  1968Bj06: |b-decay from {+234}Th (produced by {+238}U was studied      
+234U 2c  with Ge(Li) detectors (or Xe filled proportional counter for low       
+234U 3c  energy |gs), a NaI detector, and |b spectrographs using a coincidence  
+234U 4c  technique.                                                             
+234U  c  1986Ar05: |b-decay from {+234}Th in solution was studied with Ge(Li)   
+234U 2c  and coaxial HPGe detectors using a coincidence technique.              
+234U  c  2006Al28: Natural U decay (decays to {+234}Pa via |a-decay to          
+234U 2c  {+234}Th) was studied using a single HPGe detector surrounded by 10    
+234U 3c  cm thick lead cylinder. One U sample was in the form of fine powder    
+234U 4c  and the other was powdered U mixed with distilled water.               
+234U  D  Transition strength is calculated by Java-RULER (version 28-Apr-2022)  
+234U  D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
+234U  D  EAV,LOGFT$FROM BetaShape v2.4 (Jun-2024) 2023MO21.                     
+234PA  P 0.0          4+                6.70 H    5              2194     4     
+234PA cP QP$From 2021WA16                                                       
+234U   N 1.06      26           1.0                                             
+234U  cN NR$Normalization factor of 1.06 {I+31-20} has been deduced by the      
+234U 2cN evaluator, assuming |S[I(|g+ce)(g.s.)]=100%.                           
+234U  cN $The experimentally deduced average radiation energy of 2472 keV       
+234U 2cN compares with 2195 keV 4 from the most recent mass adjustment          
+234U 3cN (2003Au03). The 11% deviation indicates some inconsistency or a lack   
+234U 4cN of completeness in the decay scheme. The measured I(K| x               
+234U 5cN ray)/I|g(131|g)=2.8 ratio (1967Wa26) compared to a value of 2.0 {I2}   
+234U 6cN deduced by evaluators from the decay scheme suggests also a problem    
+234U 7cN with the decay scheme.                                                 
+234U  PN                                                                     3  
+234U   G 55.45     5  0.026  8                                                  
+234U 2 G %IG=0.028 +17-13                                                       
+234U  cG $1986Ar05 placed this transition between the 5+ state at 1588 keV and  
+234U 2cG the 3- state at 1533 keV.                                              
+234U   G 401.8     2  0.035  10                                                 
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 425.3     2  0.035  10                                                 
+234U 2 G %IG=0.037 +22-17                                                       
+234U  cG $1986Ar05 placed the 425.3|g deexciting the 1588-keV level, although   
+234U 2cG the energy fit is poor.                                                
+234U   G 643.2     2  0.026  8                                                  
+234U 2 G %IG=0.028 +17-13                                                       
+234U   G 659.8     1  0.26   2                                                  
+234U 2 G %IG=0.28 +10-9                                                         
+234U   G 711.5     1  0.15   2                                                  
+234U 2 G %IG=0.16 +7-6                                                          
+234U   G 778.6     2  0.044  8                                                  
+234U 2 G %IG=0.047 +22-18                                                       
+234U   G 824.2     2  1.2    1                                                  
+234U 2 G %IG=1.3 +5-4                                                           
+234U  cG $Ice(K)=0.15%                                                          
+234U   G 846.1     2  0.05   1                                                  
+234U 2 G %IG=0.053 +26-21                                                       
+234U  cG $1986Ar05 placed this weak transition between the 989-keV (J|p=2-)     
+234U 2cG and 143-keV (J|p=4+) states based only on energy fit, since it was     
+234U 3cG not seen in coincidence with 99.86|g.                                  
+234U   G 920.5     2  0.028  7                                                  
+234U 2 G %IG=0.030 +17-13                                                       
+234U  cG $1986Ar05 placed the 920.5-keV |g ray between the 2115.5-keV (J|p=4+)  
+234U 2cG and 1194.7-keV (J|p=6-) states.                                        
+234U   G 992.0     2  0.08   2                                                  
+234U 2 G %IG=0.09 +5-4                                                          
+234U  cG $1986Ar05 placed this transition between the 1981-keV (J|p=4+) and     
+234U 2cG 989.5-keV (J|p=2-) states.                                             
+234U   G 1023.6    2  0.06   2                                                  
+234U 2 G %IG=0.06 +4-3                                                          
+234U   G 1025.3    2  0.05   2                                                  
+234U 2 G %IG=0.05 +4-3                                                          
+234U  cG $1986Ar05 placed this transition between the 1069-keV (J|p=4-) and     
+234U 2cG 43.5 keV (J|p=2+) states.                                              
+234U   G 1035.9    2  0.025  9                                                  
+234U 2 G %IG=0.027 +19-14                                                       
+234U   G 1220.4    2  0.06   1                                                  
+234U 2 G %IG=0.064 +29-24                                                       
+234U   G 1296.4    2  0.028  6                                                  
+234U 2 G %IG=0.030 +15-12                                                       
+234U   G 1301.2    2  0.017  4                                                  
+234U 2 G %IG=0.018 +10-8                                                        
+234U   G 1327.0    2  0.017  4                                                  
+234U 2 G %IG=0.018 +10-8                                                        
+234U   G 1507.3    2  0.019  4                                                  
+234U 2 G %IG=0.020 +10-8                                                        
+234U  cG $1986Ar05 placed this transition between the 1650-keV (J|p=(6-)) and   
+234U 2cG 143-keV (J|p=4+) states.                                               
+234U   G 1520.7    2  0.009  AP                                                 
+234U 2 G %IG AP 0.0095                                                          
+234U   G 1538.8    2  0.013  3                                                  
+234U 2 G %IG=0.014 +7-6                                                         
+234U   G 1655.7    1  0.025  3                                                  
+234U 2 G %IG=0.027 +11-9                                                        
+234U   G 1664.8    3  0.017  6                                                  
+234U 2 G %IG=0.018 +12-9                                                        
+234U   G 1743.2    2  0.032  7                                                  
+234U 2 G %IG=0.034 +18-14                                                       
+234U   G 1757.5    1  0.023  5                                                  
+234U 2 G %IG=0.024 +13-10                                                       
+234U   G 1830.8    3  0.004  1                                                  
+234U 2 G %IG=0.0042 +24-19                                                      
+234U   G 1849.8    2  0.027  6                                                  
+234U 2 G %IG=0.029 +15-12                                                       
+234U   G 1927.9    4  0.052  10                                                 
+234U 2 G %IG=0.055 +27-22                                                       
+234U   G 1935.2    4  0.009  AP                                                 
+234U 2 G %IG AP 0.0095                                                          
+234U   L 0.0          0+                                                    A   
+234U   L 43.49     2  2+                                                    A   
+234U   G 43.49     2  0.12   3  E2                      713   10                
+234U S G LC=520 7$MC=143.7 20$NC=38.9 6$OC=8.92 13$PC=1.442 20$QC=0.00339 5     
+234U 2 G %IG=0.13 +7-6                                                          
+234U  cG E$43.498 {I1} from {+238}Pu |a decay.                                  
+234U  cG $Ice(L2)=33%; L1:L2:L3:M1:M2:M3:(N+O+P)= 1.5:33:27:0.5:11:9:7.8        
+234U   L 143.39    2  4+                                                    A   
+234U   G 99.86     2  3.1    5  E2                      13.42 19                
+234U S G LC=9.77 14$MC=2.71 4$NC=0.736 10$OC=0.1691 24$PC=0.0277 4$             
+234U S G QC=0.0001099 15                                                        
+234U 2 G %IG=3.3 +15-12                                                         
+234U  cG $Ice(L2)=28%; L1:L2:L3:M1:M2:M3:(N+O+P)= |<2:28:18.5:0.4:6:4:4.1       
+234U   L 296.08    3  6+                                                    A   
+234U   G 152.71    2  5.8    4  E2                      2.144 30                
+234U S G KC=0.2171 30$LC=1.404 20$MC=0.388 5$NC=0.1055 15$OC=0.02430 34$        
+234U S G PC=0.00402 6$QC=2.69E-5 4                                              
+234U 2 G %IG=6.2 +21-18                                                         
+234U  cG $Ice(L2)=6.0%; K:L1:L2:L3:M2:M3:(N+O)=8:6:60:30:15:10:11               
+234U  cG $I|g(152.7|g)=0.0083 {I3} per 100 {+234}Th decay (1990Sc09).           
+234U   L 497.05    4  8+                                                    A   
+234U   G 200.97    3  0.87   9  E2                      0.734 10                
+234U S G KC=0.1534 21$LC=0.424 6$MC=0.1166 16$NC=0.0317 4$OC=0.00731 10$        
+234U S G PC=0.001223 17$QC=1.237E-5 17                                          
+234U 2 G %IG=0.92 +35-30                                                        
+234U  cG $Ice(K)=0.2%; K:L1:L2:L3:M2:M3=2:<3:3:2:1.5:1.5                        
+234U   L 786.30    2  1-                                                    B   
+234U   G 742.81    3  2.0    1  E1                     0.006369                 
+234U F G FLAG=E                                                                 
+234U S G KC=0.00518 7$LC=0.000895 13$MC=0.0002131 30$NC=5.71E-5 8$              
+234U S G OC=1.378E-5 19$PC=2.61E-6 4$QC=1.951E-7 27                             
+234U 2 G %IG=2.1 +7-6                                                           
+234U  cG M$from {+234}Np |e decay.                                              
+234U   G 786.27    3  1.16   6  (E1)                   0.005738                 
+234U F G FLAG=E                                                                 
+234U S G KC=0.00467 7$LC=0.000804 11$MC=0.0001912 27$NC=5.12E-5 7$              
+234U S G OC=1.237E-5 17$PC=2.350E-6 33$QC=1.766E-7 25                           
+234U 2 G %IG=1.2 4                                                              
+234U  cG M$from 1.159 min {+234}Pa |b{+-} decay.                                
+234U   B             0.72    LT          11.1    GT                             
+234U S B EAV=444.5 15                                                           
+234U  cB $E|b=1510 {I200}, I|b|<1% (1968Bj06)                                   
+234U   L 809.93    9  0+                                                    D   
+234U   G 766.4     2  0.07   3  (E2)                   0.0186726                
+234U S G KC=0.01336 19$LC=0.00396 6$MC=0.001003 14$NC=0.000271 4$OC=6.45E-5 9$  
+234U S G PC=1.182E-5 17$QC=6.25E-7 9                                            
+234U 2 G %IG=0.07 +6-4                                                          
+234U  cG RI$From Ice(810|g)/I|g(766|g)=2.7 {I10}, average of 3.5 (from          
+234U 2cG {+238}Pu |a decay), 1.7 (from {+234}Pa(1.159 min) |b{+-} decay),       
+234U 3cG |?2.9 (from {+234}Np |e decay).                                        
+234U  cG M$from 1.159 min {+234}Pa |b{+-} decay.                                
+234U   G 810.0     7            E0                                              
+234U X G K/T=0.78$L/T=0.15                                                      
+234U  cG $Ice(K)=0.15%; total Ice=0.19% {I6} from K/LMN=3.5, as measured in     
+234U 2cG {+238}Pu |a and {+234}Np |e decays.                                    
+234U  cG E$measured by 1968Bj06 (s ce).                                         
+234U   L 849.26    3  3-                                                    B   
+234U   G 705.9     1  2.2    1  [E1]                   0.0069810                
+234U S G KC=0.00568 8$LC=0.000987 14$MC=0.0002350 33$NC=6.30E-5 9$              
+234U S G OC=1.519E-5 21$PC=2.88E-6 4$QC=2.135E-7 30                             
+234U 2 G %IG=2.3 7                                                              
+234U   G 805.80    5  2.45   15 [E1]                   0.005498                 
+234U S G KC=0.00447 6$LC=0.000768 11$MC=0.0001825 26$NC=4.89E-5 7$              
+234U S G OC=1.181E-5 17$PC=2.245E-6 31$QC=1.692E-7 24                           
+234U 2 G %IG=2.6 +9-8                                                           
+234U   L 851.74    5  2+                                                    D   
+234U   G 41.82     11           [E2]                    863   16               S
+234U S G LC=630 12$MC=173.8 33$NC=47.1 9$OC=10.79 21$PC=1.743 33$QC=0.00403 7   
+234U  cG E$from level scheme. This intraband transition was not observed. It    
+234U 2cG is expected from intensity balance at the 809.88- and 851.70-keV       
+234U 3cG levels.                                                                
+234U  cG $I(|g+ce)=0.15 {I7}% assuming no |b feeding to the 0+, 809.88-keV      
+234U 2cG level.                                                                 
+234U   G 708.3     2  0.022  8  [E2]                   0.0219331               S
+234U S G KC=0.01537 22$LC=0.00489 7$MC=0.001246 17$NC=0.000337 5$OC=8.00E-5 11$ 
+234U S G PC=1.458E-5 20$QC=7.28E-7 10                                           
+234U 2 G %IG=0.023 +16-12                                                       
+234U  cG E$from adopted gammas; this transition was not observed in             
+234U 2cG {+234}Pa(6.70-h) |b{+-} decay.                                         
+234U  cG RI$calculated by the evaluator from adopted branching for 708.3|g.     
+234U   G 808.4     3  0.035  10 E0+E2                   4.2                     
+234U S G KC=3.3$LC=0.93                                                         
+234U 2 G %IG=0.037 +22-17                                                       
+234U  cG CC$deduced in {+234}Np |e decay.                                       
+234U  cG $Ice(K)=0.18%                                                          
+234U   G 851.8     1  0.07   2  [E2]                   0.0151321                
+234U S G KC=0.01109 16$LC=0.00302 4$MC=0.000759 11$NC=0.0002048 29$             
+234U S G OC=4.89E-5 7$PC=9.02E-6 13$QC=5.10E-7 7                                
+234U 2 G %IG=0.07 +5-4                                                          
+234U   L 926.74    2  2+                                                    E   
+234U   G 783.4     1  0.29   3  [E2]                   0.0178725                
+234U S G KC=0.01285 18$LC=0.00374 5$MC=0.000946 13$NC=0.000255 4$OC=6.08E-5 9$  
+234U S G PC=1.116E-5 16$QC=5.99E-7 8                                            
+234U 2 G %IG=0.31 +12-10                                                        
+234U   G 883.24    4  9.3    6  E2                     0.0140920                
+234U F G FLAG=E                                                                 
+234U S G KC=0.01040 15$LC=0.00276 4$MC=0.000692 10$NC=0.0001866 26$             
+234U S G OC=4.46E-5 6$PC=8.25E-6 12$QC=4.76E-7 7                                
+234U 2 G %IG=9.9 +32-29                                                         
+234U  cG RI$other measured intensities are I|g=4 {I1} (1967Wa26), 16.3 {I5}     
+234U 2cG (1968Go20), 12.4 (1975Ar24), 11.2 {I31} (2006Al28).                    
+234U   G 926.72    15 7.0    9  (E2)                   0.0128418                
+234U S G KC=0.00956 13$LC=0.002452 34$MC=0.000613 9$NC=0.0001653 23$            
+234U S G OC=3.95E-5 6$PC=7.34E-6 10$QC=4.34E-7 6                                
+234U 2 G %IG=7.4 +30-26                                                         
+234U  cG E$from {+238}Pu |a decay. E|g=926.7 {I1} (1986Ar05), E|g=927.1         
+234U 2cG (1968Bj06).                                                            
+234U  cG RI$from I|g(926.7|g)/I|g(883.2|g)=0.75 {I8} in {+238}Pu |a decay.      
+234U 2cG Excess of measured intensity, I|g(926.7|g)=8.7 {I5}, has been          
+234U 3cG assigned to the 926-keV |g ray from the 1069-keV level.                
+234U  cG $Ice(K)=0.11%; Ice(L)(926.7|g+926.0|g)=0.07%.                          
+234U   L 947.60    5  4+                                                    D   
+234U   G 804.1     1  0.6    2  E0+E2                   0.37                    
+234U 2 G %IG=0.6 +4-3                                                           
+234U  cG CC$calculated from I|g and Ice. Total ce intensity has been deduced    
+234U 2cG from measured Ice(K) by assuming K/(L+M+N)=3.5, as measured for the    
+234U 3cG 809.8 E0 transition in {+238}Pu |a decay. (Ice(K) from the E2          
+234U 4cG component is expected to be 0.005; therefore, the observed ce          
+234U 5cG intensity is all due to the E0 component of the transition.)           
+234U  cG $Ice(K)=0.18%, Ice(L)<0.14%                                            
+234U   G 904.2     1  0.33   2  [E2]                   0.0134619                
+234U S G KC=0.00998 14$LC=0.00260 4$MC=0.000652 9$NC=0.0001758 25$OC=4.20E-5 6$ 
+234U S G PC=7.79E-6 11$QC=4.55E-7 6                                             
+234U 2 G %IG=0.35 +11-10                                                        
+234U   B             0.8     LT          9.3     GT                            ?
+234U S B EAV=413.8 15                                                           
+234U   L 962.56    3  5-                                                    B   
+234U   G 666.5     1  1.13   7  [E1]                   0.0077711                
+234U S G KC=0.00631 9$LC=0.001103 15$MC=0.000263 4$NC=7.04E-5 10$               
+234U S G OC=1.698E-5 24$PC=3.21E-6 4$QC=2.364E-7 33                             
+234U 2 G %IG=1.2 4                                                              
+234U   G 819.2     1  1.83   10 [E1]                   0.005337                 
+234U S G KC=0.00434 6$LC=0.000744 10$MC=0.0001770 25$NC=4.74E-5 7$              
+234U S G OC=1.146E-5 16$PC=2.177E-6 30$QC=1.645E-7 23                           
+234U 2 G %IG=1.9 6                                                              
+234U   B             0.4     LT          9.6     GT                            ?
+234U S B EAV=408.1 15                                                           
+234U   L 968.45    3  3+                                                    E   
+234U   G 825.1     2  1.83   10 [E2]                   0.0161123                
+234U S G KC=0.01173 16$LC=0.00327 5$MC=0.000825 12$NC=0.0002225 31$             
+234U S G OC=5.31E-5 7$PC=9.78E-6 14$QC=5.42E-7 8                                
+234U 2 G %IG=1.9 6                                                              
+234U   G 925.0     1  7.6    5  (E2)                   0.0128818                
+234U S G KC=0.00959 13$LC=0.002463 34$MC=0.000616 9$NC=0.0001661 23$            
+234U S G OC=3.97E-5 6$PC=7.37E-6 10$QC=4.36E-7 6                                
+234U 2 G %IG=8.1 +27-24                                                         
+234U  cG $Ice(k)=0.11%                                                          
+234U   B             2.1     LT          8.8     GT                            ?
+234U S B EAV=405.8 15                                                           
+234U   L 989.437   21 2-                0.76 NS   4                         F   
+234U  cL T$(|? 700|g)(|? 900|g)(t) (1969Be14).                                  
+234U   G 62.70     1  1.5    4  E1                      0.426 6                 
+234U S G LC=0.320 4$MC=0.0791 11$NC=0.02094 29$OC=0.00481 7$PC=0.000795 11$     
+234U S G QC=3.22E-5 5                                                           
+234U 2 G %IG=1.6 +9-7                                                           
+234U  cG $Ice(L1)=0.2%.                                                         
+234U   G 140.15    2  0.49   5  M1+E2     1.2    6      5.3   18                
+234U L G FL=849.26                                                              
+234U S G KC=2.9 21$LC=1.76 24$MC=0.47 8$NC=0.127 23$OC=0.030 5$PC=0.0051 6$     
+234U S G QC=1.5E-4 9                                                            
+234U 2 G %IG=0.52 +19-17                                                        
+234U  cG $Ice(L1)=0.4%; L1:L2:L3=4:6:|<4. Contributions from conversion         
+234U 2cG electrons of 140.91|g [E1] are expected to be negligible.              
+234U 3cG Ice(L1)=0.006, Ice(L2)=Ice(L3)=0.003.                                  
+234U   G 203.12    3  1.19   10 M1+E2     1.5    4      1.40  33                
+234U S G KC=0.83 32$LC=0.422 10$MC=0.1113 16$NC=0.0301 4$OC=0.00708 11$         
+234U S G PC=0.00124 4$QC=4.3E-5 14                                              
+234U 2 G %IG=1.3 +5-4                                                           
+234U  cG $Ice(K)=1%; K:L1:L2:L3:M1=10:3:2:1:1.                                  
+234U   G 946.00    3  13.0   8  (E1)                   0.004126                 
+234U F G FLAG=E                                                                 
+234U S G KC=0.00337 5$LC=0.000571 8$MC=0.0001355 19$NC=3.63E-5 5$OC=8.78E-6 12$ 
+234U S G PC=1.674E-6 23$QC=1.285E-7 18                                          
+234U 2 G %IG=14 +5-4                                                            
+234U  cG $Ice(K)=0.11%, Ice(L)<0.04%.                                           
+234U  cG RI$Other measurement 20.0 {I56} (2006Al28).                            
+234U   B             2.0     19          9.44    41                          1U 
+234U S B EAV=374.3 16                                                           
+234U  cB $E|b=1190 {I100} (1968Bj06), I|b=5% (1968Bj06)                         
+234U   L 1023.787  26 3-                                                    F   
+234U   G 34.30     4  0.0033 AP (E2)                    2273  34                
+234U S G LC=1659 25$MC=457 7$NC=123.8 19$OC=28.3 4$PC=4.57 7$QC=0.00969 14      
+234U 2 G %IG AP 0.0035                                                          
+234U  cG E$measured by 1968Bj06.                                                
+234U  cG $If the transition were E2, the measured Ice's and |a(M2)(E2           
+234U 2cG theory)=223.8, |a(M3)(E2 theory)=219.5 would yield I|g|?0.0036%.       
+234U  cG $Ice(M2)=Ice(M3)=0.8%; M2:M3:N2:N3=8:8:3:3 (1968Bj06).                 
+234U   G 54.96     10 0.009  LE [E1]                    0.603 9             *   
+234U L G FL=968.45                                                              
+234U S G LC=0.453 7$MC=0.1123 17$NC=0.0297 4$OC=0.00678 10$PC=0.001105 16$      
+234U S G QC=4.25E-5 6                                                           
+234U 2 G %IG LE 0.0095                                                          
+234U   G 97.17     10 0.23   8  [E1]                    0.134319                
+234U S G LC=0.1012 14$MC=0.02475 35$NC=0.00658 9$OC=0.001534 22$PC=0.000265 4$  
+234U S G QC=1.254E-5 18                                                         
+234U 2 G %IG=0.24 +17-13                                                        
+234U   G 174.55    3  0.16   2  [M1+E2]                 2.9   16                
+234U L G FL=849.26                                                              
+234U S G KC=1.9 17$LC=0.74 4$MC=0.193 22$NC=0.052 6$OC=0.0123 12$PC=0.00220 5$  
+234U S G QC=1.0E-4 8                                                            
+234U 2 G %IG=0.17 +7-6                                                          
+234U   G 880.5     1  4.1    AP [E1]                   0.004687             @   
+234U S G KC=0.00382 5$LC=0.000651 9$MC=0.0001547 22$NC=4.14E-5 6$               
+234U S G OC=1.002E-5 14$PC=1.907E-6 27$QC=1.453E-7 20                           
+234U 2 G %IG AP 4.4                                                             
+234U   G 980.3     1  2.6    AP [E1]                   0.003875             @   
+234U S G KC=0.00317 4$LC=0.000535 7$MC=0.0001270 18$NC=3.40E-5 5$OC=8.23E-6 12$ 
+234U S G PC=1.571E-6 22$QC=1.210E-7 17                                          
+234U 2 G %IG AP 2.8                                                             
+234U  cG RI$from 1968Bj06, determined from |g|g-coincidence data.               
+234U   B             5.4     LT          8.3     GT                            ?
+234U S B EAV=384.8 15                                                           
+234U   L 1023.92   4  4+                                                    E   
+234U   G 54.96     10 0.009  LT [M1+E2]                 1.3E+210            *   
+234U L G FL=968.45                                                              
+234U S G LC=9.E1 7$MC=26 21$NC=7 6$OC=1.6 13$PC=0.26 20$QC=0.0031 18            
+234U 2 G %IG LT 0.0095                                                          
+234U  cG $I|g|?0.009 was measured, and placed by 1986Ar05 to deexcite the 3-    
+234U 2cG state at 1023.8 keV only.                                              
+234U   G 727.8     2  0.11   1  [E2]                   0.0207429                
+234U S G KC=0.01464 21$LC=0.00454 6$MC=0.001156 16$NC=0.000312 4$OC=7.42E-5 10$ 
+234U S G PC=1.355E-5 19$QC=6.91E-7 10                                           
+234U 2 G %IG=0.12 4                                                             
+234U   G 880.5     1  6.0    AP [E2]                   0.0141820            @   
+234U S G KC=0.01046 15$LC=0.00278 4$MC=0.000697 10$NC=0.0001881 26$             
+234U S G OC=4.49E-5 6$PC=8.31E-6 12$QC=4.79E-7 7                                
+234U 2 G %IG AP 6.4                                                             
+234U  cG RI$880|g is a doublet comprised of the following components:           
+234U 2cG I|g1([E2], 1023.94 (4+) to 143 (4+)) and I|g2([E1], 1023.78 (3-) to    
+234U 3cG 143 (4+)). I|g1 + I|g2=10.1 {I6} (1986Ar05). Using Ice(K)=0.080%       
+234U 4cG {I24} (1968Bj06), |a(K) (theory, E2)=0.01046 and |a(K) (theory,        
+234U 5cG E1)=0.00382 one obtains I|g1|?6 and I|g2|?4.                           
+234U  cG $Other measured intensities for the doublet are: 20 {I3} (1967Wa26),   
+234U 2cG 10.8 {I5} (1968Go20), 13.3 (1975Ar24).                                 
+234U   G 980.3     1  1.7    AP [E2]                   0.0115216            @   
+234U S G KC=0.00866 12$LC=0.002143 30$MC=0.000534 7$NC=0.0001439 20$            
+234U S G OC=3.45E-5 5$PC=6.41E-6 9$QC=3.91E-7 5                                 
+234U 2 G %IG AP 1.8                                                             
+234U  cG RI$determined by 1968Bj06 from |g|g coincidence data.                  
+234U 2cG I|g(980.3|g)=1.92 {I10} is reported in 1986Ar05, which does not agree  
+234U 3cG well with the other measured intensities for the doublet: 3.7          
+234U 4cG (1967Wa09), 3.2 {I2} (1968Go20), 3.4 (1975Ar24).                       
+234U   B             4.8     8           8.40    7                              
+234U S B EAV=384.7 15                                                           
+234U   L 1069.30   3  4-                                                    F   
+234U   G 45.45     5  0.026  8  M1+E2     0.8    4      2.5E+213                
+234U L G FL=1023.787                                                            
+234U S G LC=1.9E+2 10$MC=50 27$NC=14 7$OC=3.1 17$PC=0.52 27$QC=0.0063 15        
+234U 2 G %IG=0.028 +17-13                                                       
+234U  cG $Ice(L3)=2%; L2:L3:M2:M3:N=|<2.5:2:0.8:|<1.0:0.6                       
+234U   G 79.84     2  0.06   2  E2                      38.4  5                 
+234U S G LC=28.0 4$MC=7.76 11$NC=2.106 30$OC=0.483 7$PC=0.0788 11$QC=0.000258 4 
+234U 2 G %IG=0.06 +4-3                                                          
+234U  cG $Ice(L2)=2%; L2:L3:M2:M3=2:1.5:0.6:0.5.                                
+234U   G 100.89    2  0.12   2  [E1]                    0.121817                
+234U S G LC=0.0917 13$MC=0.02243 31$NC=0.00596 8$OC=0.001391 19$                
+234U S G PC=0.0002410 34$QC=1.155E-5 16                                         
+234U 2 G %IG=0.13 +6-5                                                          
+234U   G 106.68    5  0.035  10 [M1]                    3.83  5                 
+234U S G LC=2.89 4$MC=0.699 10$NC=0.1885 27$OC=0.0459 6$PC=0.00884 12$          
+234U S G QC=0.000708 10                                                         
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 220.00    8  0.14   2  (M1)                    2.373 33                
+234U L G FL=849.26                                                              
+234U S G KC=1.887 26$LC=0.366 5$MC=0.0886 12$NC=0.02387 34$OC=0.00581 8$        
+234U S G PC=0.001120 16$QC=8.93E-5 13                                           
+234U 2 G %IG=0.15 +6-5                                                          
+234U  cG $Ice(L1)=0.1%.                                                         
+234U   G 926.0     2  1.7    12 [E1]                   0.004286                 
+234U S G KC=0.00350 5$LC=0.000594 8$MC=0.0001409 20$NC=3.78E-5 5$OC=9.13E-6 13$ 
+234U S G PC=1.740E-6 24$QC=1.333E-7 19                                          
+234U 2 G %IG=1.8 +20-14                                                         
+234U  cG E$from level scheme.                                                   
+234U  cG $I|g(926.0|g+926.72|g)=8.7 {I5} (1986Ar05); I|g|?4 was deduced by      
+234U 2cG 1968Bj06 from |g|g-coincidence data. See 926.72|g for the method used  
+234U 3cG to obtain I|g(926.0|g).                                                
+234U   B             7.9     LT          8.1     GT                            ?
+234U S B EAV=367.6 18                                                           
+234U  cB $E|b=1130 {I50} (1956On07), I|b=13% (1956On07)                         
+234U   L 1085.0    1  2+                                                        
+234U   G 233.6     2                                                           S
+234U L G FL=851.74                                                              
+234U F G FLAG=S                                                                 
+234U  cG $Total ce intensity is Ice|?0.018 from Ice(233.6|g)/I|g(942|g)|?0.4,   
+234U 2cG which disagrees with Ice|?0.1 from Ice(233.6|g)/I|g(1085|g)|?5 from    
+234U 3cG {+234}Np |e decay.                                                     
+234U   G 235.9     3                                                           S
+234U L G FL=849.26                                                              
+234U F G FLAG=S                                                                 
+234U  cG $I|g=0.0015 {I6} from adopted |g branching for 235.9|g and             
+234U 2cG I|g(942|g); I|g=0.0044 {I25} if I|g(1085) is used.                     
+234U   G 298.7     2  0.013  5  [E1]                    0.03966                 
+234U S G KC=0.0315 4$LC=0.00610 9$MC=0.001470 21$NC=0.000393 6$OC=9.39E-5 13$   
+234U S G PC=1.730E-5 24$QC=1.107E-6 16                                          
+234U 2 G %IG=0.014 +10-8                                                        
+234U  cG $I|g(299|g)/I|g(942|g)=0.085 {I10} was measured in {+234}Np |e decay,  
+234U 2cG 0.10 {I3} in {+238}Pu |a decay, 0.26 {I6} in 1.159 min {+234}Pa        
+234U 3cG |b{+-} decay; this ratio is 0.30 {I13} here.                           
+234U   G 942.0     3  0.044  7  [E2]                   0.0124417                
+234U S G KC=0.00929 13$LC=0.002357 33$MC=0.000589 8$NC=0.0001587 22$            
+234U S G OC=3.80E-5 5$PC=7.05E-6 10$QC=4.21E-7 6                                
+234U 2 G %IG=0.047 +21-17                                                       
+234U   G 1041.1    2  0.031  10 [E2,M1]                 0.023 12                
+234U F G FLAG=I                                                                 
+234U S G KC=0.018 10$LC=0.0036 17$MC=9.E-4 4$NC=2.3E-4 11$OC=5.7E-5 27$         
+234U S G PC=1.1E-5 5$QC=8.E-7 5                                                 
+234U 2 G %IG=0.033 +21-16                                                       
+234U   G 1085.3    3  0.026  7  [E2]                   0.0095013                
+234U S G KC=0.00725 10$LC=0.001690 24$MC=0.000418 6$NC=0.0001127 16$            
+234U S G OC=2.71E-5 4$PC=5.06E-6 7$QC=3.23E-7 5                                 
+234U 2 G %IG=0.028 +16-13                                                       
+234U  cG $I|g(1085|g)/I|g(942|g)=0.077 {I17} measured in {+234}Np |e decay,     
+234U 2cG 0.16 {I4} in {+234}Pa(1.159-min) |b{+-} decay, and 0.20 {I3} in        
+234U 3cG {+238}Pu |a decay; this ratio is 0.59 {I19} in {+234}Pa (6.70-h)       
+234U 4cG |b{+-} decay.                                                          
+234U   L 1090.90   4  5+                                                    E   
+234U   G 794.9     2  0.65   8  [E2]                   0.0173524                
+234U S G KC=0.01253 18$LC=0.00360 5$MC=0.000910 13$NC=0.0002456 34$             
+234U S G OC=5.85E-5 8$PC=1.075E-5 15$QC=5.82E-7 8                               
+234U 2 G %IG=0.69 +28-23                                                        
+234U   G 947.7     2  1.57   15 [E2]                   0.0123017                
+234U S G KC=0.00919 13$LC=0.002323 33$MC=0.000580 8$NC=0.0001563 22$            
+234U S G OC=3.74E-5 5$PC=6.95E-6 10$QC=4.16E-7 6                                
+234U 2 G %IG=1.7 +6-5                                                           
+234U   B             1.18    22          8.92    8                              
+234U S B EAV=359.4 15                                                           
+234U   L 1096.19   9  6+                                                    D   
+234U   G 799.7     2            E0+E2                                          S
+234U F G FLAG=S                                                                 
+234U  cG E$from (|a,2n|g); this transition was not seen in {+234}Pa |b{+-}      
+234U 2cG decay.                                                                 
+234U  cG M$determined in (|a,2n|g).                                             
+234U   G 952.7     1  0.08   1                                                  
+234U 2 G %IG=0.085 +34-29                                                       
+234U   L 1125.29   5  7-                                                    B   
+234U   G 628.1     1  0.23   4  [E1]                   0.0086812                
+234U S G KC=0.00705 10$LC=0.001239 17$MC=0.000296 4$NC=7.91E-5 11$              
+234U S G OC=1.908E-5 27$PC=3.60E-6 5$QC=2.63E-7 4                               
+234U 2 G %IG=0.24 +11-9                                                         
+234U   G 829.3     2  0.35   10 [E1]                   0.005217                 
+234U S G KC=0.00425 6$LC=0.000727 10$MC=0.0001729 24$NC=4.63E-5 6$              
+234U S G OC=1.120E-5 16$PC=2.129E-6 30$QC=1.610E-7 23                           
+234U 2 G %IG=0.37 +22-17                                                        
+234U   L 1126.640  30 2+                                                    H   
+234U   G 137.23    5  0.026  8  [E1]                    0.238934                
+234U S G KC=0.1841 26$LC=0.0413 6$MC=0.01006 14$NC=0.00268 4$OC=0.000630 9$     
+234U S G PC=0.0001117 16$QC=5.88E-6 8                                           
+234U 2 G %IG=0.028 +17-13                                                       
+234U   G 199.95    5  0.07   2 (E0+E2+M1)               1.9   12                
+234U X G K/T=0.45 22$L/T=0.16 7$M/T=0.040 17$N/T=0.011 5$O/T=0.0026 11$         
+234U X G P/T=0.00046 19$Q/T=2.2E-5 20$NP/T=0.014 6$AI=0.07 +5-4                 
+234U S G KC=1.3 12$LC=0.456 24$MC=0.1176 23$NC=0.0318 7$OC=0.00754 12$          
+234U S G PC=0.00136 11$QC=6.E-5 5                                               
+234U 2 G %IG=0.07 +5-4                                                          
+234U  cG $Ice(K)=2%; K:L2:M1=2:<0.1:0.3, I(|g+ce)|?3%.                          
+234U  cG $The ratio of I|g(199|g)/I|g(1083|g)=0.64 {I20} obtained in            
+234U 2cG {+234}Pa(1.159-min) |b{+-} decay does not agree with the ratio of      
+234U 3cG 0.14 {I5} deduced here.                                                
+234U   G 275.04    10 0.09   2  [M1,E2]                 0.8   5             *   
+234U L G FL=851.74                                                              
+234U S G KC=0.6 5$LC=0.16 4$MC=0.040 8$NC=0.0107 21$OC=0.0026 6$PC=4.7E-4 13$   
+234U S G QC=2.7E-5 21                                                           
+234U 2 G %IG=0.10 +5-4                                                          
+234U  cG $I|g(275|g)/I|g(1083|g)=0.35 {I10} and I|g(275|g)/I|g(1126|g)=0.58     
+234U 2cG {I19}, from {+234}Pa (1.159-min) |b{+-} decay, yield I|g(275|g)=0.17   
+234U 3cG {I5} for the 275|g deexciting the 1126-keV level, which compares with  
+234U 4cG I|g(275|g)|?0.3, measured by 1968Bj06 in a coincidence experiment.     
+234U 5cG The 275.04|g was placed by 1986Ar05 to deexcite only the level at      
+234U 6cG 1447 keV. Its measured intensity of I|g(275|g)=0.09 {I2} suggests      
+234U 7cG that this 275|g deexciting the 1447-keV level is probably weaker.      
+234U   G 316.7     1  0.10   1  [E2]                    0.159722                
+234U S G KC=0.0677 9$LC=0.0674 9$MC=0.01822 26$NC=0.00494 7$OC=0.001150 16$     
+234U S G PC=0.0001972 28$QC=4.01E-6 6                                           
+234U 2 G %IG=0.11 4                                                             
+234U   G 340.2     1  0.039  8  [E1]                    0.02984                 
+234U S G KC=0.02385 33$LC=0.00453 6$MC=0.001090 15$NC=0.000292 4$OC=6.97E-5 10$ 
+234U S G PC=1.292E-5 18$QC=8.49E-7 12                                           
+234U 2 G %IG=0.041 +21-17                                                       
+234U   G 1083.2    1  0.49   3  (M1)                    0.03174                 
+234U S G KC=0.0254 4$LC=0.00477 7$MC=0.001147 16$NC=0.000309 4$OC=7.51E-5 11$   
+234U S G PC=1.450E-5 20$QC=1.163E-6 16                                          
+234U 2 G %IG=0.52 +17-15                                                        
+234U  cG $Ice(K)=0.015%, Ice(L)=0.0019%.                                        
+234U   G 1126.8    1  0.29   3  [E2]                   0.0088512                
+234U S G KC=0.00679 10$LC=0.001552 22$MC=0.000383 5$NC=0.0001032 14$            
+234U S G OC=2.480E-5 35$PC=4.65E-6 7$QC=3.01E-7 4                               
+234U 2 G %IG=0.31 +12-10                                                        
+234U   L 1127.55   3  5-                                                    F   
+234U   G 58.20     6  0.0083 26 (E2)                    174.0 26                
+234U S G LC=126.9 19$MC=35.1 5$NC=9.52 14$OC=2.183 32$PC=0.354 5$QC=0.000954 14 
+234U 2 G %IG=0.009 +6-4                                                         
+234U  cG E$From 1968Bj06.                                                       
+234U  cG $I|g=0.0083 {I26} from |a(L2)(E2 theory)=69.8 and measured Ice(L2).    
+234U 2cG I|g<0.009 was reported by 1986Ar05.                                    
+234U  cG $Ice(L2)=0.6%; Ice(L3)=0.4% (corrected for the contribution from       
+234U 2cG M3(45.19|g); Ice(L3 58|g)+Ice(M3 45|g)=1.0 was measured).              
+234U   G 103.77    2  0.23   3  (E2)                    11.22 16                
+234U L G FL=1023.787                                                            
+234U S G LC=8.17 11$MC=2.267 32$NC=0.615 9$OC=0.1414 20$PC=0.02316 32$          
+234U S G QC=9.56E-5 13                                                          
+234U 2 G %IG=0.24 +10-9                                                         
+234U  cG $Ice(L3)=0.4%                                                          
+234U   G 164.94    5  0.05   2  [E2,M1]                 3.5   19                
+234U S G KC=2.2 20$LC=0.91 9$MC=0.24 4$NC=0.064 11$OC=0.0152 21$PC=0.00270 17$  
+234U S G QC=1.1E-4 9                                                            
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 278.3     1  0.04   1  [E2]                    0.238333                
+234U L G FL=849.26                                                              
+234U S G KC=0.0863 12$LC=0.1112 16$MC=0.0303 4$NC=0.00821 12$OC=0.001905 27$    
+234U S G PC=0.000324 5$QC=5.44E-6 8                                             
+234U 2 G %IG=0.042 +24-19                                                       
+234U   G 831.5     1  4.0    2  [E1]                   0.005187                 
+234U S G KC=0.00423 6$LC=0.000724 10$MC=0.0001721 24$NC=4.61E-5 6$              
+234U S G OC=1.114E-5 16$PC=2.118E-6 30$QC=1.603E-7 22                           
+234U 2 G %IG=4.2 +13-12                                                         
+234U  cG RI$Other measurement 2.9 {I18} (2006Al28).                             
+234U   G 984.2     1  1.57   15 [E1]                   0.003855                 
+234U S G KC=0.00315 4$LC=0.000531 7$MC=0.0001261 18$NC=3.38E-5 5$OC=8.18E-6 11$ 
+234U S G PC=1.559E-6 22$QC=1.202E-7 17                                          
+234U 2 G %IG=1.7 +6-5                                                           
+234U   B             3.0     12          8.46    17                             
+234U S B EAV=345.7 15                                                           
+234U  cB $E|b=1042 {I20} (1959De30), I|b=3.6% (1959De30)                        
+234U   L 1165.41   4  3+                                                    H   
+234U   G 196.80    5  0.07   2  E0+E2+M1                2.0   12                
+234U F G FLAG=I                                                                 
+234U S G KC=1.4 12$LC=0.483 20$MC=0.124 4$NC=0.0337 11$OC=0.00798 11$           
+234U S G PC=0.00144 10$QC=7.E-5 5                                               
+234U 2 G %IG=0.07 +5-4                                                          
+234U  cG $Ice(K)=1%; K:L1:M1=10:3:1, I(|g+ce)|?1.5%.                            
+234U   G 313.5     1  0.10   1  [E2,M1]                 0.5   4                 
+234U L G FL=851.74                                                              
+234U S G KC=0.39 32$LC=0.103 33$MC=0.026 7$NC=0.0070 19$OC=0.0017 5$            
+234U S G PC=3.1E-4 11$QC=1.9E-5 15                                              
+234U 2 G %IG=0.11 4                                                             
+234U   G 1021.8    2  0.14   3  [M1]                    0.03705                 
+234U S G KC=0.0297 4$LC=0.00557 8$MC=0.001340 19$NC=0.000361 5$OC=8.78E-5 12$   
+234U S G PC=1.694E-5 24$QC=1.358E-6 19                                          
+234U 2 G %IG=0.15 +8-6                                                          
+234U   G 1121.7    1  0.24   3  M1                      0.02894                 
+234U S G KC=0.02319 32$LC=0.00434 6$MC=0.001045 15$NC=0.000281 4$OC=6.84E-5 10$ 
+234U S G PC=1.321E-5 18$QC=1.060E-6 15                                          
+234U 2 G %IG=0.25 +10-9                                                         
+234U  cG $Ice(K 1121.7|g+K 1125.2|g+K 1126.8|g)=0.009%; Ice(L 1121.8|g+L        
+234U 2cG 1125.2|g+L 1126.8|g)|<0.0038%. |a(K)exp(1121.7|g)=0.024 from measured  
+234U 3cG Ice(K) and |a(K)(1126.8|g; E2)=0.00687 and |a(K)(1125.2; E1)=0.00306.  
+234U   L 1172.05   3  6+                                                    E   
+234U   G 675.1     1  0.097  10 [E2]                   0.0242434                
+234U S G KC=0.01674 23$LC=0.00558 8$MC=0.001427 20$NC=0.000386 5$OC=9.15E-5 13$ 
+234U S G PC=1.662E-5 23$QC=8.00E-7 11                                           
+234U 2 G %IG=0.10 +4-3                                                          
+234U   G 876.0     1  2.45   2  (E2)                   0.0143220                
+234U S G KC=0.01055 15$LC=0.00282 4$MC=0.000706 10$NC=0.0001906 27$             
+234U S G OC=4.55E-5 6$PC=8.42E-6 12$QC=4.83E-7 7                                
+234U 2 G %IG=2.6 7                                                              
+234U  cG $Ice(K)=0.06%.                                                         
+234U   G 1028.7    1  0.55   3  [E2]                   0.0105115                
+234U S G KC=0.00796 11$LC=0.001913 27$MC=0.000475 7$NC=0.0001280 18$            
+234U S G OC=3.07E-5 4$PC=5.73E-6 8$QC=3.57E-7 5                                 
+234U 2 G %IG=0.58 +18-17                                                        
+234U   L 1194.76   3  6-                                                    F   
+234U   G 67.25     10 0.035  10 M1+E2     1.2    3      57    10                
+234U L G FL=1127.55                                                             
+234U S G LC=42 7$MC=11.5 21$NC=3.1 6$OC=0.72 13$PC=0.119 21$QC=0.00142 31       
+234U 2 G %IG=0.037 +22-17                                                       
+234U  cG $Ice(L2)=1.2%; L1:L2:L3:M2:M3=0.3:1.2:1:0.3:0.3.                       
+234U   G 69.46     5  0.017  7  [E2,M1]                 44    31                
+234U L G FL=1125.29                                                             
+234U S G LC=32 22$MC=9 6$NC=2.4 17$OC=0.5 4$PC=0.09 6$QC=0.0015 10              
+234U 2 G %IG=0.018 +14-10                                                       
+234U   G 125.46    1  0.76   9  E2                      4.89  7                 
+234U S G KC=0.2161 30$LC=3.41 5$MC=0.945 13$NC=0.257 4$OC=0.0590 8$             
+234U S G PC=0.00971 14$QC=4.98E-5 7                                             
+234U 2 G %IG=0.81 +32-27                                                        
+234U  cG $Ice(L3)=2.0%; L1:L2:L3:M2:M3=2:33:20:4:3.                             
+234U   G 232.21    3  0.17   2  [E2,M1]                 1.2   8                 
+234U S G KC=0.9 8$LC=0.27 4$MC=0.070 6$NC=0.0188 17$OC=0.0045 5$PC=0.00082 15$  
+234U S G QC=4.3E-5 34                                                           
+234U 2 G %IG=0.18 +7-6                                                          
+234U   G 898.67    5  3.15   20 [E1]                   0.004516                 
+234U S G KC=0.00369 5$LC=0.000627 9$MC=0.0001489 21$NC=3.99E-5 6$OC=9.65E-6 14$ 
+234U S G PC=1.838E-6 26$QC=1.403E-7 20                                          
+234U 2 G %IG=3.3 +11-10                                                         
+234U   B             3.4     LT          8.8     GT                          1U 
+234U S B EAV=304.7 16                                                           
+234U   L 1214.71   5  4+                                                    H   
+234U   G 267.12    5  0.17   2  [E2,M1]                 0.8   6                 
+234U S G KC=0.6 5$LC=0.17 4$MC=0.044 8$NC=0.0118 21$OC=0.0028 6$PC=5.2E-4 13$   
+234U S G QC=2.9E-5 23                                                           
+234U 2 G %IG=0.18 +7-6                                                          
+234U   G 365.0     3  0.017  6  [E1]                    0.02574             *   
+234U L G FL=849.26                                                              
+234U S G KC=0.02057 29$LC=0.00387 5$MC=0.000930 13$NC=0.0002488 35$             
+234U S G OC=5.96E-5 8$PC=1.106E-5 16$QC=7.37E-7 10                              
+234U 2 G %IG=0.018 +12-9                                                        
+234U   G 918.4     1  0.096  10 [E2]                   0.0130618                
+234U S G KC=0.00971 14$LC=0.002507 35$MC=0.000627 9$NC=0.0001691 24$            
+234U S G OC=4.04E-5 6$PC=7.50E-6 10$QC=4.42E-7 6                                
+234U 2 G %IG=0.10 +4-3                                                          
+234U   G 1171.3    1  0.087  10 [E2]                   0.0082412                
+234U S G KC=0.00634 9$LC=0.001423 20$MC=0.000350 5$NC=9.44E-5 13$               
+234U S G OC=2.270E-5 32$PC=4.26E-6 6$QC=2.80E-7 4                               
+234U 2 G %IG=0.09 +4-3                                                          
+234U   B             0.18    13          9.55    31                             
+234U S B EAV=313.4 15                                                           
+234U   L 1237.4    2  1-                                                    G   
+234U   G 247.79    7  3.6E-4 3                                                 S
+234U F G FLAG=S                                                                 
+234U 2 G %IG=3.8E-4 +13-12                                                      
+234U   G 310.52    10 1.30E-414                                                S
+234U F G FLAG=S                                                                 
+234U 2 G %IG=1.4E-4 5                                                           
+234U   G 387.94    6  6.9E-4 4                                                 S
+234U L G FL=849.26                                                              
+234U F G FLAG=S                                                                 
+234U 2 G %IG=7.3E-4 +23-21                                                      
+234U   G 427.4     4  3.0E-5 8                                                 S
+234U F G FLAG=S                                                                 
+234U 2 G %IG=3.2E-5 +19-14                                                      
+234U   G 450.93    4  3.8E-3 18 M1+E2     0.70          0.240734               S
+234U F G FLAG=S                                                                 
+234U S G KC=0.1875 26$LC=0.0400 6$MC=0.00980 14$NC=0.00264 4$OC=0.000638 9$     
+234U S G PC=0.0001213 17$QC=8.79E-6 12                                          
+234U 2 G %IG=0.0040 +34-24                                                      
+234U  cG M$from 1.159 min {+234}Pa and {+234}Np decays.                         
+234U   G 1194.0    2  0.020  5  E1                     0.002774                 
+234U S G KC=0.002259 32$LC=0.000377 5$MC=8.92E-5 12$NC=2.391E-5 33$             
+234U S G OC=5.79E-6 8$PC=1.109E-6 16$QC=8.70E-8 12                              
+234U 2 G %IG=0.021 +12-9                                                        
+234U   G 1237.3    3  0.009  LT E1                     0.002624                 
+234U S G KC=0.002127 30$LC=0.000354 5$MC=8.38E-5 12$NC=2.245E-5 31$             
+234U S G OC=5.44E-6 8$PC=1.042E-6 15$QC=8.20E-8 11                              
+234U 2 G %IG LT 0.0095                                                          
+234U   L 1261.78   3  7+                                                    E   
+234U   G 764.8     2  0.19   4  [M1,E2]                 0.049 31                
+234U S G KC=0.039 25$LC=0.008 4$MC=0.0020 9$NC=5.3E-4 26$OC=1.3E-4 6$           
+234U S G PC=2.4E-5 12$QC=1.8E-6 12                                              
+234U 2 G %IG=0.20 +10-8                                                         
+234U  cG $Ice(K 765|g+766|g)=0.04%.                                             
+234U   G 965.8     1  0.46   3  [M1,E2]                 0.027 16                
+234U S G KC=0.022 13$LC=0.0043 21$MC=0.0011 5$NC=2.8E-4 14$OC=6.9E-5 33$        
+234U S G PC=1.3E-5 7$QC=1.0E-6 6                                                
+234U 2 G %IG=0.49 +16-15                                                        
+234U   L 1274.32   8  (5+)                                                  H   
+234U   G 978.2     3  0.087  20                                                 
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.09 +5-4                                                          
+234U   L 1277.46   3  7-                                                    F   
+234U   G 149.88    3  0.07   2  [E2]                    2.314 32                
+234U L G FL=1127.55                                                             
+234U S G KC=0.2200 31$LC=1.526 21$MC=0.422 6$NC=0.1147 16$OC=0.0264 4$          
+234U S G PC=0.00437 6$QC=2.84E-5 4                                              
+234U 2 G %IG=0.07 +5-4                                                          
+234U   G 780.4     2  0.87   4  [E1]                   0.005818                 
+234U S G KC=0.00474 7$LC=0.000815 11$MC=0.0001939 27$NC=5.19E-5 7$              
+234U S G OC=1.255E-5 18$PC=2.383E-6 33$QC=1.789E-7 25                           
+234U 2 G %IG=0.92 +28-26                                                        
+234U   G 981.6     3  0.7    2  [E1]                   0.003875                 
+234U S G KC=0.00316 4$LC=0.000534 7$MC=0.0001267 18$NC=3.39E-5 5$OC=8.21E-6 12$ 
+234U S G PC=1.567E-6 22$QC=1.207E-7 17                                          
+234U 2 G %IG=0.7 +5-4                                                           
+234U   L 1312.20   9  3-                                                    G   
+234U   G 75.0      3                                             0.036    7    S
+234U  cG E$from level scheme. This in-band transition was not observed;         
+234U 2cG I(|g+ce) is added in the level scheme for an intensity balance at the  
+234U 3cG 1237-keV level.                                                        
+234U   G 343.8     2  0.033  7  [E1]                    0.02924                 
+234U S G KC=0.02333 33$LC=0.00442 6$MC=0.001064 15$NC=0.000285 4$OC=6.81E-5 10$ 
+234U S G PC=1.262E-5 18$QC=8.31E-7 12                                           
+234U 2 G %IG=0.035 +18-14                                                       
+234U   G 365.0     3                                                        *   
+234U   G 385.4     1  0.04   1  [E1]                   0.0229132                
+234U S G KC=0.01838 26$LC=0.00343 5$MC=0.000824 12$NC=0.0002204 31$             
+234U S G OC=5.28E-5 7$PC=9.83E-6 14$QC=6.62E-7 9                                
+234U 2 G %IG=0.042 +24-19                                                       
+234U   B             0.120   19          9.57    7                              
+234U S B EAV=277.8 15                                                           
+234U  cB $E|b=790 {I100} (1968Bj06), I|b=19% (1968Bj06)                         
+234U   L 1341.33   8  (6+)                                                  H   
+234U   G 379.1     1  0.04   1  [E1]                   0.0237233                
+234U S G KC=0.01901 27$LC=0.00356 5$MC=0.000854 12$NC=0.0002286 32$             
+234U S G OC=5.48E-5 8$PC=1.019E-5 14$QC=6.84E-7 10                              
+234U 2 G %IG=0.042 +24-19                                                       
+234U   G 1044.4    2  0.030  AP                                                 
+234U L G FL=296.08                                                              
+234U F G FLAG=I                                                                 
+234U 2 G %IG AP 0.032                                                           
+234U   L 1421.26   3  6-                33.5 US   20                        I   
+234U  cL T$|g|g(t): (126|g)(E|g>200)(t) (1963Ha30).                             
+234U   G 143.78    2  0.31   3  (M1+E2)   1.0    AP     5.31  AP                
+234U S G KC AP 3.24$LC AP 1.532$MC AP 0.403$NC AP 0.1091$OC AP 0.0256$          
+234U S G PC AP 0.00450$QC AP 0.0001658                                          
+234U 2 G %IG=0.33 +12-11                                                        
+234U  cG $Ice(L3 140.15|g)+Ice(L1 143.78|g)=0.4%; Ice(L3 140.15|g)=0.22 {I18}   
+234U 2cG from |a(L3)(140.15|g; |d=1.2 {I6})=0.45 {I+11-25}, and therefore,      
+234U 3cG Ice(L1 143.78|g)|?0.2.                                                 
+234U   G 159.48    2  0.63   7  [E1]                    0.167623                
+234U S G KC=0.1303 18$LC=0.0282 4$MC=0.00684 10$NC=0.001825 26$OC=0.000431 6$   
+234U S G PC=7.70E-5 11$QC=4.23E-6 6                                             
+234U 2 G %IG=0.67 +26-22                                                        
+234U  cG $Because of the coincidence observed with a 946-keV |g-ray gate,       
+234U 2cG 1986Ar05 placed this transition also between the 4+ level at 1882 keV  
+234U 3cG and the 3- level at 1722 keV. Considering the main configurations of   
+234U 4cG the 1882- and 1722- keV levels, a |g-ray transition between them       
+234U 5cG should be forbidden. Although probable configuration mixings in        
+234U 6cG either or both levels would permit the transition, its intensity       
+234U 7cG (being proportional to the square of mixing amplitude) would be quite  
+234U 8cG weak. An alternative explanation for the observed 159|g-946|g          
+234U 9cG coincidence may be a possible 67.2|g connecting the 1261-keV and       
+234U acG 1194-keV levels.                                                       
+234U   G 226.50    3  4.1    3  M1+E2     1.0    +3-1   1.33  22                
+234U S G KC=0.93 21$LC=0.297 11$MC=0.0759 18$NC=0.0205 5$OC=0.00488 14$         
+234U S G PC=0.00089 4$QC=4.6E-5 9                                               
+234U 2 G %IG=4.4 +15-13                                                         
+234U  cG $Ice(K)=5%; K:L1:L3:M1:N1=50:12:2:4:1.                                 
+234U   G 249.22    1  2.4    3  E1                      0.05948                 
+234U S G KC=0.0470 7$LC=0.00935 13$MC=0.002259 32$NC=0.000604 8$                
+234U S G OC=0.0001437 20$PC=2.63E-5 4$QC=1.616E-6 23                            
+234U 2 G %IG=2.5 +10-9                                                          
+234U  cG $Ice(K)=0.1%.                                                          
+234U   G 293.79    5  2.9    2  M1+E2     1.7    +6-3   0.42  8                 
+234U L G FL=1127.55                                                             
+234U S G KC=0.28 8$LC=0.109 7$MC=0.0283 15$NC=0.0076 4$OC=0.00181 11$           
+234U S G PC=0.000323 24$QC=1.38E-5 34                                           
+234U 2 G %IG=3.1 +10-9                                                          
+234U  cG $Ice(K)=1.8%; K:L1:L2:L3:M1:N1=18:3:3:1:2:0.8.                         
+234U   G 295.91    8  0.14   2  [M1+E2]                 0.6   4                 
+234U L G FL=1125.29                                                             
+234U S G KC=0.5 4$LC=0.12 4$MC=0.031 7$NC=0.0084 20$OC=0.0020 5$PC=3.7E-4 12$   
+234U S G QC=2.2E-5 17                                                           
+234U 2 G %IG=0.15 +6-5                                                          
+234U   G 330.40    5  0.3    AP [E1]                    0.03184             @   
+234U S G KC=0.0254 4$LC=0.00484 7$MC=0.001165 16$NC=0.000312 4$OC=7.45E-5 10$   
+234U S G PC=1.379E-5 19$QC=9.01E-7 13                                           
+234U 2 G %IG AP 0.32                                                            
+234U  cG RI$measured by 1968Bj06 in delay coincidence with 131|g.               
+234U   G 351.9     1  0.40   3  E2                      0.117516                
+234U S G KC=0.0555 8$LC=0.0455 6$MC=0.01222 17$NC=0.00331 5$OC=0.000773 11$     
+234U S G PC=0.0001335 19$QC=3.15E-6 4                                           
+234U 2 G %IG=0.42 +15-13                                                        
+234U  cG $Ice(K)=0.03%.                                                         
+234U   G 397.7     3  0.026  6  [M2]                    1.349 19                
+234U L G FL=1023.92                                                             
+234U S G KC=0.986 14$LC=0.270 4$MC=0.0687 10$NC=0.01869 27$OC=0.00454 6$        
+234U S G PC=0.000864 12$QC=6.46E-5 9                                            
+234U 2 G %IG=0.028 +15-12                                                       
+234U   G 458.68    5  1.10   6  M1+E2     1.4    4      0.14  4                 
+234U S G KC=0.107 35$LC=0.028 5$MC=0.0071 11$NC=0.00191 30$OC=0.00046 7$        
+234U S G PC=8.5E-5 15$QC=5.1E-6 16                                              
+234U 2 G %IG=1.2 +4-3                                                           
+234U  cG $Ice(K)=0.17%; K/L=17/6.                                               
+234U   G 1125.2    1  0.35   7  [E1]                   0.003054                 
+234U S G KC=0.002499 35$LC=0.000418 6$MC=9.91E-5 14$NC=2.66E-5 4$OC=6.43E-6 9$  
+234U S G PC=1.230E-6 17$QC=9.60E-8 13                                           
+234U 2 G %IG=0.37 +18-15                                                        
+234U   G 1277.7    2  0.043  7  [M2]                    0.04737                 
+234U F G FLAG=I                                                                 
+234U S G KC=0.0370 5$LC=0.00771 11$MC=0.001884 26$NC=0.000509 7$                
+234U S G OC=0.0001237 17$PC=2.380E-5 33$QC=1.863E-6 26                          
+234U 2 G %IG=0.046 +21-17                                                       
+234U   L 1447.51   7  5-                                                    G   
+234U   G 275.04    10                                                       *   
+234U L G FL=1172.05                                                             
+234U   G 320.4     1  0.050  6  [E2,M1]                 0.49  34                
+234U L G FL=1127.55                                                             
+234U S G KC=0.37 30$LC=0.096 32$MC=0.024 7$NC=0.0065 18$OC=0.0016 5$            
+234U S G PC=2.9E-4 10$QC=1.8E-5 14                                              
+234U 2 G %IG=0.053 +21-18                                                       
+234U   G 1151.4    3  0.031  9  [E1]                   0.002944             *   
+234U S G KC=0.002403 34$LC=0.000402 6$MC=9.51E-5 13$NC=2.55E-5 4$OC=6.18E-6 9$  
+234U S G PC=1.181E-6 17$QC=9.24E-8 13                                           
+234U 2 G %IG=0.033 +20-15                                                       
+234U   B             0.11    3           9.36    12                             
+234U S B EAV=229.5 14                                                           
+234U   L 1456.83   6  (2-)                                                  J   
+234U   G 468.0     1                                                        *   
+234U L G FL=989.437                                                             
+234U  cG $A 468.0|g with I|g=(1.00 {I9})[I|g(1414|g)] observed in               
+234U 2cG {+234}Pa(1.159-min) |b{+-} decay has been placed elsewhere. The        
+234U 3cG intensity of the 468.0-keV |g ray seen in {+234}Pa(6.70-h) decay has   
+234U 4cG been assigned by the evaluators mostly to the 468.0|g deexciting the   
+234U 5cG 1537-keV level.                                                        
+234U   G 669.7     1  0.0005 LT                                             @   
+234U L G FL=786.30                                                              
+234U 2 G %IG LT 5.3E-4                                                          
+234U  cG RI$from |g-ray branching measured in {+234}Pa (1.159-min) |b{+-}       
+234U 2cG decay.                                                                 
+234U   G 1414.4    2  0.0026 LT                                                 
+234U L G FL=43.49                                                               
+234U 2 G %IG LT 0.0028                                                          
+234U   L 1486.17   12 (3-)                                                  J   
+234U   G 559.2     2  0.07   2  [E1]                   0.0108415                
+234U S G KC=0.00877 12$LC=0.001562 22$MC=0.000373 5$NC=0.0001000 14$            
+234U S G OC=2.407E-5 34$PC=4.53E-6 6$QC=3.25E-7 5                               
+234U 2 G %IG=0.07 +5-4                                                          
+234U   G 1342.9    2  0.012  4  [E1]                   2.32E-33                 
+234U S G KC=0.001852 26$LC=0.000307 4$MC=7.26E-5 10$NC=1.946E-5 27$             
+234U S G OC=4.72E-6 7$PC=9.05E-7 13$QC=7.17E-8 10                               
+234U 2 G %IG=0.013 +9-6                                                         
+234U   G 1442.8    2  0.030  6  [E1]                   2.12E-33                 
+234U S G KC=0.001643 23$LC=0.000271 4$MC=6.41E-5 9$NC=1.719E-5 24$OC=4.17E-6 6$ 
+234U S G PC=8.00E-7 11$QC=6.37E-8 9                                             
+234U 2 G %IG=0.032 +16-13                                                       
+234U   B             0.12    3           9.24    11                             
+234U S B EAV=216.0 15                                                           
+234U   L 1496.14   3  3+                                                    K   
+234U   G 221.83    10 0.07   2  [E2]                    0.513 7                 
+234U S G KC=0.1301 18$LC=0.280 4$MC=0.0767 11$NC=0.02082 29$OC=0.00481 7$       
+234U S G PC=0.000809 11$QC=9.55E-6 13                                           
+234U 2 G %IG=0.07 +5-4                                                          
+234U   G 330.40    5  0.45   AP M1+E2     0.7    AP     0.562 AP            @   
+234U L G FL=1165.41                                                             
+234U S G KC AP 0.431$LC AP 0.0980$MC AP 0.02421$NC AP 0.00653$OC AP 0.001574$   
+234U S G PC AP 0.000297$QC AP 2.044E-5                                          
+234U 2 G %IG AP 0.48                                                            
+234U  cG $I|g(330.40|g)=0.75 {I5} was measured by 1986Ar05 for this doubly      
+234U 2cG placed |g ray.                                                         
+234U  cG $Ice(K)=0.2%; Ice(L1+L2)|<0.08%.                                       
+234U   G 369.50    5  2.40   15 M1                      0.565 8                 
+234U L G FL=1126.640                                                            
+234U S G KC=0.450 6$LC=0.0866 12$MC=0.02092 29$NC=0.00563 8$OC=0.001370 19$     
+234U S G PC=0.000264 4$QC=2.106E-5 29                                           
+234U 2 G %IG=2.5 8                                                              
+234U  cG $Ice(K)=1.4%; K:L1:M1=14:2.8:1.5                                       
+234U   G 426.95    5  0.44   3  [E1]                   0.0185426                
+234U S G KC=0.01491 21$LC=0.00274 4$MC=0.000658 9$NC=0.0001762 25$OC=4.23E-5 6$ 
+234U S G PC=7.90E-6 11$QC=5.42E-7 8                                             
+234U 2 G %IG=0.47 +16-14                                                        
+234U   G 472.3     1  0.35   2  [M1]                    0.290 4                 
+234U L G FL=1023.92                                                             
+234U S G KC=0.2315 32$LC=0.0443 6$MC=0.01069 15$NC=0.00288 4$OC=0.000700 10$    
+234U S G PC=0.0001350 19$QC=1.076E-5 15                                         
+234U 2 G %IG=0.37 +12-11                                                        
+234U   G 506.75    5  1.25   8  [E1]                   0.0131418                
+234U S G KC=0.01061 15$LC=0.001911 27$MC=0.000457 6$NC=0.0001225 17$            
+234U S G OC=2.94E-5 4$PC=5.53E-6 8$QC=3.91E-7 5                                 
+234U 2 G %IG=1.3 4                                                              
+234U   G 527.9     1  0.38   3  (M1)                    0.215030                
+234U S G KC=0.1716 24$LC=0.0328 5$MC=0.00790 11$NC=0.002127 30$OC=0.000517 7$   
+234U S G PC=9.98E-5 14$QC=7.96E-6 11                                            
+234U 2 G %IG=0.40 +14-12                                                        
+234U  cG $Ice(K)=0.07%.                                                         
+234U   G 569.5     1  8.0    8  M1                      0.175425                
+234U S G KC=0.1401 20$LC=0.0267 4$MC=0.00643 9$NC=0.001732 24$OC=0.000421 6$    
+234U S G PC=8.12E-5 11$QC=6.48E-6 9                                             
+234U 2 G %IG=8.5 +32-27                                                         
+234U  cG $Ice(K 568.9|g+569.5|g)=1.5%, Ice(L1)<0.50.                            
+234U  cG RI$Other measurement 10.0 {I31} (2006Al28).                            
+234U   G 646.5     1  0.11   1  [E1]                   0.0082212                
+234U L G FL=849.26                                                              
+234U S G KC=0.00668 9$LC=0.001170 16$MC=0.000279 4$NC=7.48E-5 10$               
+234U S G OC=1.803E-5 25$PC=3.41E-6 5$QC=2.497E-7 35                             
+234U 2 G %IG=0.12 4                                                             
+234U   G 1352.9    1  1.12   5  M1                     0.0176625                
+234U S G KC=0.01412 20$LC=0.00263 4$MC=0.000633 9$NC=0.0001705 24$OC=4.15E-5 6$ 
+234U S G PC=8.01E-6 11$QC=6.44E-7 9                                             
+234U 2 G %IG=1.2 +4-3                                                           
+234U  cG $Ice(K)=0.02%.                                                         
+234U   G 1452.7    1  0.78   5  [M1]                   0.0146821                
+234U S G KC=0.01169 16$LC=0.002179 31$MC=0.000524 7$NC=0.0001410 20$            
+234U S G OC=3.43E-5 5$PC=6.62E-6 9$QC=5.33E-7 7                                 
+234U 2 G %IG=0.83 +27-24                                                        
+234U   B             2.8     LT          7.9     GT                            ?
+234U S B EAV=212.6 14                                                           
+234U   L 1502.39   7  3,4+                                                      
+234U   G 1359.0    1  0.15   2                                                  
+234U 2 G %IG=0.16 +7-6                                                          
+234U   G 1458.9    1  0.09   2                                                  
+234U 2 G %IG=0.10 +5-4                                                          
+234U   B             0.26    4           8.87    7                              
+234U S B EAV=210.4 14                                                           
+234U  cB $E|b=680 {I20} (1968Bj06; from |b-|g coincidence)                      
+234U   L 1533.33   7  (4-)                                                  J   
+234U   G 464.2     1  0.030  10 [M1]                    0.304 4                 
+234U S G KC=0.2425 34$LC=0.0464 7$MC=0.01120 16$NC=0.00302 4$OC=0.000734 10$    
+234U S G PC=0.0001415 20$QC=1.128E-5 16                                         
+234U 2 G %IG=0.032 +21-16                                                       
+234U   G 543.8     1  0.13   2  [E2]                    0.03895                 
+234U S G KC=0.02471 35$LC=0.01049 15$MC=0.00273 4$NC=0.000739 10$               
+234U S G OC=0.0001743 24$PC=3.11E-5 4$QC=1.236E-6 17                            
+234U 2 G %IG=0.14 +6-5                                                          
+234U   G 1389.6    2  0.07   2  [E1]                   2.22E-33                 
+234U S G KC=0.001749 24$LC=0.000289 4$MC=6.84E-5 10$NC=1.834E-5 26$             
+234U S G OC=4.45E-6 6$PC=8.53E-7 12$QC=6.78E-8 9                                
+234U 2 G %IG=0.07 +5-4                                                          
+234U   B             0.26    4           8.81    7                              
+234U S B EAV=199.7 14                                                           
+234U   L 1537.25   3  4+                                                    K   
+234U   G 372.0     1  1.18   8  M1(+E2)   0.5    LT     0.51  5                 
+234U S G KC=0.40 4$LC=0.080 5$MC=0.0195 11$NC=0.00525 29$OC=0.00127 7$          
+234U S G PC=0.000244 15$QC=1.89E-5 18                                           
+234U 2 G %IG=1.3 4                                                              
+234U  cG $Ice(K)=0.5%; K:L1:M1=5:1.2:1.                                         
+234U   G 409.8     1  0.33   3  [E1]                   0.0201728                
+234U L G FL=1127.55                                                             
+234U S G KC=0.01620 23$LC=0.00300 4$MC=0.000720 10$NC=0.0001926 27$             
+234U S G OC=4.62E-5 6$PC=8.61E-6 12$QC=5.87E-7 8                                
+234U 2 G %IG=0.35 +13-11                                                        
+234U   G 446.6     1  0.11   1  [M1]                    0.338 5             *   
+234U S G KC=0.269 4$LC=0.0516 7$MC=0.01245 17$NC=0.00335 5$OC=0.000815 11$      
+234U S G PC=0.0001572 22$QC=1.253E-5 18                                         
+234U 2 G %IG=0.12 4                                                             
+234U   G 468.0     1  0.21   2  [E1]                   0.0153922            *   
+234U S G KC=0.01241 17$LC=0.002257 32$MC=0.000541 8$NC=0.0001447 20$            
+234U S G OC=3.48E-5 5$PC=6.51E-6 9$QC=4.54E-7 6                                 
+234U 2 G %IG=0.22 +8-7                                                          
+234U   G 513.4     1  0.73   AP [E1]                   0.0128018            @   
+234U L G FL=1023.787                                                            
+234U S G KC=0.01035 14$LC=0.001860 26$MC=0.000445 6$NC=0.0001192 17$            
+234U S G OC=2.87E-5 4$PC=5.38E-6 8$QC=3.81E-7 5                                 
+234U 2 G %IG AP 0.77                                                            
+234U  cG RI$this transition is assumed to be a doublet, feeding the 4+ and 3-   
+234U 2cG levels at 1023.7 and 1023.83 keV. The measured intensity of I|g(513.4  
+234U 3cG doublet)=1.10 {I7} has been divided by the evaluators by using the     
+234U 4cG theoretical K- conversion coefficients of |a(K)(M1 theory)=0.1974,     
+234U 5cG |a(K)(E1 theory)=0.01035, and the measured electron intensity of       
+234U 6cG Ice(K 513|g)=0.08.                                                     
+234U  cG $The ratio of the theoretical |g-ray reduced transition probabilities  
+234U 2cG of the 513.4-and 409.8-keV E1 transitions to the 3-, 4- members of     
+234U 3cG the K=2- band, respectively, yields I|g(513.4|g; E1)=1.47 {I14}.       
+234U   G 513.4     1  0.37   AP [M1]                    0.231732            @   
+234U L G FL=1023.92                                                             
+234U S G KC=0.1849 26$LC=0.0353 5$MC=0.00852 12$NC=0.002294 32$OC=0.000558 8$   
+234U S G PC=0.0001076 15$QC=8.58E-6 12                                          
+234U 2 G %IG AP 0.39                                                            
+234U  cG $The ratio of the theoretical reduced transition probabilities of the  
+234U 2cG 568.9- and 513.4-keV |g rays to the 3+ and 4+ members of the K=2+      
+234U 3cG band, respectively, and I|g(568.9|g)=3.5 {I4} yield I|g(513.4|g;       
+234U 4cG M1)=1.5 {I2}.                                                          
+234U   G 568.9     2  3.5    4  M1                      0.175925                
+234U S G KC=0.1404 20$LC=0.0268 4$MC=0.00645 9$NC=0.001737 24$OC=0.000422 6$    
+234U S G PC=8.15E-5 11$QC=6.50E-6 9                                             
+234U 2 G %IG=3.7 +15-12                                                         
+234U  cG RI$2.5 was deduced by 1968Bj06 from |g|g coincidence data.             
+234U  cG $Ice(K)=0.5%.                                                          
+234U   G 590.3     10 0.035  10 [E2,M1]                 0.10  6                 
+234U S G KC=0.07 5$LC=0.016 8$MC=0.0040 19$NC=0.0011 5$OC=2.6E-4 12$            
+234U S G PC=4.9E-5 25$QC=3.5E-6 24                                              
+234U 2 G %IG=0.037 +22-17                                                       
+234U  cG $Because of a poor fit to the level scheme, the uncertainty on E|g     
+234U 2cG has been increased to 1.0 keV. Uncertainty=0.1 keV is listed in        
+234U 3cG 1986Ar05. E|g=589.4 {I4} from adopted level energies.                  
+234U   G 685.1     2                                                        *   
+234U L G FL=851.74                                                              
+234U   G 1241.2    1  0.22   2  (E2)                   0.0074010                
+234U S G KC=0.00573 8$LC=0.001251 18$MC=0.000307 4$NC=8.28E-5 12$               
+234U S G OC=1.991E-5 28$PC=3.75E-6 5$QC=2.519E-7 35                             
+234U 2 G %IG=0.23 +9-7                                                          
+234U  cG $Ice(K)=0.0025%.                                                       
+234U   G 1393.9    1  2.0    1  M1                     0.0163423                
+234U S G KC=0.01304 18$LC=0.002433 34$MC=0.000585 8$NC=0.0001574 22$            
+234U S G OC=3.83E-5 5$PC=7.39E-6 10$QC=5.95E-7 8                                
+234U 2 G %IG=2.1 +7-6                                                           
+234U  cG $Ice(K 1394|g)+ Ice(L 1293|g)=0.035%; Ice(L 1394|g)+ Ice(K             
+234U 2cG 1493|g)=0.0047%; Ice(M 1394|g)=0.0021%.                                
+234U   G 1493.6    1  0.10   1  [E2]                   0.005317                 
+234U S G KC=0.00414 6$LC=0.000842 12$MC=0.0002050 29$NC=5.52E-5 8$              
+234U S G OC=1.331E-5 19$PC=2.524E-6 35$QC=1.794E-7 25                           
+234U 2 G %IG=0.11 4                                                             
+234U   B             1.0     LT          8.2     GT                            ?
+234U S B EAV=198.3 14                                                           
+234U  cB $Intensity balance at the 1537.2 level yields I|b{+-}=-0.4% {I8}       
+234U   L 1543.71   5  4+                                                    S   
+234U   G 474.2     2  0.035  10 [E1]                   0.0149921                
+234U S G KC=0.01209 17$LC=0.002195 31$MC=0.000526 7$NC=0.0001407 20$            
+234U S G OC=3.38E-5 5$PC=6.34E-6 9$QC=4.43E-7 6                                 
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 575.5     1  0.026  8  [E2,M1]                 0.10  7                 
+234U S G KC=0.08 6$LC=0.017 9$MC=0.0043 20$NC=0.0012 5$OC=2.8E-4 13$            
+234U S G PC=5.3E-5 26$QC=3.7E-6 26                                              
+234U 2 G %IG=0.028 +17-13                                                       
+234U   G 617.0     2  0.05   2  [E2]                    0.02944             *   
+234U S G KC=0.01967 28$LC=0.00720 10$MC=0.001856 26$NC=0.000502 7$              
+234U S G OC=0.0001188 17$PC=2.142E-5 30$QC=9.57E-7 13                           
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 1247.8    2  0.021  5  [E2]                   0.0073310                
+234U S G KC=0.00567 8$LC=0.001237 17$MC=0.000304 4$NC=8.18E-5 11$               
+234U S G OC=1.968E-5 28$PC=3.71E-6 5$QC=2.495E-7 35                             
+234U 2 G %IG=0.022 +12-10                                                       
+234U   G 1400.3    1  0.17   2  [E2,M1]                 0.011 5                 
+234U S G KC=0.009 4$LC=0.0017 7$MC=4.1E-4 17$NC=1.1E-4 5$OC=2.7E-5 11$          
+234U S G PC=5.1E-6 22$QC=3.9E-7 19                                              
+234U 2 G %IG=0.18 +7-6                                                          
+234U   G 1500.0    2  0.011  3  [E2]                   0.005287                 
+234U S G KC=0.00411 6$LC=0.000835 12$MC=0.0002032 28$NC=5.47E-5 8$              
+234U S G OC=1.320E-5 18$PC=2.502E-6 35$QC=1.780E-7 25                           
+234U 2 G %IG=0.012 +7-5                                                         
+234U   B             0.10    10          8.8     GE                             
+234U S B EAV=196.1 14                                                           
+234U   L 1548.11   7  (5)                                                       
+234U   G 452.4     3  0.026  8                                                  
+234U 2 G %IG=0.028 +17-13                                                       
+234U   G 478.6     1                                                        *   
+234U  cG $Placement uncertain                                                   
+234U   G 1252.6    2  0.017  7                                                  
+234U 2 G %IG=0.018 +14-10                                                       
+234U   L 1552.559  25 5+                2.20 NS   25                        L   
+234U  cL T$|b|g(t): (E|b>100)(131|g)(t) (1968Lo12)                              
+234U   G 131.30    1  17.5      E1                      0.265 4                 
+234U S G KC=0.2036 29$LC=0.0463 6$MC=0.01128 16$NC=0.00300 4$OC=0.000706 10$    
+234U S G PC=0.0001246 17$QC=6.48E-6 9                                           
+234U 2 G %IG=19                                                                 
+234U  cG $Ice(L1)=0.8%; L1:L2:L3:M2:M3=8:4:3:2:2.                               
+234U  cG RI$Other measurement 16.4 {I14} (2006Al28) (if not normalized to       
+234U 2cG I{-|g}(131.3|g)=17.5 as others).                                       
+234U   G 461.5     1  0.033  10 [E2,M1]                 0.18  13            *   
+234U S G KC=0.14 11$LC=0.032 15$MC=0.0080 34$NC=0.0022 9$OC=5.2E-4 22$          
+234U S G PC=1.0E-4 5$QC=7.E-6 5                                                 
+234U 2 G %IG=0.035 +22-17                                                       
+234U   G 529.1     3  0.09   3  [E2,M1]                 0.13  9             *   
+234U L G FL=1023.92                                                             
+234U S G KC=0.10 7$LC=0.022 11$MC=0.0054 24$NC=0.0015 7$OC=3.5E-4 16$           
+234U S G PC=6.7E-5 33$QC=4.6E-6 33                                              
+234U 2 G %IG=0.10 +6-5                                                          
+234U   G 584.1     1  0.17   2  [E2]                    0.03315                 
+234U S G KC=0.02171 30$LC=0.00845 12$MC=0.002189 31$NC=0.000592 8$              
+234U S G OC=0.0001399 20$PC=2.513E-5 35$QC=1.069E-6 15                          
+234U 2 G %IG=0.18 +7-6                                                          
+234U   G 604.6     3  0.05   2  [E2,M1]                 0.09  6                 
+234U S G KC=0.07 5$LC=0.015 8$MC=0.0037 18$NC=1.0E-3 5$OC=2.4E-4 12$            
+234U S G PC=4.6E-5 23$QC=3.3E-6 23                                              
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 1256.5    1  0.057  6  [M1,E2]                 0.014 7                 
+234U S G KC=0.011 6$LC=0.0022 10$MC=5.4E-4 24$NC=1.4E-4 6$OC=3.5E-5 16$         
+234U S G PC=6.7E-6 31$QC=5.2E-7 27                                              
+234U 2 G %IG=0.060 +23-20                                                       
+234U   G 1409.1    2  0.043  8                                                  
+234U 2 G %IG=0.046 +22-18                                                       
+234U   B             20.4    18          6.87    4                              
+234U S B EAV=193.1 14                                                           
+234U   L 1581.67   10 (5-)                                                  J   
+234U   G 558.0     2  0.09   2  [E2]                    0.03675             *   
+234U L G FL=1023.787                                                            
+234U S G KC=0.02358 33$LC=0.00970 14$MC=0.002520 35$NC=0.000682 10$             
+234U S G OC=0.0001609 23$PC=2.88E-5 4$QC=1.173E-6 16                            
+234U 2 G %IG=0.10 +5-4                                                          
+234U   G 619.0     2  0.035  10 [M1+E2]                 0.08  6                 
+234U S G KC=0.07 5$LC=0.014 7$MC=0.0035 16$NC=9.E-4 4$OC=2.3E-4 11$             
+234U S G PC=4.3E-5 22$QC=3.1E-6 21                                              
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 634.3     2                                                        *   
+234U   B             0.05    3           9.41    26                             
+234U S B EAV=183.2 14                                                           
+234U   L 1588.84   3  5+                                                    K   
+234U   G 394.1     1  0.09   1  [E1]                   0.0218731                
+234U S G KC=0.01755 25$LC=0.00326 5$MC=0.000784 11$NC=0.0002098 29$             
+234U S G OC=5.03E-5 7$PC=9.37E-6 13$QC=6.33E-7 9                                
+234U 2 G %IG=0.10 +4-3                                                          
+234U   G 461.5     1                                                        *   
+234U   G 498.0     1  0.06   1  [M1]                    0.251535            *   
+234U S G KC=0.2007 28$LC=0.0384 5$MC=0.00925 13$NC=0.002492 35$OC=0.000606 8$   
+234U S G PC=0.0001169 16$QC=9.32E-6 13                                          
+234U 2 G %IG=0.064 +29-24                                                       
+234U   G 519.6     1  0.38   3  [E1]                   0.0125118                
+234U S G KC=0.01011 14$LC=0.001815 25$MC=0.000434 6$NC=0.0001162 16$            
+234U S G OC=2.80E-5 4$PC=5.25E-6 7$QC=3.73E-7 5                                 
+234U 2 G %IG=0.40 +14-12                                                        
+234U   G 565.2     1  1.00   6  (M1)                    0.179025            *   
+234U L G FL=1023.92                                                             
+234U S G KC=0.1429 20$LC=0.0272 4$MC=0.00656 9$NC=0.001768 25$OC=0.000430 6$    
+234U S G PC=8.29E-5 12$QC=6.62E-6 9                                             
+234U 2 G %IG=1.06 +34-31                                                        
+234U  cG $Ice(K)=0.15%.                                                         
+234U   G 1292.8    1  0.45   3  M1                     0.0199028                
+234U S G KC=0.01592 22$LC=0.00297 4$MC=0.000715 10$NC=0.0001925 27$             
+234U S G OC=4.68E-5 7$PC=9.04E-6 13$QC=7.27E-7 10                               
+234U 2 G %IG=0.48 +16-14                                                        
+234U  cG $Ice(K)=0.0074%.                                                       
+234U   G 1445.4    1  0.31   3  [M1]                   0.0148821                
+234U S G KC=0.01185 17$LC=0.002208 31$MC=0.000531 7$NC=0.0001429 20$            
+234U S G OC=3.48E-5 5$PC=6.71E-6 9$QC=5.40E-7 8                                 
+234U 2 G %IG=0.33 +12-11                                                        
+234U   B             0.8     LT          8.2     GT                             
+234U S B EAV=180.8 14                                                           
+234U  cB $Intensity balance at the 1588.85 level yields I|b=-0.1% {I8}.         
+234U   L 1619.47   9  (6+)                                                  L   
+234U   G 357.9     1  0.035  10 [M1,E2]                 0.36  25                
+234U S G KC=0.27 22$LC=0.069 26$MC=0.017 6$NC=0.0046 15$OC=0.0011 4$            
+234U S G PC=2.1E-4 8$QC=1.3E-5 10                                               
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 446.6     1                                                        *  ?
+234U L G FL=1172.05                                                             
+234U   G 529.1     3                                                        *  ?
+234U   G 657.4     1  0.38   3                                                 ?
+234U L G FL=962.56                                                              
+234U 2 G %IG=0.40 +14-12                                                        
+234U  cG $Placement of 657.4|g between 1619-keV level (J|p=6+, K=5) and the     
+234U 2cG 962-keV level (J|p=5-, K=0 octupole band) was suggested by 1986Ar05    
+234U 3cG from (99|g)(|g) coincidences observed. No analogous transition was     
+234U 4cG seen from the 5+ member of the K=5 band to any of the K=0              
+234U 5cG octupole-vibrational band states.                                      
+234U   G 1475.8    2  0.008  3                                                  
+234U 2 G %IG=0.009 +6-5                                                         
+234U   B             0.036   21          9.54    25                            ?
+234U S B EAV=169.6 12                                                           
+234U  cB $E|b=576 {I10} (1959De30), I|b=13.2%                                   
+234U   L 1650.05   12 (6-)                                                  J   
+234U   G 553.7     1  0.043  15 [E1]                   0.0110515                
+234U S G KC=0.00894 13$LC=0.001594 22$MC=0.000381 5$NC=0.0001020 14$            
+234U S G OC=2.456E-5 34$PC=4.62E-6 6$QC=3.31E-7 5                               
+234U 2 G %IG=0.046 +31-23                                                       
+234U   G 1354.6    2  0.13   3  [E1]                   2.29E-33                 
+234U S G KC=0.001826 26$LC=0.000302 4$MC=7.15E-5 10$NC=1.917E-5 27$             
+234U S G OC=4.65E-6 7$PC=8.91E-7 12$QC=7.06E-8 10                               
+234U 2 G %IG=0.14 +7-6                                                          
+234U   B             0.19    4           8.70    9                           1U 
+234U S B EAV=160.4 13                                                           
+234U   L 1653.35   7  (3+)                                                      
+234U   G 629.4     1  0.34   5  (M1)                    0.134219                
+234U L G FL=1023.92                                                             
+234U S G KC=0.1072 15$LC=0.02037 29$MC=0.00491 7$NC=0.001322 19$OC=0.000322 5$  
+234U S G PC=6.20E-5 9$QC=4.95E-6 7                                              
+234U 2 G %IG=0.36 +16-13                                                        
+234U  cG $Ice(K)=0.05%.                                                         
+234U   G 663.9     1  0.52   7  [E1]                   0.0078211                
+234U S G KC=0.00636 9$LC=0.001111 16$MC=0.000265 4$NC=7.09E-5 10$               
+234U S G OC=1.711E-5 24$PC=3.24E-6 5$QC=2.381E-7 33                             
+234U 2 G %IG=0.55 +23-19                                                        
+234U   G 1510.1    2  0.009  LT                                                 
+234U 2 G %IG LT 0.0095                                                          
+234U   B             0.99    13          7.94    6                              
+234U S B EAV=159.0 14                                                           
+234U  cB $E|b=530 {I20} (1956On07), 550 {I100} (1968Bj06), 512 {I30}            
+234U 2cB (1968Bj06; from |b-|g coincidence)                                     
+234U  cB $I|b=27% (1956On07), 63% (1968Bj06)                                    
+234U   L 1693.429  30 5-                                                    N   
+234U   G 140.91    3  0.30   3  [E1]                    0.224431                
+234U S G KC=0.1732 24$LC=0.0386 5$MC=0.00940 13$NC=0.002504 35$OC=0.000589 8$   
+234U S G PC=0.0001046 15$QC=5.55E-6 8                                           
+234U 2 G %IG=0.32 +12-10                                                        
+234U   G 272.28    5  1.05   10 M1+E2     1.0    LT     1.05  26                
+234U S G KC=0.80 24$LC=0.182 20$MC=0.045 4$NC=0.0121 11$OC=0.00291 28$          
+234U S G PC=0.00055 7$QC=3.8E-5 11                                              
+234U 2 G %IG=1.1 4                                                              
+234U  cG $Ice(K)=0.9%; K:L1:M1=9:3:0.8.                                         
+234U   G 416.1     1  0.035  10 [E2]                    0.074610                
+234U S G KC=0.0405 6$LC=0.02508 35$MC=0.00666 9$NC=0.001805 25$OC=0.000423 6$   
+234U S G PC=7.39E-5 10$QC=2.174E-6 30                                           
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 478.6     1  0.12   1  [E1]                   0.0147221            *   
+234U S G KC=0.01187 17$LC=0.002153 30$MC=0.000516 7$NC=0.0001380 19$            
+234U S G OC=3.32E-5 5$PC=6.22E-6 9$QC=4.35E-7 6                                 
+234U 2 G %IG=0.13 +5-4                                                          
+234U   G 498.0     1                                                        *   
+234U L G FL=1194.76                                                             
+234U   G 521.4     1  0.72   5  [E1]                   0.0124217                
+234U S G KC=0.01004 14$LC=0.001802 25$MC=0.000431 6$NC=0.0001154 16$            
+234U S G OC=2.78E-5 4$PC=5.22E-6 7$QC=3.70E-7 5                                 
+234U 2 G %IG=0.76 +25-23                                                        
+234U   G 565.2     1                                                        *   
+234U L G FL=1127.55                                                             
+234U   G 602.6     1  0.52   3  [E1]                   0.0093913                
+234U S G KC=0.00762 11$LC=0.001345 19$MC=0.000321 4$NC=8.60E-5 12$              
+234U S G OC=2.071E-5 29$PC=3.91E-6 5$QC=2.84E-7 4                               
+234U 2 G %IG=0.55 +18-16                                                        
+234U   G 624.2     1  0.34   3  (M1+E2)   0.7    AP     0.1015AP                
+234U S G KC AP 0.0799$LC AP 0.01627$MC AP 0.00396$NC AP 0.001067$               
+234U S G OC AP 0.000258$PC AP 4.94E-5$QC AP 3.71E-6                             
+234U 2 G %IG=0.36 +13-11                                                        
+234U  cG $Ice(K)=0.05%.                                                         
+234U   G 669.7     1  0.96   5  [E1]                   0.0077011            @   
+234U L G FL=1023.92                                                             
+234U S G KC=0.00626 9$LC=0.001092 15$MC=0.000260 4$NC=6.98E-5 10$               
+234U S G OC=1.683E-5 24$PC=3.18E-6 4$QC=2.344E-7 33                             
+234U 2 G %IG=1.02 +32-29                                                        
+234U   G 730.9     2  0.61   8  [M1,E2]                 0.055 35                
+234U S G KC=0.043 29$LC=0.009 5$MC=0.0022 11$NC=6.0E-4 29$OC=1.4E-4 7$          
+234U S G PC=2.7E-5 14$QC=2.0E-6 13                                              
+234U 2 G %IG=0.65 +27-22                                                        
+234U   G 745.9     1  0.31   3  [E1]                   0.006319                 
+234U S G KC=0.00514 7$LC=0.000888 12$MC=0.0002114 30$NC=5.66E-5 8$              
+234U S G OC=1.367E-5 19$PC=2.59E-6 4$QC=1.937E-7 27                             
+234U 2 G %IG=0.33 +12-11                                                        
+234U   G 844.1     1  0.41   3  [E2]                   0.0154022                
+234U L G FL=849.26                                                              
+234U S G KC=0.01127 16$LC=0.00309 4$MC=0.000777 11$NC=0.0002097 29$             
+234U S G OC=5.01E-5 7$PC=9.23E-6 13$QC=5.19E-7 7                                
+234U 2 G %IG=0.44 +15-13                                                        
+234U   G 1397.5    2  0.08   2  [E1]                   2.20E-33                 
+234U S G KC=0.001733 24$LC=0.000286 4$MC=6.78E-5 9$NC=1.816E-5 25$OC=4.41E-6 6$ 
+234U S G PC=8.45E-7 12$QC=6.71E-8 9                                             
+234U 2 G %IG=0.09 +5-4                                                          
+234U   G 1550.1    1  0.07   1  [E1]                   1.96E-33                 
+234U S G KC=0.001460 20$LC=0.0002401 34$MC=5.68E-5 8$NC=1.521E-5 21$            
+234U S G OC=3.69E-6 5$PC=7.09E-7 10$QC=5.68E-8 8                                
+234U 2 G %IG=0.074 +32-26                                                       
+234U   B             7.3     8           6.959   49                             
+234U S B EAV=146.0 13                                                           
+234U   L 1722.88   4  3-                                                    P   
+234U   G 595.4     2  0.09   2  [E2]                    0.03174                 
+234U L G FL=1127.55                                                             
+234U S G KC=0.02097 29$LC=0.00799 11$MC=0.002065 29$NC=0.000558 8$              
+234U S G OC=0.0001321 19$PC=2.376E-5 33$QC=1.028E-6 14                          
+234U 2 G %IG=0.10 +5-4                                                          
+234U   G 653.7     1  0.45   6  M1                      0.121317            *   
+234U S G KC=0.0969 14$LC=0.01840 26$MC=0.00443 6$NC=0.001194 17$OC=0.000290 4$  
+234U S G PC=5.60E-5 8$QC=4.47E-6 6                                              
+234U 2 G %IG=0.48 +20-17                                                        
+234U  cG $Ice(K)=0.05%.                                                         
+234U   G 699.03    5  3.5    2  M1                      0.101514            *   
+234U L G FL=1023.787                                                            
+234U S G KC=0.0811 11$LC=0.01537 22$MC=0.00370 5$NC=0.000997 14$                
+234U S G OC=0.0002424 34$PC=4.68E-5 7$QC=3.74E-6 5                              
+234U 2 G %IG=3.7 +12-11                                                         
+234U  cG $Ice(K)=0.3%, Ice(L1)=0.17%.                                           
+234U   G 733.39    5  6.7    4  M1                      0.089313                
+234U S G KC=0.07139 99$LC=0.01351 19$MC=0.00325 5$NC=0.000876 12$               
+234U S G OC=0.0002131 30$PC=4.11E-5 6$QC=3.29E-6 5                              
+234U 2 G %IG=7.1 +23-21                                                         
+234U  cG $Ice(K)=0.6%, Ice(L1)|<0.15%.                                          
+234U   G 761.0     2  0.07   2  [E2]                   0.0189427                
+234U L G FL=962.56                                                              
+234U S G KC=0.01353 19$LC=0.00403 6$MC=0.001023 14$NC=0.000276 4$OC=6.57E-5 9$  
+234U S G PC=1.204E-5 17$QC=6.33E-7 9                                            
+234U 2 G %IG=0.07 +5-4                                                          
+234U  cG $E|g=760.3 {I2} from level scheme.                                     
+234U   G 874.0     3  0.035  7  [E2,M1]                 0.035 21                
+234U L G FL=849.26                                                              
+234U S G KC=0.028 17$LC=0.0056 28$MC=0.0014 7$NC=3.7E-4 18$OC=9.E-5 4$          
+234U S G PC=1.7E-5 9$QC=1.3E-6 8                                                
+234U 2 G %IG=0.037 +18-15                                                       
+234U   G 1679.5    1  0.074  16                                                 
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.08 +4-3                                                          
+234U   B             12.9    12          6.626   42                             
+234U S B EAV=136.4 13                                                           
+234U   L 1723.42   3  4+                                                    M   
+234U   G 134.61    2  0.11   2  M1                      9.50  13                
+234U S G KC=7.54 11$LC=1.480 21$MC=0.358 5$NC=0.0965 14$OC=0.02347 33$          
+234U S G PC=0.00453 6$QC=0.000362 5                                             
+234U 2 G %IG=0.12 +6-5                                                          
+234U  cG $Ice(L1)=0.3%; L1:L2:L3=10:<7:<4.                                      
+234U   G 170.85    2  0.49   5  M1                      4.83  7                 
+234U S G KC=3.84 5$LC=0.749 10$MC=0.1812 25$NC=0.0488 7$OC=0.01188 17$          
+234U S G PC=0.002290 32$QC=0.0001829 26                                         
+234U 2 G %IG=0.52 +19-17                                                        
+234U  cG $Ice(K)=2%, Ice(L1)=0.4%.                                              
+234U   G 179.80    8  0.043  15 [M1]                    4.19  6                 
+234U S G KC=3.33 5$LC=0.648 9$MC=0.1567 22$NC=0.0422 6$OC=0.01027 14$           
+234U S G PC=0.001981 28$QC=0.0001581 22                                         
+234U 2 G %IG=0.046 +31-23                                                       
+234U   G 186.15    2  1.71   10 M1                      3.79  5                 
+234U S G KC=3.02 4$LC=0.587 8$MC=0.1420 20$NC=0.0383 5$OC=0.00931 13$           
+234U S G PC=0.001795 25$QC=0.0001433 20                                         
+234U 2 G %IG=1.8 +6-5                                                           
+234U  cG $Ice(K)=7.5%; K:L1:L2:M1:N1=75:12:3:3:1.                               
+234U   G 227.25    3  5.6    3  M1                      2.167 30                
+234U S G KC=1.724 24$LC=0.335 5$MC=0.0809 11$NC=0.02179 31$OC=0.00530 7$        
+234U S G PC=0.001022 14$QC=8.15E-5 11                                           
+234U 2 G %IG=5.9 +19-17                                                         
+234U  cG $Ice(K)=10%; K:L1:L2:L3:M1:N1=100:25:2:1:8:2.                          
+234U   G 558.0     2                                                        *   
+234U   G 596.9     1                                                        *   
+234U   G 632.6     2  0.035  10 [E2,M1]                 0.08  5                 
+234U S G KC=0.06 4$LC=0.013 7$MC=0.0033 16$NC=9.E-4 4$OC=2.1E-4 10$             
+234U S G PC=4.1E-5 21$QC=2.9E-6 20                                              
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 699.03    5                                                        *   
+234U L G FL=1023.92                                                             
+234U   G 755.0     1  1.18   6  (E2,M1)                 0.051 32            *   
+234U S G KC=0.040 26$LC=0.008 4$MC=0.0020 10$NC=5.5E-4 26$OC=1.3E-4 7$          
+234U S G PC=2.5E-5 13$QC=1.8E-6 12                                              
+234U 2 G %IG=1.3 4                                                              
+234U  cG $Ice(K)=0.04%.                                                         
+234U   G 796.1     1  2.5    2  [E2]                   0.0173024                
+234U L G FL=926.74                                                              
+234U S G KC=0.01249 17$LC=0.00359 5$MC=0.000906 13$NC=0.0002446 34$             
+234U S G OC=5.83E-5 8$PC=1.071E-5 15$QC=5.80E-7 8                               
+234U 2 G %IG=2.7 +9-8                                                           
+234U   G 1426.9    1  0.16   2                                                  
+234U L G FL=296.08                                                              
+234U 2 G %IG=0.17 +7-6                                                          
+234U   G 1579.9    1  0.07   2                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.07 +5-4                                                          
+234U   B             34      4           6.20    5                              
+234U S B EAV=136.2 15                                                           
+234U  cB $E|b=477 {I10} (1959De30), I|b=16.0% (1959De30)                        
+234U   L 1737.43   7  3+                                                        
+234U   G 713.7     1  0.14   2  [E1]                   0.0068410            *   
+234U L G FL=1023.787                                                            
+234U S G KC=0.00557 8$LC=0.000966 14$MC=0.0002301 32$NC=6.16E-5 9$              
+234U S G OC=1.488E-5 21$PC=2.82E-6 4$QC=2.094E-7 29                             
+234U 2 G %IG=0.15 +6-5                                                          
+234U   G 748.1     3  0.10   2  [E1]                   0.006289                 
+234U S G KC=0.00511 7$LC=0.000883 12$MC=0.0002102 29$NC=5.63E-5 8$              
+234U S G OC=1.360E-5 19$PC=2.58E-6 4$QC=1.927E-7 27                             
+234U 2 G %IG=0.11 +5-4                                                          
+234U   G 1594.0    1  0.30   2  M1,E2                   0.008234                
+234U S G KC=0.0064 27$LC=0.0012 5$MC=2.9E-4 12$NC=7.9E-5 31$OC=1.9E-5 8$        
+234U S G PC=3.7E-6 15$QC=2.9E-7 13                                              
+234U 2 G %IG=0.32 +11-10                                                        
+234U  cG $Ice(K)=0.0033%.                                                       
+234U   G 1693.8    2  0.67   7                                                  
+234U 2 G %IG=0.71 +27-23                                                        
+234U   B             1.20    14          7.61    5                              
+234U S B EAV=131.7 13                                                           
+234U   L 1738.18   6  (3+)                                                      
+234U   G 612.0     1  0.37   3  (M1)                    0.144720                
+234U L G FL=1126.640                                                            
+234U S G KC=0.1156 16$LC=0.02197 31$MC=0.00530 7$NC=0.001426 20$OC=0.000347 5$  
+234U S G PC=6.69E-5 9$QC=5.34E-6 7                                              
+234U 2 G %IG=0.39 +14-12                                                        
+234U  cG $Ice(K)=0.09%.                                                         
+234U   G 811.5     1  0.12   1  [M1,E2]                 0.042 26                
+234U S G KC=0.033 21$LC=0.0069 34$MC=0.0017 8$NC=4.5E-4 22$OC=1.1E-4 5$         
+234U S G PC=2.1E-5 11$QC=1.5E-6 10                                              
+234U 2 G %IG=0.13 +5-4                                                          
+234U   G 1695.0    3  0.26   6                                                  
+234U 2 G %IG=0.28 +15-12                                                        
+234U   B             0.81    11          7.78    6                              
+234U S B EAV=131.4 13                                                           
+234U   L 1761.86   6  (4-)                                                  P   
+234U   G 634.3     2  0.13   2  [M1]                    0.131518            *   
+234U S G KC=0.1050 15$LC=0.01995 28$MC=0.00481 7$NC=0.001295 18$OC=0.000315 4$  
+234U S G PC=6.07E-5 9$QC=4.85E-6 7                                              
+234U 2 G %IG=0.14 +6-5                                                          
+234U   G 692.6     1  1.20   7  (M1)                    0.104015                
+234U S G KC=0.0831 12$LC=0.01575 22$MC=0.00379 5$NC=0.001022 14$                
+234U S G OC=0.0002485 35$PC=4.79E-5 7$QC=3.83E-6 5                              
+234U 2 G %IG=1.3 4                                                              
+234U  cG $Ice(K)=0.15%.                                                         
+234U   G 738.0     1  1.12   7  (M1)                    0.087812                
+234U L G FL=1023.787                                                            
+234U S G KC=0.0702 10$LC=0.01329 19$MC=0.00320 4$NC=0.000862 12$                
+234U S G OC=0.0002096 29$PC=4.04E-5 6$QC=3.23E-6 5                              
+234U 2 G %IG=1.2 4                                                              
+234U  cG $Ice(K)=0.15%.                                                         
+234U   G 772.4     2  0.07   2  [E2]                   0.0183826                
+234U S G KC=0.01318 18$LC=0.00388 5$MC=0.000983 14$NC=0.000265 4$OC=6.32E-5 9$  
+234U S G PC=1.158E-5 16$QC=6.15E-7 9                                            
+234U 2 G %IG=0.07 +5-4                                                          
+234U   G 792.8     3  0.043  10 [E1]                   0.005658                 
+234U S G KC=0.00460 6$LC=0.000791 11$MC=0.0001882 26$NC=5.04E-5 7$              
+234U S G OC=1.218E-5 17$PC=2.314E-6 32$QC=1.741E-7 24                           
+234U 2 G %IG=0.046 +25-19                                                       
+234U   G 1618.3    2  0.009  3                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.010 +6-5                                                         
+234U   B             3.0     3           7.137   46                             
+234U S B EAV=123.9 13                                                           
+234U   L 1770.80   9  (3+)                                                  T   
+234U   G 802.3     2  0.030  8  [M1]                    0.070310                
+234U S G KC=0.0563 8$LC=0.01062 15$MC=0.00256 4$NC=0.000689 10$OC=0.0001675 23$ 
+234U S G PC=3.23E-5 5$QC=2.59E-6 4                                              
+234U 2 G %IG=0.032 +19-14                                                       
+234U   G 1627.3    1  0.073  8                                                  
+234U 2 G %IG=0.077 +30-26                                                       
+234U   G 1727.8    2  0.019  4                                                  
+234U 2 G %IG=0.020 +10-8                                                        
+234U   B             0.134   18          8.46    6                              
+234U S B EAV=121.0 13                                                           
+234U   L 1782.57   3  5+                                                    M   
+234U   G 59.19     5  0.031  10 [M1+E2]                 9.E1  7                 
+234U L G FL=1723.42                                                             
+234U S G LC=7.E1 5$MC=18 14$NC=5 4$OC=1.1 9$PC=0.19 14$QC=0.0024 15             
+234U 2 G %IG=0.033 +21-16                                                       
+234U   G 193.73    3  0.48   6  (M1+E2)                 2.1   13                
+234U L G FL=1588.84                                                             
+234U S G KC=1.4 13$LC=0.510 16$MC=0.132 5$NC=0.0356 15$OC=0.00844 17$           
+234U S G PC=0.00152 9$QC=7.E-5 6                                                
+234U 2 G %IG=0.51 +21-17                                                        
+234U  cG $Ice(L1)=0.3%.                                                         
+234U   G 245.37    2  0.73   8  M1                      1.749 24                
+234U S G KC=1.392 19$LC=0.270 4$MC=0.0652 9$NC=0.01757 25$OC=0.00427 6$         
+234U S G PC=0.000824 12$QC=6.57E-5 9                                            
+234U 2 G %IG=0.77 +30-26                                                        
+234U  cG $Ice(K)=1.5%, K/L=5.                                                   
+234U   G 360.6     3  0.017  6  [E1]                    0.02644                 
+234U S G KC=0.02110 30$LC=0.00397 6$MC=0.000955 13$NC=0.000256 4$OC=6.12E-5 9$  
+234U S G PC=1.136E-5 16$QC=7.55E-7 11                                           
+234U 2 G %IG=0.018 +12-9                                                        
+234U   G 617.0     2                                                        *  ?
+234U   G 655.2     2  0.13   2  [E1]                   0.0080211                
+234U L G FL=1127.55                                                             
+234U S G KC=0.00651 9$LC=0.001140 16$MC=0.000272 4$NC=7.28E-5 10$               
+234U S G OC=1.756E-5 25$PC=3.32E-6 5$QC=2.438E-7 34                             
+234U 2 G %IG=0.14 +6-5                                                          
+234U   G 758.9     1  0.24   2  [M1,E2]                 0.050 31                
+234U L G FL=1023.92                                                             
+234U S G KC=0.039 26$LC=0.008 4$MC=0.0020 10$NC=5.4E-4 26$OC=1.3E-4 6$          
+234U S G PC=2.5E-5 13$QC=1.8E-6 12                                              
+234U 2 G %IG=0.25 +9-8                                                          
+234U   G 814.2     1  0.30   2  [E2]                   0.0165423                
+234U S G KC=0.01201 17$LC=0.00338 5$MC=0.000854 12$NC=0.0002304 32$             
+234U S G OC=5.50E-5 8$PC=1.011E-5 14$QC=5.56E-7 8                               
+234U 2 G %IG=0.32 +11-10                                                        
+234U   G 1485.4    2  0.029  6  [M1]                   0.0138719                
+234U L G FL=296.08                                                              
+234U S G KC=0.01102 15$LC=0.002053 29$MC=0.000494 7$NC=0.0001329 19$            
+234U S G OC=3.23E-5 5$PC=6.24E-6 9$QC=5.03E-7 7                                 
+234U 2 G %IG=0.031 +16-12                                                       
+234U   G 1638.1    1  0.20   1  (M1)                   0.0108315                
+234U L G FL=143.39                                                              
+234U S G KC=0.00850 12$LC=0.001581 22$MC=0.000380 5$NC=0.0001023 14$            
+234U S G OC=2.489E-5 35$PC=4.81E-6 7$QC=3.88E-7 5                               
+234U 2 G %IG=0.21 +7-6                                                          
+234U  cG M$Ice(K)=0.0023%                                                       
+234U   B             8       3           6.64    16                             
+234U S B EAV=117.3 13                                                           
+234U   L 1784.20   13 4+                                                        
+234U   G 857.7     2  0.035  7  [E2]                   0.0149321                
+234U S G KC=0.01095 15$LC=0.00297 4$MC=0.000746 10$NC=0.0002012 28$             
+234U S G OC=4.80E-5 7$PC=8.87E-6 12$QC=5.03E-7 7                                
+234U 2 G %IG=0.037 +18-15                                                       
+234U   G 1488.0    2  0.013  5                                                  
+234U 2 G %IG=0.014 +10-8                                                        
+234U   G 1640.5    3  0.010  3                                                  
+234U 2 G %IG=0.011 +7-5                                                         
+234U   B             0.063   12          8.74    8                              
+234U S B EAV=116.8 13                                                           
+234U   L 1793.05   6  4+                                                        
+234U   G 240.20    10 0.05   2  [M1,E2]                 1.1   7                 
+234U S G KC=0.8 7$LC=0.24 4$MC=0.062 7$NC=0.0168 19$OC=0.0040 5$PC=0.00073 15$  
+234U S G QC=3.9E-5 31                                                           
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 769.1     1  0.18   1  [M1,E2]                 0.049 30                
+234U L G FL=1023.92                                                             
+234U S G KC=0.038 25$LC=0.008 4$MC=0.0019 9$NC=5.2E-4 25$OC=1.3E-4 6$           
+234U S G PC=2.4E-5 12$QC=1.8E-6 11                                              
+234U 2 G %IG=0.19 6                                                             
+234U   G 1496.0    2  0.035  8                                                  
+234U L G FL=296.08                                                              
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.037 +20-16                                                       
+234U   G 1650.2    2  0.005  LT                                                 
+234U 2 G %IG LT 0.0053                                                          
+234U   G 1750.0    1  0.062  7                                                  
+234U L G FL=43.49                                                               
+234U 2 G %IG=0.066 +26-22                                                       
+234U   B             0.42    8           7.89    8                              
+234U S B EAV=114.0 13                                                           
+234U   L 1811.63   6  4+                                                    T   
+234U   G 596.9     1  0.19   2  [M1]                    0.154722            *   
+234U S G KC=0.1235 17$LC=0.02350 33$MC=0.00566 8$NC=0.001525 21$OC=0.000371 5$  
+234U S G PC=7.16E-5 10$QC=5.71E-6 8                                             
+234U 2 G %IG=0.20 +8-7                                                          
+234U   G 683.9     2  0.15   3  [E1]                   0.0074010                
+234U L G FL=1127.55                                                             
+234U S G KC=0.00602 8$LC=0.001049 15$MC=0.0002499 35$NC=6.70E-5 9$              
+234U S G OC=1.615E-5 23$PC=3.06E-6 4$QC=2.258E-7 32                             
+234U 2 G %IG=0.16 +8-6                                                          
+234U   G 685.1     2  0.14   3  [E2]                   0.0235033            *   
+234U L G FL=1126.640                                                            
+234U S G KC=0.01631 23$LC=0.00535 8$MC=0.001369 19$NC=0.000370 5$OC=8.78E-5 12$ 
+234U S G PC=1.596E-5 22$QC=7.77E-7 11                                           
+234U 2 G %IG=0.15 +8-6                                                          
+234U   G 848.9     2  0.026  7  [E1]                   0.005007                 
+234U S G KC=0.00408 6$LC=0.000696 10$MC=0.0001655 23$NC=4.43E-5 6$              
+234U S G OC=1.072E-5 15$PC=2.039E-6 29$QC=1.547E-7 22                           
+234U 2 G %IG=0.028 +16-13                                                       
+234U   G 863.2     2  0.07   2  [E2,M1]                 0.036 22                
+234U L G FL=947.60                                                              
+234U S G KC=0.029 18$LC=0.0058 29$MC=0.0014 7$NC=3.8E-4 18$OC=9.E-5 5$          
+234U S G PC=1.8E-5 9$QC=1.3E-6 8                                                
+234U 2 G %IG=0.07 +5-4                                                          
+234U   G 960.0     1  0.07   1  [E2]                   0.0119917                
+234U L G FL=851.74                                                              
+234U S G KC=0.00899 13$LC=0.002252 32$MC=0.000562 8$NC=0.0001514 21$            
+234U S G OC=3.63E-5 5$PC=6.74E-6 9$QC=4.06E-7 6                                 
+234U 2 G %IG=0.074 +32-26                                                       
+234U   G 1515.6    2  0.07   1                                                  
+234U 2 G %IG=0.074 +32-26                                                       
+234U   G 1668.4    1  0.74   5  (M1)                   0.0103514                
+234U S G KC=0.00809 11$LC=0.001505 21$MC=0.000362 5$NC=9.74E-5 14$              
+234U S G OC=2.369E-5 33$PC=4.58E-6 6$QC=3.69E-7 5                               
+234U 2 G %IG=0.78 +26-23                                                        
+234U  cG $Ice(K)=0.0113%.                                                       
+234U   G 1768.0    3  0.019  4                                                  
+234U 2 G %IG=0.020 +10-8                                                        
+234U   B             1.64    16          7.227   45                             
+234U S B EAV=108.2 13                                                           
+234U   L 1843.88   17 3,4,5-                                                    
+234U   G 994.6     3  0.06   2                                                  
+234U 2 G %IG=0.06 +4-3                                                          
+234U   G 1700.5    2  0.10   1                                                  
+234U 2 G %IG=0.11 4                                                             
+234U   B             0.17    3           8.09    8                              
+234U S B EAV=98.1 13                                                            
+234U  cB $E|b=363 {I10} (1959De30), I|b=10.3% (1959De30)                        
+234U   L 1863.09   14 (5+)                                                  T   
+234U   G 1567.0    2  0.011  2                                                  
+234U 2 G %IG=0.012 +6-5                                                         
+234U   G 1719.7    2  0.017  5                                                  
+234U 2 G %IG=0.018 +11-9                                                        
+234U   B             0.029   7           8.78    11                             
+234U S B EAV=92.2 13                                                            
+234U  cB $E|b=320 {I20} (1956On07), I|b=32% (1956On07)                          
+234U   L 1881.75   7  4+                                                    R   
+234U   G 716.5     2  0.030  8  [M1,E2]                 0.06  4                 
+234U S G KC=0.045 30$LC=0.010 5$MC=0.0023 11$NC=6.3E-4 30$OC=1.5E-4 7$          
+234U S G PC=2.9E-5 15$QC=2.1E-6 14                                              
+234U 2 G %IG=0.032 +19-14                                                       
+234U   G 755.0     1                                                        *   
+234U L G FL=1126.640                                                            
+234U   G 1585.9    1  0.14   1                                                  
+234U 2 G %IG=0.15 5                                                             
+234U   G 1737.7    2  0.072  8                                                  
+234U 2 G %IG=0.076 +29-25                                                       
+234U   G 1838.0    2                                                        *  ?
+234U   B             0.26    3           7.75    5                              
+234U S B EAV=86.6 12                                                            
+234U   L 1916.28   9  3,4+                                                      
+234U   G 989.5     1  0.10   1                                                  
+234U 2 G %IG=0.11 4                                                             
+234U   G 1773.0    2  0.065  15                                                 
+234U 2 G %IG=0.07 +4-3                                                          
+234U   G 1872.8    2  0.034  8                                                  
+234U 2 G %IG=0.036 +20-15                                                       
+234U   B             0.21    3           7.68    7                              
+234U S B EAV=76.2 12                                                            
+234U  cB $E|b=274 {I10} (1959De30), 280 {I70} (1968Bj06)                        
+234U  cB $I|b=21.4% (1959De30), 12% (1968Bj06)                                  
+234U   L 1927.51   6  4+                                                        
+234U   G 165.61    5  0.07   2  [E1]                    0.153321                
+234U S G KC=0.1194 17$LC=0.0256 4$MC=0.00622 9$NC=0.001658 23$OC=0.000392 5$    
+234U S G PC=7.02E-5 10$QC=3.90E-6 5                                             
+234U 2 G %IG=0.07 +5-4                                                          
+234U  cG $Placed by 1986Ar05 between 4+ state at 1927.6 keV and 4- state (K=3)  
+234U 2cG at 1761.7 keV. No |g ray decaying to the 3- bandhead of this K=3 band  
+234U 3cG was observed.                                                          
+234U   G 308.6     2  0.020  5  [E2]                    0.172624                
+234U S G KC=0.07112 99$LC=0.0744 11$MC=0.02014 29$NC=0.00546 8$OC=0.001270 18$  
+234U S G PC=0.0002175 31$QC=4.26E-6 6                                           
+234U 2 G %IG=0.021 +12-9                                                        
+234U  cG $Placed by 1986Ar05 between 4+ state at 1927.6 keV and 6+ state at     
+234U 2cG 1619.5 keV (K=5); no |g ray decaying to the 5+ bandhead of this K=5    
+234U 3cG band was observed.                                                     
+234U   G 586.3     1  0.07   1  [E2]                    0.03285                 
+234U S G KC=0.02156 30$LC=0.00836 12$MC=0.002164 30$NC=0.000585 8$              
+234U S G OC=0.0001383 19$PC=2.486E-5 35$QC=1.060E-6 15                          
+234U 2 G %IG=0.074 +32-26                                                       
+234U   G 653.7     1                                                        *  ?
+234U L G FL=1274.32                                                             
+234U   G 713.7     1                                                        *  ?
+234U L G FL=1214.71                                                             
+234U   G 1783.7    2  0.024  6                                                  
+234U 2 G %IG=0.025 +14-11                                                       
+234U   G 1884.1    3  0.015  4                                                  
+234U 2 G %IG=0.016 +9-7                                                         
+234U   B             0.23    4           7.58    8                              
+234U S B EAV=72.9 12                                                            
+234U   L 1940.53   9  4+                                                        
+234U   G 916.5     2  0.023  6                                                 ?
+234U L G FL=1023.92                                                             
+234U 2 G %IG=0.024 +14-11                                                       
+234U  cG $Placed by 1986Ar05 between 4+ state at 1940 keV and 4+ state (K=2)    
+234U 2cG at 1023.7 keV; no |g rays decaying to the 3+, 2+ band members of this  
+234U 3cG K=2 band were observed                                                 
+234U   G 1644.9    2  0.010  3                                                  
+234U 2 G %IG=0.011 +7-5                                                         
+234U   G 1797.1    1  0.23   2                                                  
+234U 2 G %IG=0.24 +9-8                                                          
+234U   G 1896.7    2  0.10   2                                                  
+234U 2 G %IG=0.11 +5-4                                                          
+234U   B             0.37    5           7.30    6                              
+234U S B EAV=69.0 12                                                            
+234U   L 1958.77   4  3-                                                        
+234U   G 221.15    10 0.05   2  [E1]                    0.078011                
+234U L G FL=1738.18                                                             
+234U S G KC=0.0615 9$LC=0.01248 18$MC=0.00302 4$NC=0.000807 11$OC=0.0001916 27$ 
+234U S G PC=3.48E-5 5$QC=2.083E-6 29                                            
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 235.11    3  0.11   2  [E1]                    0.06789                 
+234U L G FL=1723.42                                                             
+234U S G KC=0.0536 8$LC=0.01075 15$MC=0.00260 4$NC=0.000695 10$OC=0.0001652 23$ 
+234U S G PC=3.01E-5 4$QC=1.828E-6 26                                            
+234U 2 G %IG=0.12 +6-5                                                          
+234U   G 502.0     1  0.026  8  [E2,M1]                 0.15  10                
+234U S G KC=0.11 8$LC=0.026 12$MC=0.0063 28$NC=0.0017 7$OC=4.1E-4 18$           
+234U S G PC=8.E-5 4$QC=5.E-6 4                                                  
+234U 2 G %IG=0.028 +17-13                                                       
+234U   G 890.1     4  0.026  7                                                  
+234U 2 G %IG=0.028 +16-13                                                       
+234U   G 935.8     2  0.064  7                                                  
+234U L G FL=1023.92                                                             
+234U 2 G %IG=0.068 +26-22                                                       
+234U   G 1110.6    1  0.06   1                                                  
+234U L G FL=849.26                                                              
+234U 2 G %IG=0.064 +29-24                                                       
+234U   G 1173.1    1  0.044  7                                                  
+234U L G FL=786.30                                                              
+234U 2 G %IG=0.047 +21-17                                                       
+234U   G 1815.3    3  0.009  3                                                  
+234U 2 G %IG=0.010 +6-5                                                         
+234U   G 1915.5    3  0.019  4                                                  
+234U 2 G %IG=0.020 +10-8                                                        
+234U   B             0.46    6           7.11    6                              
+234U S B EAV=63.7 12                                                            
+234U   L 1968.85   10 4+,5                                                      
+234U   G 1672.8    1  0.033  10                                                 
+234U 2 G %IG=0.035 +22-17                                                       
+234U   G 1825.1    3  0.009  3                                                  
+234U 2 G %IG=0.010 +6-5                                                         
+234U   B             0.046   12          8.05    12                             
+234U S B EAV=60.8 12                                                            
+234U   L 1981.22   6  4+                                                        
+234U   G 257.2     1  0.05   2  [M1,E2]                 0.9   6                 
+234U L G FL=1723.42                                                             
+234U S G KC=0.7 6$LC=0.19 4$MC=0.049 8$NC=0.0133 21$OC=0.0032 6$PC=0.00058 14$  
+234U S G QC=3.2E-5 25                                                           
+234U 2 G %IG=0.05 +4-3                                                          
+234U   G 433.1     1  0.09   1                                                  
+234U 2 G %IG=0.10 +4-3                                                          
+234U   G 1685.7    1  0.30   2                                                  
+234U L G FL=296.08                                                              
+234U 2 G %IG=0.32 +11-10                                                        
+234U   G 1838.0    2  0.040  9                                              *   
+234U 2 G %IG=0.042 +22-18                                                       
+234U   G 1937.7    3  0.04   1                                                  
+234U 2 G %IG=0.042 +24-19                                                       
+234U   B             0.61    8           6.85    6                              
+234U S B EAV=57.2 12                                                            
+234U   L 2000.45   13 (4+)                                                      
+234U   G 1037.9    2  0.017  6                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.018 +12-9                                                        
+234U   G 1073.6    2  0.10   1                                                  
+234U 2 G %IG=0.11 4                                                             
+234U   G 1151.4    3                                                        *   
+234U   B             0.126   17          7.40    7                              
+234U S B EAV=51.7 12                                                            
+234U   L 2019.82   13 4+                                                        
+234U   G 1051.4    2  0.06   1                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.064 +29-24                                                       
+234U   G 1057.8    3  0.017  AP                                                 
+234U F G FLAG=I                                                                 
+234U 2 G %IG AP 0.018                                                           
+234U   G 1723.2    2  0.015  3                                                  
+234U 2 G %IG=0.016 +8-6                                                         
+234U   G 1977.4    4  0.016  4                                                  
+234U 2 G %IG=0.017 +10-8                                                        
+234U   B             0.117   16          7.29    7                              
+234U S B EAV=46.2 12                                                            
+234U   L 2033.54   5  3+,4+                                                     
+234U   G 310.2     1  0.07   1  [M1,E2]                 0.5   4                 
+234U L G FL=1723.42                                                             
+234U S G KC=0.40 33$LC=0.107 34$MC=0.027 7$NC=0.0072 19$OC=0.0017 5$            
+234U S G PC=3.2E-4 11$QC=1.9E-5 15                                              
+234U 2 G %IG=0.074 +32-26                                                       
+234U   G 481.0     1  0.30   2  [M1,E2]                 0.16  11                
+234U L G FL=1552.559                                                            
+234U S G KC=0.13 9$LC=0.029 13$MC=0.0071 31$NC=0.0019 8$OC=4.6E-4 20$           
+234U S G PC=9.E-5 4$QC=6.E-6 4                                                  
+234U 2 G %IG=0.32 +11-10                                                        
+234U   G 537.2     1  0.08   1  [M1,E2]                 0.12  8                 
+234U S G KC=0.09 7$LC=0.021 10$MC=0.0052 23$NC=0.0014 6$OC=3.4E-4 16$           
+234U S G PC=6.4E-5 31$QC=4.4E-6 32                                              
+234U 2 G %IG=0.085 +34-29                                                       
+234U   G 1009.9    3  0.064  10                                             *   
+234U L G FL=1023.92                                                             
+234U 2 G %IG=0.068 +30-25                                                       
+234U   G 1065.1    1  0.026  7                                                  
+234U 2 G %IG=0.028 +16-13                                                       
+234U   G 1106.9    2  0.08   1                                                  
+234U 2 G %IG=0.085 +34-29                                                       
+234U   G 1182.1    2  0.009  AP                                                 
+234U L G FL=851.74                                                              
+234U 2 G %IG AP 0.0095                                                          
+234U   G 1890.1    2  0.14   1                                                  
+234U 2 G %IG=0.15 5                                                             
+234U   G 1989.6    4  0.007  3                                                  
+234U 2 G %IG=0.007 +6-4                                                         
+234U   B             0.94    10          6.28    6                              
+234U S B EAV=42.4 11                                                            
+234U   L 2037.07   17 4+,5                                                      
+234U   G 1741.1    2  0.047  6                                                  
+234U 2 G %IG=0.050 +20-17                                                       
+234U   G 1893.4    3  0.006  AP                                                 
+234U 2 G %IG AP 0.0064                                                          
+234U   B             0.057   8           7.47    7                              
+234U S B EAV=41.4 12                                                            
+234U  cB $E|b=155 (1956On07), 141 {I10} (1959De30)                              
+234U  cB $I|b=28% (1956On07), 35.5% (1959De30)                                  
+234U   L 2066.24   9                                                            
+234U   G 975.1     1  0.026  7                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.028 +16-13                                                       
+234U   G 997.7     3  0.044  10                                                 
+234U 2 G %IG=0.047 +25-20                                                       
+234U   G 1770.8    2  0.065  15                                                 
+234U 2 G %IG=0.07 +4-3                                                          
+234U   B             0.146   25          6.78    9                              
+234U S B EAV=33.4 11                                                            
+234U   L 2068.82   11 3,4,5+                                                    
+234U   G 331.4     1  0.07   1                          0.42  39                
+234U 2 G %IG=0.074 +32-26                                                       
+234U  cG CC$covers E1, E2, and/or M1 multipolarities.                           
+234U   G 1925.4    2  0.29   4                                                  
+234U 2 G %IG=0.31 +13-11                                                        
+234U   B             0.42    7           6.30    9                              
+234U S B EAV=32.7 11                                                            
+234U   L 2101.43   9  5+                                                        
+234U   G 839.5     1  0.030  7                                                  
+234U 2 G %IG=0.032 +17-14                                                       
+234U   G 1009.9    3                                                        *   
+234U   G 1032.8    2  0.017  4                                                  
+234U 2 G %IG=0.018 +10-8                                                        
+234U   G 1805.8    3  0.005  2                                                  
+234U 2 G %IG=0.005 +4-3                                                         
+234U   G 1958.0    4  0.0096 25                                                 
+234U 2 G %IG=0.010 +6-5                                                         
+234U   B             0.067   11          6.69    9                              
+234U S B EAV=23.9 11                                                            
+234U   L 2115.72   11 4+                                                        
+234U   G 534.1     1  0.08   1  [E1]                   0.0118517                
+234U S G KC=0.00958 13$LC=0.001715 24$MC=0.000410 6$NC=0.0001098 15$            
+234U S G OC=2.64E-5 4$PC=4.97E-6 7$QC=3.54E-7 5                                 
+234U 2 G %IG=0.085 +34-29                                                       
+234U   G 562.8     3  0.035  10 [M1,E2]                 0.11  7                 
+234U S G KC=0.08 6$LC=0.018 9$MC=0.0045 21$NC=0.0012 6$OC=3.0E-4 14$            
+234U S G PC=5.6E-5 28$QC=3.9E-6 28                                              
+234U 2 G %IG=0.037 +22-17                                                       
+234U   G 1019.5    4  0.026  7                                                  
+234U F G FLAG=I                                                                 
+234U 2 G %IG=0.028 +16-13                                                       
+234U   G 1153.5    3  0.044  7                                                  
+234U 2 G %IG=0.047 +21-17                                                       
+234U   G 1819.8    3  0.004  1                                                  
+234U 2 G %IG=0.0042 +24-19                                                      
+234U   G 1971.2    4  0.0026 AP                                                 
+234U 2 G %IG AP 0.0028                                                          
+234U   G 2072.2    4  0.004  2                                                  
+234U 2 G %IG=0.004 +4-3                                                         
+234U   B             0.22    3           5.95    9                              
+234U S B EAV=20.1 11                                                            
+234U   L 2144.03   9  3+,4+                                                     
+234U   G 869.7     1  0.19   2                                                  
+234U 2 G %IG=0.20 +8-7                                                          
+234U   G 1217.3    1  0.21   2                                                  
+234U 2 G %IG=0.22 +8-7                                                          
+234U   B             0.44    5           5.06    13                             
+234U S B EAV=12.7 11                                                            

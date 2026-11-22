@@ -43,6 +43,36 @@ double A_coefficient(int k, int L, int Lp, double delta,
   return num / (1.0 + delta * delta);
 }
 
+bool correlation_multipoles(int code, double& delta, int& L, int& Lp) {
+  L = Lp = 0;
+  if (code <= 0)
+    return false;
+  // Single multipole digit d in 1..: E0,E1,M1,E2,M2,... -> order L = d/2 (E0 -> 0).
+  const int first = (code < 100) ? code / 2 : (code / 100) / 2;
+  const int second = (code < 100) ? first : (code % 100) / 2;
+
+  if (first == 0 || second == 0) {
+    // E0 with M1/E2: delta, when given, is the E2/M1 ratio of the photon part.
+    const int other = (first == 0) ? second : first;
+    if (other <= 0)
+      return false;  // pure E0: no photon
+    if (delta != 0.0 && (other == 1 || other == 2)) {
+      L = 1;
+      Lp = 2;
+    } else {
+      L = Lp = other;
+    }
+  } else if (delta == 0.0) {
+    L = Lp = first;  // no evaluated mixing: the dominant (first-listed) multipole
+  } else {
+    L = (first < second) ? first : second;
+    Lp = (first < second) ? second : first;
+  }
+  if (L == Lp)
+    delta = 0.0;
+  return true;
+}
+
 AngularCorrCoeffs angular_correlation(int two_j0,
                                       int L1, int L1p, double delta1,
                                       int two_j1_inter,
@@ -59,9 +89,11 @@ AngularCorrCoeffs angular_correlation(int two_j0,
     return c;
   }
 
-  c.a2 = A_coefficient(2, L1, L1p, delta1, two_j0, two_j1_inter) *
+  // Krane-Steffen: the first transition's interference term has the opposite
+  // sign, i.e. A_k(gamma1; d1) is the emission form evaluated at -d1.
+  c.a2 = A_coefficient(2, L1, L1p, -delta1, two_j0, two_j1_inter) *
          A_coefficient(2, L2, L2p, delta2, two_j2, two_j1_inter);
-  c.a4 = A_coefficient(4, L1, L1p, delta1, two_j0, two_j1_inter) *
+  c.a4 = A_coefficient(4, L1, L1p, -delta1, two_j0, two_j1_inter) *
          A_coefficient(4, L2, L2p, delta2, two_j2, two_j1_inter);
   c.valid = true;
   return c;

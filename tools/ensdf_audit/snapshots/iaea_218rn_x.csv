@@ -1,0 +1,8 @@
+energy,unc_en,intensity,unc_i,type,shell,p_z,p_n,p_symbol,p_energy_shift,p_energy,unc_pe,jp,half_life,operator_hl,unc_hl,unit_hl,half_life_sec,unc_hls,decay,decay_%,unc_d,q,unc_q,d_z,d_n,d_symbol,ensdf_publication_cut-off,ensdf_authors,Extraction_date
+13.292,,0.0008272576244231,0.00003996294456718638,X,L,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+76.862,,0.0005334705375956275,0.0000187672096748838,X,KA2,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+79.29,,0.0008883772482858077,0.000031033024555642824,X,KA1,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+89.837,,0.0003058436884962355,0.000011579993683153456,X,KpB1,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+90.941,,0.0004009610756185647,0.000015104156322480046,X,KB,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+92.315,,0.00009511738712232925,0.000003912599238246042,X,KpB2,86,132,Rn,,0,,0+,33.75,,15,ms,0.03375,0.00015,A,100,,7262.5,19,84,130,Po,1-May-2021,Shaofei Zhu and E. A. McCutchan,2026-10-02
+

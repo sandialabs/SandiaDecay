@@ -1,0 +1,103 @@
+210PB    210TL B- DECAY (1.30 M)       1964WE06,1981HA54         14NDS    201408
+210PB  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PB2 H CUT=31-Mar-2014$                                                       
+210PB C  Measured EG, GG coin, CE, 4PIBG coin, EB, IB. Detectors: scin, semi.   
+210PB2C  Others: 1961St20, 1959Dz97, 1957We21, 1956Ma61, 1938Le07, 1937De03.    
+210PB CB IB(A)     No B- with EB GT 3 MEV was observed (1957Da03,1964We06).     
+210PB CG           EG, IG (scin), ICE (semi) are from 1964We06, except as noted.
+210PB CG M         Deduced from measured EKC and K/L, unless otherwise noted.   
+210PB CG           EKC=CEK/IG normalized to KC(799G)=0.00815 (E2 theory)        
+210PB CG RI        I(XK)=10 1 deduced by evaluator (2003Br13) from G-ray        
+210PB2CG intensities and theoretical CC, disagrees with measured I(XK)=20 4     
+210PB3CG (1964We06).                                                            
+210PB DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
+210PB CL J         From Adopted Levels                                          
+210PB CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+210TL  P 0.0         (5+)              1.30 M    3              5482      12    
+210PB  N 0.9896    3           1.0       1.0                                    
+210PB PN                                                                     3  
+210PB CN NR        deduced by evaluator from decay scheme and TI(799G)=100%.    
+210PB2CN Measured RI(799G)/B-=1.03 10, 4PIBG coin (1964We06).                   
+210PB  G 356       10       4 2(M1)                    0.268  22                
+210PBS G KC=0.219 18$LC=0.037 3$MC=0.0087 8                                     
+210PBS G NC=0.00222 19$OC=0.00044 4$PC=4.7E-5 4                                 
+210PB CG M         from EKC=0.22 12.                                            
+210PB  G        38210       3 2                                                 
+210PB CG           EKC AP 0.2.                                                  
+210PB  G        67020       2 1                                                 
+210PB  G        91030       3 2                                                 
+210PB  G       149020       2 1                                                 
+210PB  G       154030       2 1                                                 
+210PB  G       165030       2 1                                                 
+210PB  G       209030       5 2                                                 
+210PB  L        0.0  0+                                                         
+210PB  L      799.6 32+                                                         
+210PB  G 799.6     3      100  E2                      0.01041               C  
+210PBS G KC=0.00809 12$LC=0.001760 25$MC=0.000424 6                             
+210PBS G NC=0.0001075 15$OC=2.08E-5 3$PC=1.91E-6 3                              
+210PB CG E         from 1975HaZA. Others: 795 3 (1964We06).                     
+210PB  L       1096 34+                0.6 NS    1                              
+210PB CL T         from BETA(298G,799G)(T) (1964We06);                          
+210PB2CL other value: 0.9 NS 2 (>1-MEV G) (298G)(T) (1961St20).                 
+210PB  B             20      AP             7.1  AP                         A   
+210PBS B EAV=1762.6 54                                                          
+210PB  G 296       3       8010E2                      0.120  4              C  
+210PBS G KC=0.0671 19$LC=0.0399 17$MC=0.0102 5                                  
+210PBS G NC=0.00259 11$OC=0.000475 20$PC=2.89E-5 11                             
+210PB CG E         other value: 298 1 (1976Ku08). Other: 1961St20.              
+210PB CG M         from EKC=0.059 13, K/L=2.1 5.                                
+210PB  L      1192 246+                                                         
+210PB  G 97        30       4 2[E2]                    7.2                      
+210PBS G KC=0.513 16$LC=5.0 8$MC=1.32 21                                        
+210PBS G NC=0.33 6$OC=0.059 10$PC=0.0023 4                                      
+210PB CG CC$Calculate using DE=3. For DE=30, CC is 10 {I40}.                    
+210PB CG           ICE(L)=3.3 16 for unresolved peak.                           
+210PB  L      1275 388+                                                         
+210PB  B             30      6             10.3  1                          A2U 
+210PBS B EAV=1635 18                                                            
+210PB CB           Logf{+2u}t=10.3 is inconsistent with DJ=3.                   
+210PB  G 83        30     2.0 4[E2]                    14                       
+210PB CG CC$Calculate using DE=3. For DE=30, CC is 10 {I110}.                   
+210PBS G LC=10.4 20$MC=2.7 6                                                    
+210PBS G NC=0.69 14$OC=0.123 24$PC=0.0046 9                                     
+210PB CG RI        calc from measured I(CEL)=20 4 and LC=10.                    
+210PB  L      1869 103-                                                         
+210PB  G 1070      10      12 5[E1]                    0.002225              C  
+210PBS G KC=0.00185 4$LC=0.000281 7$MC=6.48E-5 15                               
+210PBS G NC=1.64E-5 4$OC=3.25E-6 8$PC=3.37E-7 8                                 
+210PB CG E         from 1975HaZA. Other value: 1060 20 (1964We06)               
+210PB  L      2208 13      (2+)                                                 
+210PB  G       111020       7 2                                                 
+210PB  G       141020       5 2                                                 
+210PB  L      2412 13                                                           
+210PB  G       131613      21 5                                              C  
+210PB CG E         from 1975HaZA. Other value: 1310 20 (1964We06)               
+210PB  L      3069 12       (2+)                                                
+210PB  B              10     3             8.9   1                           2U 
+210PBS B EAV=877.1 69                                                           
+210PB CB           Logf{+2u}t=8.9 is inconsistent with DJ=3.                    
+210PB CB           EB=2340 100, IB=19% (1964We06)                               
+210PB  G        86030       7 2                                                 
+210PB  G       227013       3 2                                                 
+210PB CG E         from 1975HaZA. Other value: 2280 30 (1964We06)               
+210PB  L      3458 22      (4+)                                                 
+210PB  B             10      3             6.1   1                              
+210PBS B EAV=743 11                                                             
+210PB  G       159030       2 1                                                 
+210PB  G       236030       8 3                                              C  
+210PB  L      3622 21                                                           
+210PB  B              24     5             5.6   1                              
+210PBS B EAV=674 10                                                             
+210PB CB           EB=1870 100, IB=56% (1964We06)                               
+210PB  G       121020      17 4                                                 
+210PB  G       243030       9 3                                              C  
+210PB3 G FL=1192                                                                
+210PB  L      3879 32                                                           
+210PB  B              7      2             5.9   1                              
+210PBS B EAV=568 14                                                             
+210PB  G       201030       7 2                                                 
+210PB  L      4102 29                                                           
+210PB  B              2      1             6.2   2                              
+210PBS B EAV=477 13                                                             
+210PB CB           EB=1320 100, IB=25% (1964We06)                               
+210PB  G        48020       2 1                                              C  

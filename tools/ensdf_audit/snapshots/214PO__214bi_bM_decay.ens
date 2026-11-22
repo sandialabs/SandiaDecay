@@ -1,0 +1,1953 @@
+214PO    214BI B- DECAY                1994Mo06,1989Si17         21NDS    202106
+214PO  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
+214PO2 H CUT=1-May-2021$                                                        
+214PO c  2004Mo07, 2002De03, 1998Mo14: Radioactivity {+226}Ra(|a); measured     
+214PO2c  E|g, relative and absolute I|g, X-ray spectra; Ge(Li), HPGe            
+214PO3c  detectors. |a-spectra with 20 keV resolution using ZnS scintillator.   
+214PO c  2002MoZP: Radioactivity {+226}Ra(|a); measured E|g, I|g; Compton       
+214PO2c  suppressed spectrometer, planar HPGe detector.                         
+214PO c  2000Sa32: Radioactivity {+226}Ra(|a); measured E|g, I|g; HPGe          
+214PO2c  detector.                                                              
+214PO c  1994Mo06, 1993Di09, 1990Mo08, 1982Ak03: Radioactivity {+226}Ra(|a);    
+214PO2c  measured E|g, I|g, |g|g; planar HPGe detector and Ge(Li) detectors.    
+214PO c  1989Si17, 1989Ta15, 1986Ta16: Radioactivity {+226}Ra(|a); measured     
+214PO2c  E|g, I|g, |g|g, |g|g(|q); Ge detectors with anti-Compton arrangement.  
+214PO c  Others:                                                                
+214PO c  For ce measurements, see 1975HaZA, 1967Ma51, 1960Lu07, 1960Ma05,       
+214PO2c  1957Ni11 and 1954Ml77.                                                 
+214PO c  For additional E|g, I|g measurements, see 2003Kl15,1991Li11,1983Ol01,  
+214PO2c  1983Sc13, 1982Fa10, 1977Zo01, 1975Ha31, 1972ClZS, 1971DiZI, 1969Li10,  
+214PO3c  1969Gr33, 1969Gu15, 1969La03, 1969Li10, 1969Wa27, 1969La03, 1968Yt01,  
+214PO4c  1967Ma51, 1967Ar20, 1967Bu17, 1966Hu03, 1964Ew04, 1960Lu07, 1958Bi87,  
+214PO5c  1958Dz94, 1958Dz94, 1954Ml77, 1952Mu45, 1949Ma75.                      
+214PO c  X rays(Bi):                                                            
+214PO c  I(K|a1| x ray)=0.97% {I7}; I(K|a2| x ray)=0.53% {I3} (2004Mo07).       
+214PO2c  Other: I(K|a| x ray)=)=1.77% {I5} (1983Sc13).                          
+214PO c  I(K|b| x ray)=0.44% {I5} (2004Mo07).                                   
+214PO cG E(M)$Placed in level scheme only by 1994Mo06 based on |g|g             
+214PO2cG coincidence.                                                           
+214PO cG E(S)$Placed in level scheme only by 1989Si17 based on |g|g             
+214PO2cG coincidence.                                                           
+214PO cL E$From a least squares fit to E|g's by evaluators. 1.0-keV             
+214PO2cL uncertainty assumed when not reported.                                 
+214PO cL J$From the Adopted Levels.                                             
+214PO cL $The decay level scheme is mainly from |g|g coincidences of 1989Si17   
+214PO2cL and 1994Mo06.                                                          
+214PO cG E(B)$Possible multiply-placed transitions.                             
+214PO D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
+214BI  P 0.0          1-                19.71 M   2              3269     11    
+214BI cP QP$from 2021Wa16.                                                      
+214PO  N 0.4545    19          0.99979013 1                                     
+214PO cN NR$Deduced from I|g(609)=45.45 {I19} (weighted average of 45.0 {I7}    
+214PO2cN (1983Ol01), 44.6 {I5} (1983Sc13), 46.1 {I5} (1991Li11), 44.8 {I6}      
+214PO3cN (1998Mo14), 45.57 {I18} (2004Mo07)) per 100 {+214}Bi |b{+-} decays     
+214PO4cN with {+226}Ra or {+222}Rn in equilibrium.                              
+214PO  G 286.9     6  0.0060 11                                                 
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 338.5     6  0.25   9                                                  
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 363.50    14 0.017  5                                                  
+214PO cG E$weighted average of 363.47 {I12} (1993Di09) and 364.2 {I6}           
+214PO2cG (1975Ha31).                                                            
+214PO cG RI$from 1993Di09.                                                      
+214PO cG $Assignment to {+214}Bi |b{+-} decay is not established.               
+214PO  G 375.65    24 0.009  3                                                  
+214PO cG E$weighted average of 375.59 {I15} (1993Di09) and 376.6 {I6}           
+214PO2cG (1975Ha31).                                                            
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 426.5     5  0.027  8                                                  
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 439.36    9  0.025  5                                                  
+214PO cG E$weighted average of 439.47 {I24} (1982Ak03), 439.34 {I8} (1993Di09)  
+214PO2cG and 440.4 {I6} (1969Li10).                                             
+214PO cG RI$weighted average of 0.033 {I5} (1982Ak03), 0.026 {I5} (1993Di09)    
+214PO2cG and 0.015 {I5} (2000Sa32).                                             
+214PO  G 727       1  0.08   3                                                  
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 803.1        0.010  3                                                  
+214PO cG E,RI$from 2000Sa32.                                                    
+214PO  G 989.29    17 0.017  6                                                  
+214PO cG E$weighted average of 989.04 {I36} (1982Ak03) and 989.34 {I17}         
+214PO2cG (1993Di09).                                                            
+214PO cG RI$weighted average of 0.009 {I6} (1982Ak03) and 0.022 {I5}            
+214PO2cG (1993Di09).                                                            
+214PO  G 1782.1    10                                                           
+214PO cG RI$0.035 {I12} from 1969Li10 and 0.011 {I3} from 2000Sa32.             
+214PO  G 2004.5    10 0.005  2                                                  
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32; other: |?0.003 from 1969Li10.                        
+214PO  G 3136.3    10 0.0008 3                                                  
+214PO cG E$from 1969Li10.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 3233.2    24 0.0005 3                                                  
+214PO cG E$from 1993Di09; other: |?3233.3 (1975Ha31).                           
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 3269.7    15 0.0004 3                                                  
+214PO cG E$from 1993Di09; others: |?3269.7 (1975Ha31).                          
+214PO cG RI$from 2000Sa32.                                                      
+214PO  L 0.0          0+                163.46 US 4                             
+214PO cL T$from the Adopted Levels.                                             
+214PO  B             19.2    4           7.872   11                             
+214POS B EAV=1268.4 48                                                          
+214PO cB E$measured values: 3275 keV {I15} (1960Lu07), 3260 keV {I30}           
+214PO2cB (1956Da06), 3180 keV {I90} (1955Ri54), 3170 keV (1952Wa33, 1941Co04).  
+214PO  L 609.318   5  2+                                                        
+214PO  G 609.321   7  100       E2                     0.0203829             C  
+214POS G KC=0.01487 21$LC=0.00416 6$MC=0.001030 14$NC=0.000265 4$OC=5.33E-5 7$  
+214POS G PC=6.06E-6 8                                                           
+214PO cG E$weighted average of 609.31 {I16} (1982Ak03), 609.32 {I2}             
+214PO2cG (1989Si17), 609.313 {I7} (1993Di09,1994Mo06) and 609.329 {I7}          
+214PO3cG (2002MoZP). Other:  609.37 {I16} (1952Mu45), 609 {I3} (1967Bu17) and   
+214PO4cG 609.3 {I3} (1967Ma51).                                                 
+214PO cG M$from |a(K)exp=0.0152 {I5}; K/L=3.63 {I20}; K/M|?11.5 (1960Lu07);     
+214PO2cG other: |a(K)exp=0.015 (1967Ma51); K/L=3.43 {I10} and K/M=9.2 {I10}     
+214PO3cG (1960Ma05).                                                            
+214PO  B             0.55    8           9.06    7                             ?
+214POS B EAV=1007.1 47                                                          
+214PO  L 1015.041  20 (4+)                                                      
+214PO  G 405.72    2  0.37   2  (E2)                    0.05418              C  
+214POS G KC=0.0344 5$LC=0.01478 21$MC=0.00377 5$NC=0.000968 14$OC=0.0001913 27$ 
+214POS G PC=2.018E-5 28                                                         
+214PO cG E$weighted average of 405.9 {I4} (1969Li10), 405.82 {I17} (1982Ak03),  
+214PO2cG 405.74 {I3} (1989Si17) and 405.71 {I2} (1993Di09,1994Mo06).            
+214PO cG M$from |g|g(E2)(|q): A{-2}=+0.10 {I5}, A{-4}=-0.05{I6} (1989Ta15).     
+214PO cG RI$weighted average of 0.38 {I5} (1982Ak03), 0.36 {I2} (1989Si17),     
+214PO2cG 0.37 {I2} (1994Mo06) and 0.39 {I3} (2000Sa32).                         
+214PO  B             0.079   13          9.63    8                              
+214POS B EAV=835.0 47                                                           
+214PO  L 1274.765  9  3-                                                        
+214PO  G 665.446   9  3.390  19 E1                     0.005798              C  
+214POS G KC=0.00479 7$LC=0.000767 11$MC=0.0001788 25$NC=4.58E-5 6$              
+214POS G OC=9.48E-6 13$PC=1.193E-6 17                                           
+214PO cG E$weighted average of 665.6 {I2} (1969Li10), 665.47 {I16} (1982Ak03),  
+214PO2cG 665.453 {I22} (1989Si17), 665.49 {I9} (1993Di09,1994Mo06) and 665.444  
+214PO3cG {I10} (2002MoZP). Other: 670 {I4} (1967Bu17) and 665.8 {I5}            
+214PO4cG (1967Ma51).                                                            
+214PO cG M$from |g|g(E2)(|q): A{-2}=-0.08 {I5}, A{-4}=+0.10 {I6} (1986Ta16)     
+214PO2cG and |a(K)exp=0.0046 {I17} deduced from I(ce)665|g/I(ce)609|g=0.010     
+214PO3cG {I4} (1960Lu07).                                                       
+214PO cG RI$weighted average of 3.36 {I37} (1982Ak03), 3.39 {I11} (1989Si17),   
+214PO2cG 3.51 {I20} (1994Mo06), 3.42 {I8} (1998Mo14), 3.33 {I10} (2000Sa32),    
+214PO3cG 3.386 {I21} (2002MoZP) and 3.42 {I6} (2004Mo07).                       
+214PO  B             0.06    4           9.5     3                              
+214POS B EAV=726.1 46                                                           
+214PO  L 1377.681  7  2+                                                        
+214PO  G 768.360   7  10.76  3  M1+E2     3.81   13    0.0142924             C  
+214POS G KC=0.01105 19$LC=0.00245 4$MC=0.000595 9$NC=0.0001529 23$OC=3.12E-5 5$ 
+214POS G PC=3.74E-6 6                                                           
+214PO cG E$weighted average of 768.4 {I2} (1969Li10), 768.36 {I16} (1982Ak03),  
+214PO2cG 768.361 {I18} (1989Si17), 768.356 {I10} (1993Di09,1994Mo06) and        
+214PO3cG 768.362 {I7} (2002MoZP). Other: 768.8 {I5} (1967Ma51) and 770 {I4}     
+214PO4cG (1967Bu17)                                                             
+214PO cG M,MR$|a(K)exp=0.0112 {I8}; K/L=4.1 {I5} (1960Lu07); others: K/L=3.95   
+214PO2cG {I20} and K/M=10.5 {I15} (1960Ma05); K/L=4.6 {I12} (1957Ni11);         
+214PO3cG |a(K)exp=0.011 (1967Ma51); |g|g(E2)(|q): A{-2}=-0.29 {I6}, A{-4}=0.36  
+214PO4cG {I10} (1986Ta16).                                                      
+214PO cG RI$weighted average of 11.9 {I17} (1982Ak03), 10.60 {I19} (1989Si17),  
+214PO2cG 10.91 {I8} (1994Mo06), 10.83 {I22} (1998Mo14), 10.39 {I31}             
+214PO3cG (2000Sa32), 10.77 {I3} (2002MoZP) and 10.68 {I5} (2004Mo07).           
+214PO  G 1377.669  12 8.77   3  E2                     0.004046              C  
+214POS G KC=0.00324 5$LC=0.000585 8$MC=0.0001385 19$NC=3.56E-5 5$OC=7.37E-6 10$ 
+214POS G PC=9.24E-7 13                                                          
+214PO cG E$weighted average of 1377.7 {I2} (1969Li10), 1377.65 {I3}             
+214PO2cG (1989Si17), 1377.669 {I12} (1993Di09,1994Mo06) and 1377.671 {I12}      
+214PO3cG (2002MoZP). Other: 1380 {I4} (1967Bu17) and 1378 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0026 {I6} (1960Lu07); other: 0.0027 (1967Ma51).      
+214PO cG RI$weighted average of 8.72 {I19} (1989Si17), 8.82 {I12} (1994Mo06),   
+214PO2cG 8.91 {I18} (1998Mo14), 8.52 {I25} (2000Sa32), 8.79 {I3} (2002MoZP)     
+214PO3cG and 8.72 {I4} (2004Mo07).                                              
+214PO  B             7.22    8           7.374   11                             
+214POS B EAV=683.3 46                                                           
+214PO  L 1415.498  8  0+                99 PS     3                             
+214PO cL T$from 1979Be12; other: 0.23 ns {I19} (1959Tu44).                      
+214PO  G 806.179   10 2.778  14 E2                     0.0112716             C  
+214POS G KC=0.00867 12$LC=0.001972 28$MC=0.000480 7$NC=0.0001232 17$            
+214POS G OC=2.512E-5 35$PC=2.98E-6 4                                            
+214PO cG E$weighted average of 806.2 {I2} (1969Li10), 806.17 {I17} (1982Ak03),  
+214PO2cG 806.174 {I18} (1989Si17), 806.18 {I9} (1993Di09,1994Mo06) and 806.181  
+214PO3cG {I10} (2002MoZP). Other: 806.5 {I5} (1967Ma51).                        
+214PO cG M$from |a(K)exp=0.0073 {I12} (1960Lu07); other: |a(K)exp=0.083         
+214PO2cG (1967Ma51); K/L=3.0 {I15} (1957Ni11); |g|g(E2)(|q): A{-2}=0.22 {I3},   
+214PO3cG A{-4}=1.27 {I4} (1986Ta16).                                            
+214PO cG RI$weighted average of 2.92 {I43} (1982Ak03), 2.67 {I6} (1989Si17),    
+214PO2cG 2.90 {I22} (1994Mo06), 2.81 {I24} (1998Mo14), 2.76 {I11} (2000Sa32),   
+214PO3cG 2.777 {I14} (2002MoZP) and 2.791 {I20} (2004Mo07).                     
+214PO  G 1415.495  10           E0                               1.12     3  C  
+214PO cG E$from level-energy difference. ce measurement: 1415.9 (1954Ml77,      
+214PO2cG 1960Lu07).                                                             
+214PO cG TI$weighted average of 1.14 {I4} from I(ce(K) 1415)/I(ce(K)            
+214PO2cG 609|g)=25.0/45.0 {I15}=0.651 {I19} (1960Lu07) with                     
+214PO3cG |a(K)/|a(tot)(1415)=0.8536 and |a(K)(609|g)=0.01489 {I21}; and 1.08    
+214PO4cG {I5} from I(ce(L) 1415)/I(ce(K) 609|g)=4.76 {I20}/45.0 {I15}=0.106     
+214PO5cG {I4} (1960Lu07) with |a(L)/|a(tot)(1415)=0.1465 and                    
+214PO6cG |a(K)(609|g)=0.01489 {I21}.                                            
+214PO cG M$from ce measurement 1960Lu07.                                        
+214PO  B             0.90    5           8.25    3                              
+214POS B EAV=667.6 46                                                           
+214PO  L 1543.370  9  2+                                                        
+214PO  G 268.60    6  0.035  4  [E1]                    0.04056              C  
+214POS G KC=0.0330 5$LC=0.00578 8$MC=0.001362 19$NC=0.000347 5$OC=7.08E-5 10$   
+214POS G PC=8.50E-6 12                                                          
+214PO cG E$weighted average of 268.57 {I20} (1982Ak03), 269.0 {I7} (1989Si17)   
+214PO2cG and 268.60 {I6} (1993Di09,1994Mo06).                                   
+214PO CG RI$weighted average of 0.031 {I8} (1982Ak03), 0.06 {I2} (1989Si17),    
+214PO2CG 0.035 {I4} (1994Mo06) and 0.059 {I28} (2000Sa32).                      
+214PO  G 528.30    8  0.016  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$weighted average of 528.42 {I24} (1982Ak03), 528 {I1} (1989Si17)     
+214PO2cG and 528.29 {I8} (1993Di09).                                            
+214PO cG RI$weighted average of 0.025 {I5} (1982Ak03), 0.009 {I4} (1989Si17)    
+214PO2cG and 0.022 {I11} (2000Sa32).                                            
+214PO  G 934.056   8  6.81   3  M1+E2     0.37   24     0.022825             C  
+214POS G KC=0.0187 21$LC=0.00319 31$MC=0.00075 7$NC=0.000193 19$OC=4.0E-5 4$    
+214POS G PC=5.2E-6 5                                                            
+214PO cG E$weighted average of 934.0 {I2} (1969Li10), 934.052 {20} (1989Si17),  
+214PO2cG 934.061 {I12} (1993Di09,1994Mo06) and 934.054 {I8} (2002MoZP).         
+214PO cG M,MR$from |a(K)exp=0.0188 {I9}; K/L=5.3 {I7} (1960Lu07); K/L=5.4 {I3}  
+214PO2cG (1957Ni11); others: |a(K)exp=0.0188 (1967Ma51); |g|g(E2)(|q):          
+214PO3cG A{-2}=0.41 {I6}, A{-4}=0.06 {I8} (1986Ta16).                           
+214PO cG RI$weighted average of 7.0 {I9} (1982Ak03), 6.87 {I13} (1989Si17),     
+214PO2cG 6.81 {I14} (1998Mo14), 6.88 {I5} (1994Mo06), 6.70 {I20} (2000Sa32),    
+214PO3cG 6.83 {I4} (2002MoZP) and 6.78 {I3} (2004Mo07).                         
+214PO  G 1543.33   6  0.68   3  [E2]                   0.003335              C  
+214POS G KC=0.00265 4$LC=0.000463 6$MC=0.0001093 15$NC=2.81E-5 4$OC=5.83E-6 8$  
+214POS G PC=7.36E-7 10                                                          
+214PO cG E$weighted average of 1543.3 {I4} (1969Li10), 1543.32 {I6} (1989Si17)  
+214PO2cG and 1543.38 {I13} (1993Di09,1994Mo06). Other: 1541 {I15} (1966Hu03),   
+214PO3cG 1540 {I4} (1967Bu17) and 1544 {I2} (1969La03).                         
+214PO cG RI$weighted average of 0.77 {I11} (1989Si17), 0.68 {I4} (1994Mo06)     
+214PO2cG and 0.67 {I3} (2000Sa32).                                              
+214PO  B             3.09    4           7.593   12                             
+214POS B EAV=614.9 46                                                           
+214PO  L 1661.282  14 2+                                                        
+214PO  G 1051.96   3  0.688  22 [M1,E2]                 0.012 6              C  
+214POS G KC=0.010 5$LC=0.0018 7$MC=4.2E-4 17$NC=1.1E-4 4$OC=2.3E-5 9$           
+214POS G PC=2.9E-6 13                                                           
+214PO cG E$weighted average of 1052.0 {I3} (1969Li10), 1051.96 {I3} (1989Si17)  
+214PO2cG and1051.97 {I15} (1993Di09, 1994Mo06). Other: 1052.4 {I1.5} (1967Ma51) 
+214PO cG RI$weighted average of 0.68 {I3} (1989Si17), 0.66 {I5} (1994Mo06) and  
+214PO2cG 0.72 {I4} (2000Sa32).                                                  
+214PO  G 1661.274  17 2.301  14 E2                     0.002964              C  
+214POS G KC=0.002319 32$LC=0.000399 6$MC=9.40E-5 13$NC=2.414E-5 34$             
+214POS G OC=5.02E-6 7$PC=6.36E-7 9                                              
+214PO cG E$weighted average of 1661.4 {I2} (1969Li10), 1661.28 {I6}             
+214PO2cG (1989Si17), 1661.29 {I11} (1993Di09,1994Mo06) and 1661.272 {I17}       
+214PO3cG (2002MoZP). Other: 1662 {I4} (1967Bu17) and 1661 {I2} (1969La03).      
+214PO cG RI$weighted average of 2.49 {I9} (1989Si17), 2.33 {I12} (1994Mo06),    
+214PO2cG 2.38 {I10} (1998Mo14), 2.37 {I22} (2000Sa32), 2.299 {I14} (2002MoZP)   
+214PO3cG and 2.28 {I3} (2004Mo07).                                              
+214PO cG M$from |a(K)exp=0.0026 (1967Ma51).                                     
+214PO  B             0.57    5           8.21    4                              
+214POS B EAV=566.8 45                                                           
+214PO  L 1712.93   8  (3+)                                                      
+214PO  G 697.89    10 0.132  16 [M1,E2]                 0.034 19             C  
+214POS G KC=0.027 16$LC=0.0051 23$MC=0.0012 5$NC=3.1E-4 13$OC=6.5E-5 29$        
+214POS G PC=8.E-6 4                                                             
+214PO cG E$weighted average of 698.4 {I4} (1969Li10), 697.83 {I17} (1982Ak03),  
+214PO2cG 697.90 {I25} (1989Si17) and 697.87 {I10} (1993Di09, 1994Mo06).         
+214PO cG RI$weighted average of 0.14 {I2} (1982Ak03), 0.081 {I15} (1989Si17),   
+214PO2cG 0.14 {I2} (1994Mo06) and 0.150 {I10} (2000Sa32).                       
+214PO  G 1103.70   19 0.21   3  [M1,E2]                 0.011 5              C  
+214POS G KC=0.009 4$LC=0.0016 6$MC=3.7E-4 15$NC=1.0E-4 4$OC=2.0E-5 8$           
+214POS G PC=2.6E-6 11                                                           
+214PO cG E$weighted average of 1104.0 {I4} (1969Li10), 1103.7 {I3} (1989Si17),  
+214PO2cG 1103.64 {I19} (1993Di09,1994Mo06).                                     
+214PO cG RI$weighted average of 0.21 {I11} (1989Si17), 0.21 {I3} (1994Mo06)     
+214PO2cG and 0.24 {I7} (2000Sa32).                                              
+214PO  B             0.153   16          9.57    5                           1U?
+214POS B EAV=529.3 43                                                           
+214PO  L 1729.613  7  2+                                                        
+214PO  G 351.9     5  0.15   2  [M1+E2]                 0.20  12             C  
+214POF G FLAG=S                                                                 
+214POS G KC=0.16 11$LC=0.035 11$MC=0.0086 23$NC=0.0022 6$OC=4.5E-4 14$          
+214POS G PC=5.4E-5 22                                                           
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 454.80    3  0.64   3  [E1]                   0.0125118             C  
+214POS G KC=0.01028 14$LC=0.001705 24$MC=0.000399 6$NC=0.0001020 14$            
+214POS G OC=2.103E-5 29$PC=2.60E-6 4                                            
+214PO cG E$weighted average of 455.0 {I3} (1969Li10), 455.26 {I17} (1982Ak03),  
+214PO2cG 454.77 {I12} (1989Si17) and 454.79 {I2} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.69 {I3} (1989Si17), 0.64 {I3} (1994Mo06) and  
+214PO2cG 0.59 {I3} (2000Sa32).                                                  
+214PO  G 1120.294  6  32.79  10 M1+E2     0.37   20     0.014412             C  
+214POS G KC=0.0118 10$LC=0.00199 16$MC=0.00047 4$NC=0.000120 9$OC=2.52E-5 20$   
+214POS G PC=3.26E-6 27                                                          
+214PO cG E$weighted average of 1120.4 {I2} (1969Li10), 1120.276 {I22}           
+214PO2cG (1989Si17), 1120.287 {I10} (1993Di09,1994Mo06) and 1120.301 {I8}       
+214PO3cG (2002MoZP). Other: 1120.8 {I5} (1967Ma51), 1120 {I3} (1967Bu17) and    
+214PO4cG 1120 {I2} (1969La03).                                                  
+214PO cG M,MR$from |a(K)exp=0.00118 {I5}; K/L=6.0 {I4} (1960Lu07); K/L=5.6      
+214PO2cG {I2} (1957Ni11); others: |a(K)exp=0.0154 (1967Ma51); |g|g(E2)(|q):     
+214PO3cG A{-2}=0.109 {I6}, A{-4}=0.011 {I11} (1986Ta16).                        
+214PO cG RI$weighted average of 32.6 {I6} (1989Si17), 33.13 {I22} (1994Mo06),   
+214PO2cG 33.1 {I6} (1998Mo14), 32.3 {I10} (2000Sa32), 32.77 {I12} (2002MoZP)    
+214PO3cG and 32.74 {I10} (2004Mo07).                                            
+214PO  G 1729.595  15 6.32   7  E2                     0.002784              C  
+214POS G KC=0.002157 30$LC=0.000368 5$MC=8.66E-5 12$NC=2.225E-5 31$             
+214POS G OC=4.63E-6 6$PC=5.88E-7 8                                              
+214PO cG E$weighted average of 1729.8 {I2} (1969Li10), 1729.60 {I5}             
+214PO2cG (1989Si17), 1729.595 {I15} (1993Di09,1994Mo06) and 1729.592 {I19}      
+214PO3cG (2002MoZP). Other: 1730 {I4} (1967Bu17) and 1730 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0028 {I4} (1960Lu07) and 0.002 (1967Ma51).           
+214PO cG RI$weighted average of 6.61 {I13} (1989Si17), 6.60 {I4} (1994Mo06),    
+214PO2cG 6.27 {I15} (1998Mo14), 6.33 {I15} (2000Sa32), 6.25 {I3} (2002MoZP)     
+214PO3cG and 6.22 {I3} (2004Mo07).                                              
+214PO  B             17.55   10          6.654   12                             
+214POS B EAV=539.0 45                                                           
+214PO  L 1742.99   3  0(+)                                                      
+214PO  G 1133.66   3  0.56   2  (E2)                   0.005788              C  
+214POS G KC=0.00462 6$LC=0.000888 12$MC=0.0002120 30$NC=5.45E-5 8$              
+214POS G OC=1.123E-5 16$PC=1.385E-6 19                                          
+214PO cG E$weighted average of 1133.8 {I3} (1969Li10), 1133.66 {I3} (1989Si17)  
+214PO2cG and 1133.73 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.55 {I2} (1989Si17), 0.56 {I3} (1994Mo06) and  
+214PO2cG 0.57 {I3} (2000Sa32).                                                  
+214PO cG M$|g|g(E2)(|q): A{-2}=0.54 {I10}, A{-4}=1.1 {I2} (1989Si17).           
+214PO  B             0.138   16          8.74    6                              
+214POS B EAV=533.6 45                                                           
+214PO  L 1764.520  8  1+                                                        
+214PO  G 221.5     2  0.006  2  [M1,E2]                 0.7   4              C  
+214POF G FLAG=S                                                                 
+214POS G KC=0.5 4$LC=0.157 10$MC=0.0391 6$NC=0.01005 17$OC=0.00202 10$          
+214POS G PC=0.00023 5                                                           
+214PO cG E$weighted average of 221.57 {I24} (1982Ak03) and 221 {I1} (1989Si17). 
+214PO cG RI$from 1989Si17; others: 0.012 (1982Ak03) and 0.130 {I13} (2000Sa32). 
+214PO  G 348.92    6  0.23   5  [M1]                    0.335 5              C  
+214POS G KC=0.273 4$LC=0.0475 7$MC=0.01118 16$NC=0.00288 4$OC=0.000603 8$       
+214POS G PC=7.79E-5 11                                                          
+214PO cG E$weighted average of 348.8 {I5} (1989Si17) and 348.92 {I6}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.17 {I4} (1989Si17), 0.34 {I5} (1994Mo06) and  
+214PO2cG 0.20 {I5} (2000Sa32).                                                  
+214PO  G 386.77    5  0.65   4  [M1,E2]                 0.16  10             C  
+214POS G KC=0.12 8$LC=0.027 9$MC=0.0065 20$NC=0.0017 5$OC=3.4E-4 11$            
+214POS G PC=4.1E-5 18                                                           
+214PO cG E$weighted average of 386.8 {I8} (1969Li10), 386.72 {I19} (1982Ak03),  
+214PO2cG 387.0 {I3} (1989Si17) and 386.77 {I5} (1993Di09,1994Mo06). Other:      
+214PO3cG 386.9 {I10} (1967Ma51).                                                
+214PO cG RI$weighted average of 0.64 {I10} (1982Ak03), 0.79 {I13} (1989Si17),   
+214PO2cG 0.63 {I5} (1994Mo06) and 0.70 {I15} (2000Sa32).                        
+214PO  G 1155.210  8  3.595  17 M1+E2     +0.48  18     0.012710             C  
+214POS G KC=0.0104 9$LC=0.00177 13$MC=0.000415 31$NC=0.000107 8$OC=2.23E-5 17$  
+214POS G PC=2.89E-6 23                                                          
+214PO cG E$weighted average of 1155.3 {I2} (1969Li10), 1155.19 {I2}             
+214PO2cG (1989Si17), 1155.22 {I13} (1993Di09,1994Mo06) and 1155.214 {I9}        
+214PO3cG (2002MoZP). Other: 1155.5 {I7} (1967Ma51), 1150 {I4} (1967Bu17) and    
+214PO4cG 1155 {I2} (1969La03).                                                  
+214PO cG M,MR$from |a(K)exp=0.0104 {I12} (1960Lu07); others: |a(K)exp=0.0091    
+214PO2cG (1967Ma51); |g|g(E2)(|q): A{-2}=-0.54 {I3}, A{-4}=-0.02 {I6}           
+214PO3cG (1986Ta16).                                                            
+214PO cG RI$weighted average of 3.67 {I11} (1989Si17), 3.5 {I4} (1994Mo06),     
+214PO2cG 3.61 {I10} (1998Mo14), 3.4 {I7} (2000Sa32), 3.595 {I17} (2002MoZP)     
+214PO3cG and 3.59 {I3} (2004Mo07).                                              
+214PO  G 1764.491  14 33.64  11 M1                     0.005127              C  
+214POS G KC=0.00397 6$LC=0.000661 9$MC=0.0001549 22$NC=3.98E-5 6$OC=8.35E-6 12$ 
+214POS G PC=1.086E-6 15                                                         
+214PO cG E$weighted average of 1764.6 {I2} (1969Li10), 1764.51 {I5}             
+214PO2cG (1989Si17), 1764.494 {I14} (1993Di09,1994Mo06) and 1764.485 {I14}      
+214PO3cG (2002MoZP). Other: 1764 {I2} (1967Bu17) and 1764 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0040 {I3} (1960Lu07); other: 0.0036 (1967Ma51).      
+214PO cG RI$weighted average of 34.5 {I6} (1989Si17), 34.48 {I25} (1994Mo06),   
+214PO2cG 33.9 {I7} (1998Mo14), 33.3 {I10} (2000Sa32), 33.63 {I9} (2002MoZP)     
+214PO3cG and 33.5 {I1} (2004Mo07).                                              
+214PO  B             16.90   11          6.634   13                             
+214POS B EAV=524.9 45                                                           
+214PO  L 1847.446  9  2+                                                        
+214PO  G 304.43    12 0.075  25 [M1,E2]                 0.30  18             C  
+214POF G FLAG=BS                                                                
+214POS G KC=0.23 17$LC=0.055 14$MC=0.0135 27$NC=0.0035 7$OC=0.00071 17$         
+214POS G PC=8.4E-5 30                                                           
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 469.76    4  0.290  17 [M1,E2]                 0.09  6              C  
+214POS G KC=0.07 5$LC=0.015 6$MC=0.0036 13$NC=9.4E-4 35$OC=1.9E-4 8$            
+214POS G PC=2.4E-5 11                                                           
+214PO cG E$weighted average of 470.0 {I3} (1969Li10), 469.78 {I16} (1982Ak03),  
+214PO2cG 469.69 {I12} (1989Si17) and 469.76 {I4} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.30 {I5} (1982Ak03), 0.288 {I17} (1989Si17),   
+214PO2cG 0.27 {I2} (1994Mo06) and 0.34 {I3} (2000Sa32).                         
+214PO  G 572.77    7  0.171  13 [E1]                   0.0077911             C  
+214POS G KC=0.00642 9$LC=0.001042 15$MC=0.0002433 34$NC=6.22E-5 9$              
+214POS G OC=1.287E-5 18$PC=1.610E-6 23                                          
+214PO cG E$weighted average of 572.6 {I4} (1969Li10), 572.74 {I19} (1982Ak03),  
+214PO2cG 572.83 {I15} (1989Si17) and 572.76 {I7} (1993Di09,1994Mo06)            
+214PO cG RI$weighted average of 0.17 {I2} (1982Ak03), 0.177 {I13} (1989Si17),   
+214PO2cG 0.16 {I2} (1994Mo06) and 0.16 {I4} (2000Sa32).                         
+214PO  G 832.37    11 0.062  6                                               C  
+214PO cG E$weighted average of 832.0 {I6} (1969Li10), 832.35 {I19} (1982Ak03),  
+214PO2cG 832.35 {I20} (1989Si17) and 832.39 {I11} (1993Di09,1994Mo06).          
+214PO cG RI$weighted average of 0.064 {I10} (1982Ak03), 0.049 {I11}             
+214PO2cG (1989Si17), 0.062 {I6} (1994Mo06) and 0.080 {I13} (2000Sa32).          
+214PO  G 1238.122  10 12.83  4  M1                     0.0120117             C  
+214POS G KC=0.00984 14$LC=0.001653 23$MC=0.000388 5$NC=9.97E-5 14$              
+214POS G OC=2.090E-5 29$PC=2.71E-6 4                                            
+214PO cG E$weighted average of 1238.2 {I2} (1969Li10), 1238.11 {I3}             
+214PO2cG (1989Si17), 1238.110 {I12} (1993Di09,1994Mo06) and 1238.131 {I10}      
+214PO3cG (2002MoZP). Other: 1240 {I4} (1967Bu17) and 1238 {I2} (1969La03).      
+214PO cG M$|a(K)exp=0.0113 {I11}, K/L=6.1 {I+1.2-0.9} (1960Lu07); K/L=5.7 {I3}  
+214PO2cG (1957Ni11); others: |a(K)|exp=0.0089 (1967Ma51); |g|g(E2)(|q):         
+214PO3cG A{-2}=0.272 {I9}, A{-4}=0.00 {I2} (1986Ta16).                          
+214PO cG RI$weighted average of 12.84  {I13} (1989Si17), 12.87 {I9} (1994Mo06), 
+214PO2cG 12.97 {I25} (1998Mo14), 12.7 {I4} (2000Sa32), 12.83 {I6} (2002De03),   
+214PO3cG 12.80 {I4} (2002MoZP) and 12.85 {I5} (2004Mo07).                       
+214PO  G 1847.433  17 4.46   3  [E2]                   2.53E-34              C  
+214POS G KC=0.001916 27$LC=0.000323 5$MC=7.59E-5 11$NC=1.948E-5 27$             
+214POS G OC=4.06E-6 6$PC=5.17E-7 7                                              
+214PO cG E$weighted average of 1847.6 {I3} (1969Li10), 1847.44 {I5}             
+214PO2cG (1989Si17), 1847.40 {I11} (1993Di09,1994Mo06) and 1847.432 {I17}       
+214PO3cG (2002MoZP). Other: 1850 {I4} (1967Bu17) and 1848 {I2} (1969La03).      
+214PO cG RI$weighted average of 4.61 {I15} (1989Si17), 4.57 {I6} (1994Mo06),    
+214PO2cG 4.51 {I12} (1998Mo14), 4.35 {I13} (2000Sa32), 4.42 {I3} (2002MoZP)     
+214PO3cG and 4.46 {I3} (2004Mo07).                                              
+214PO  B             8.16    5           6.859   13                             
+214POS B EAV=491.6 44                                                           
+214PO  L 1890.306  13 (2)+                                                      
+214PO  G 615.76    6  0.12   2                                               C  
+214POL G FL=1274.765                                                            
+214PO cG E$weighted average of 615.8 {I6} (1969Li10), 615.49 {I36} (1982Ak03),  
+214PO2cG 615.78 {I6} (1989Si17) and 615.68 {I13} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.13 {I5} (1982Ak03), 0.15 {I6} (1989Si17),     
+214PO2cG 0.12 {I2} (1994Mo06) and 0.11 {I3} (2000Sa32).                         
+214PO  G 1280.976  12 3.158  16 M1                     0.0110215             C  
+214POS G KC=0.00901 13$LC=0.001513 21$MC=0.000355 5$NC=9.13E-5 13$              
+214POS G OC=1.913E-5 27$PC=2.483E-6 35                                          
+214PO cG E$weighted average of 1281.1 {I2} (1969Li10), 1280.96 {I2}             
+214PO2cG (1989Si17), 1281.05 {I14} (1993Di09,1994Mo06) and 1280.981 {I12}       
+214PO3cG (2002MoZP). Other: 1280 {I5} (1967Bu17) and 1281 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0094 {I9} (1960Lu07); others: |a(K)exp=0.0082        
+214PO2cG (1967Ma51); |g|g(E2)(|q): A{-2}=0.30 {I8}, A{-4}=0.08 {I12}            
+214PO3cG (1986Ta16).                                                            
+214PO cG RI$weighted average of 3.20 {I11} (1989Si17), 3.17 {I17} (1994Mo06),   
+214PO2cG 3.19 {I11} (1998Mo14), 3.15 {I11} (2000Sa32), 3.159 {I16} (2002MoZP)   
+214PO3cG and 3.15 {I3} (2004Mo07).                                              
+214PO  G 1890.30   14 0.184  23                                                 
+214PO cG E$weighted average of 1890.4 {I4} (1969Li10), 1890.35 {I15}            
+214PO2cG (1989Si17) and 1890.25 {I14} (1993Di09,1994Mo06). Other: 1890 {I2}     
+214PO3cG (1969La03).                                                            
+214PO cG RI$weighted average of 0.194 {I23} (1989Si17), 0.17 {I6} (1994Mo06)    
+214PO2cG and 0.17 {I3} (2000Sa32).                                              
+214PO  B             1.589   17          7.521   14                             
+214POS B EAV=474.5 44                                                           
+214PO  L 1994.639  13 1-                                                        
+214PO  G 104.4     2                                                         C S
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06, based on coincident analysis, no |g      
+214PO2cG transitions observed.                                                  
+214PO  G 230       1  0.0064 21 [E1]                    0.058510             C  
+214POF G FLAG=BS                                                                
+214POS G KC=0.0474 8$LC=0.00848 15$MC=0.00200 4$NC=0.000510 9$OC=0.0001036 18$  
+214POS G PC=1.230E-5 22                                                         
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.0064 {I21} (1989Si17) and 0.0063 {I21}        
+214PO2cG (2000Sa32).                                                            
+214PO  G 333.37    8  0.14   1  [E1]                   0.0246635             C  
+214POS G KC=0.02014 28$LC=0.00345 5$MC=0.000810 11$NC=0.0002069 29$             
+214POS G OC=4.24E-5 6$PC=5.16E-6 7                                              
+214PO cG E$weighted average of 333.35 {I24} (1982Ak03), 333.61 {I12}            
+214PO2cG (1989Si17) and 333.31 {I6} (1993Di09,1994Mo06).                        
+214PO cG RI$weighted average of 0.16 {I3} (1982Ak03), 0.21 {I4} (1989Si17),     
+214PO2cG 0.14 {I1} (1994Mo06) and 0.13 {I3} (2000Sa32).                         
+214PO  G 579.14    16           [E1]                   0.0076211             C  
+214POF G FLAG=M                                                                 
+214POS G KC=0.00629 9$LC=0.001019 14$MC=0.0002377 33$NC=6.08E-5 9$              
+214POS G OC=1.258E-5 18$PC=1.574E-6 22                                          
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 617.02    13 0.059  6  [E1]                   0.006729              C  
+214POF G FLAG=S                                                                 
+214POS G KC=0.00555 8$LC=0.000894 13$MC=0.0002085 29$NC=5.34E-5 7$              
+214POS G OC=1.105E-5 15$PC=1.386E-6 19                                          
+214PO cG E$weighted average of 617.01 {I13} (1993Di09), 616.99 {I36}            
+214PO2cG (1982Ak03) and 617.1 {I3} (1989Si17).                                  
+214PO cG RI$weighted average of 0.066 {I44} (1982Ak03), 0.053 {I6} (1993Di09),  
+214PO2cG 0.075 {I26} (1989Si17), and 0.077 {I11} (2000Sa32).                    
+214PO  G 719.86    3  0.90   3  E2                     0.0142420             C  
+214POS G KC=0.01075 15$LC=0.00264 4$MC=0.000646 9$NC=0.0001659 23$OC=3.37E-5 5$ 
+214POS G PC=3.93E-6 6                                                           
+214PO cG E$weighted average of 719.9 {I2} (1969Li10), 719.87 {I17} (1982Ak03),  
+214PO2cG 719.86 {I3} (1989Si17) and 719.91 {I12} (1993Di09,1994Mo06). Other:    
+214PO3cG 720.2 {I8} (1967Ma51).                                                 
+214PO cG RI$weighted average of 0.90 {I13} (1982Ak03), 0.87 {I4} (1989Si17),    
+214PO2cG 0.91 {I8} (1994Mo06) and 0.91 {I3} (2000Sa32).                         
+214PO cG M$from |a(K)exp=0.0099 (1967Ma51).                                     
+214PO  G 1385.310  14 1.762  16 D                                            C  
+214PO cG E$weighted average of 1385.4 {I3} (1969Li10), 1385.31 {I3}             
+214PO2cG (1989Si17), 1385.30 {I11} (1993Di09,1994Mo06) and 1385.310 {I14}       
+214PO3cG (2002MoZP). Other: 1380 {I4} (1967Bu17) and 1385 {I2} (1969La03).      
+214PO cG RI$weighted average of 1.68 {I6} (1989Si17), 1.81 {I3} (1994Mo06),     
+214PO2cG 1.76 {I5} (2000Sa32) and 1.755 {I16} (2002MoZP).                       
+214PO cG M$from |g|g(E2)(|q): A{-2}=0.19 {I10}, A{-4}=-0.21 {I19} (1986Ta16).   
+214PO  B             1.192   21          7.522   16                             
+214POS B EAV=433.1 44                                                           
+214PO  L 2010.831  13 (2+)                                                      
+214PO  G 297.81    24                                                        C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG $I|g(297.81|g)+I|g(297.80|g in {+210}Pb)=0.058 {I10} (2000Sa32) and    
+214PO2cG 0.046 {I11} (1993Di09).                                                
+214PO  G 595.24    7  0.038  3                                               C  
+214PO cG E$weighted average of 595.24 {I24} (1982Ak03), 596.0 {I8} (1989Si17)   
+214PO2cG and 595.23 {I7} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.035 {I7} (1982Ak03), 0.038 {I4} (1994Mo06)    
+214PO2cG and 0.039 {I6} (2000Sa32); other: 0.26 {I6} (1989Si17).                
+214PO  G 633.09    5  0.122  10                                              C  
+214PO cG E$weighted average of 633.6 {I4} (1969Li10), 633.17 {I17} (1982Ak03),  
+214PO2cG 633.14 {I10} (1989Si17) and 633.06 {I5} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.12 {I2} (1982Ak03), 0.130 {I13} (1989Si17),   
+214PO2cG 0.11 {I1} (1994Mo06) and 0.130 {I10} (2000Sa32).                       
+214PO  G 1401.515  13 2.933  13 (M1+E2)   +1.6   5      0.00538              C  
+214POS G KC=0.0043 7$LC=0.00074 11$MC=0.000175 25$NC=4.5E-5 7$OC=9.4E-6 14$     
+214POS G PC=1.19E-6 19                                                          
+214PO cG E$weighted average of 1401.6 {I3} (1969Li10), 1401.50 {I4}             
+214PO2cG (1989Si17), 1401.52 {I11} (1993Di09,1994Mo06) and 1401.516 {I13}       
+214PO3cG (2002MoZP). Other: 1402 {I2} (1969La03).                               
+214PO cG M,MR$from |g|g(E2)(|q): A{-2}=-0.37 {I2}, A{-4}=0.25 {I4} (1986Ta16).  
+214PO cG RI$weighted average of 3.01 {I9} (1989Si17), 2.91 {I16} (1994Mo06),    
+214PO2cG 2.96 {I9} (1998Mo14), 3.0 {I4} (2000Sa32), 2.934 {I13} (2002MoZP) and  
+214PO3cG 2.927 {I20} (2004Mo07).                                                
+214PO  G 2010.80   12 0.097  5                                               C  
+214PO cG E$weighted average of 2011.0 {I6} (1969Li10), 2010.71 {I15}            
+214PO2cG (1989Si17) and 2010.85 {I12} (1993Di09,1994Mo06). Other: 2011 {I2}     
+214PO3cG (1969La03).                                                            
+214PO cG RI$weighted average of 0.106 {I11} (1989Si17), 0.100 {I5} (1994Mo06)   
+214PO2cG and 0.093 {I5} (2000Sa32).                                             
+214PO  B             1.433   11          7.422   15                             
+214POS B EAV=426.7 44                                                           
+214PO  L 2017.315  9  0+                                                        
+214PO  G 252.79    6  0.027  4  [M1]                    0.810 11             C  
+214POS G KC=0.658 9$LC=0.1154 16$MC=0.0272 4$NC=0.00701 10$OC=0.001466 21$      
+214POS G PC=0.0001895 27                                                        
+214PO cG E$weighted average of 252.56 {I30} (1982Ak03), 253 {I1} (1989Si17)     
+214PO2cG and 252.80 {I6} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.033 {I7} (1982Ak03), 0.028 {I4} (1994Mo06)    
+214PO2cG and 0.019 {I7} (2000Sa32); other: 0.006 {I2} (1989Si17).               
+214PO  G 356.05    16 0.015  4  [E2]                    0.076911             C  
+214POS G KC=0.0457 6$LC=0.02335 33$MC=0.00601 8$NC=0.001542 22$OC=0.000303 4$   
+214POS G PC=3.12E-5 4                                                           
+214PO cG E$weighted average of 356.5 {I5} (1989Si17) and 356.00 {I17}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 639.61    10 0.070  10 [E2]                   0.0183226             C  
+214POS G KC=0.01352 19$LC=0.00363 5$MC=0.000896 13$NC=0.0002301 32$             
+214POS G OC=4.65E-5 7$PC=5.33E-6 7                                              
+214PO cG E$weighted average of 639 {I1} (1969Li10), 639.62 {I17} (1982Ak03),    
+214PO2cG 639.37 {I20} (1989Si17) and 639.67 {I10} (1993Di09,1994Mo06).          
+214PO cG RI$weighted average of 0.061 {I11} (1982Ak03), 0.068 {I11}             
+214PO2cG (1989Si17), 0.065 {I10} (1994Mo06) and 0.085 {I10} (2000Sa32).         
+214PO  G 1407.988  12 5.256  19 (E2)                   0.003895              C  
+214POS G KC=0.00312 4$LC=0.000559 8$MC=0.0001323 19$NC=3.40E-5 5$OC=7.04E-6 10$ 
+214POS G PC=8.84E-7 12                                                          
+214PO cG E$weighted average of 1408.0 {I2} (1969Li10), 1407.98 {I4}             
+214PO2cG (1989Si17), 1407.99 {I11} (1993Di09,1994Mo06) and 1407.989 {I12}       
+214PO3cG (2002MoZP). Other: 1407 {I4} (1967Bu17) and 1408 {I2} (1969La03).      
+214PO cG M$from |g|g(E2)(|q) (1986Ta16).                                        
+214PO cG RI$weighted average of 5.37 {I9} (1989Si17), 5.37 {I6} (1994Mo06),     
+214PO2cG 5.38 {I12} (1998Mo14), 5.5 {I5} (2000Sa32), 5.23 {I3} (2002De03),      
+214PO3cG 5.250 {I19} (2002MoZP) and 5.24 {I4} (2004Mo07).                       
+214PO  G 2017.309  12           E0                               0.012    2     
+214PO cG E$from level-energy difference. ce measurement: 2016.7 (1954Ml77,      
+214PO2cG 1960Lu07)                                                              
+214PO cG TI$from I(ce(K) 2017)/I(ce(K) 609|g)=0.31 {I5}/45.0 {I15}=0.0069       
+214PO2cG {I11} (1960Lu07) with |a(K)/|a(tot)(2017)=0.8556 and                   
+214PO3cG |a(K)(609|g)=0.01489 {I21}; other: 1.0 (1954Ml77)                      
+214PO  B             2.460   15          7.179   15                             
+214POS B EAV=424.2 44                                                           
+214PO cB IB$since I(|g+ce)(71.1|g) from the 2088.41 level is not known, its     
+214PO2cB intensity could not be subtracted in calculation of I|b to the         
+214PO3cB 2017.30 level.                                                         
+214PO  L 2088.44   5  (1,2+)                                                    
+214PO  G 71.1      2                                                         C S
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06, based on coincident analysis, no |g      
+214PO2cG transitions observed.                                                  
+214PO  G 710.69    10 0.163  4                                               C  
+214PO cG E$weighted average of 710.8 {I6} (1969Li10), 710.66 {I17} (1982Ak03),  
+214PO2cG 710.8 {I2} (1989Si17) and 710.67 {I10} (1993Di09,1994Mo06). Other:     
+214PO3cG 710 {I4} (1967Bu17).                                                   
+214PO cG RI$weighted average of 0.16 {I2} (1982Ak03), 0.162 {I4} (1989Si17),    
+214PO2cG 0.16 {I2} (1994Mo06) and 0.170 {I9} (2000Sa32).                        
+214PO  G 1479.19   12 0.122  17                                              C  
+214PO cG E$weighted average of 1479.2 {I7} (1969Li10), 1479.22 {I12}            
+214PO2cG (1989Si17) and 1479.15 {I14} (1993Di09,1994Mo06). Other: 1480 {I2}     
+214PO3cG (1969La03).                                                            
+214PO cG RI$weighted average of 0.149 {I17} (1989Si17), 0.11 {I1} (1994Mo06)    
+214PO2cG and 0.14 {I3} (2000Sa32).                                              
+214PO  B             0.081   9           8.57    5                              
+214POS B EAV=396.4 43                                                           
+214PO cB IB$since I(|g+ce)(71.1|g) is not known, any contribution from the      
+214PO2cB 71.1|g could not be included in calculation of I|b to 2088.41 level.   
+214PO  L 2118.535  10 1+                                                        
+214PO  G 388.89    5  0.85   1  [M1]                    0.249735             C  
+214POS G KC=0.2034 28$LC=0.0353 5$MC=0.00832 12$NC=0.002141 30$OC=0.000448 6$   
+214POS G PC=5.80E-5 8                                                           
+214PO cG E$weighted average of 388.8 {I8} (1969Li10), 388.98 {I19} (1982Ak03),  
+214PO2cG 389.1 {I3} (1989Si17) and 388.88 {I5} (1993Di09,1994Mo06). Other:      
+214PO3cG 389.0 {I10} (1967Ma51).                                                
+214PO cG RI$weighted average of 0.87 {I12} (1982Ak03), 0.90 {I11} (1989Si17),   
+214PO2cG 0.85 {I1} (1994Mo06) and 0.86 {I4} (2000Sa32).                         
+214PO  G 703.10    4  1.06   4  [M1]                    0.05197              C  
+214POS G KC=0.0424 6$LC=0.00725 10$MC=0.001703 24$NC=0.000438 6$OC=9.17E-5 13$  
+214POS G PC=1.188E-5 17                                                         
+214PO cG E$weighted average of 703.1 {I2} (1969Li10), 703.06 {I16} (1982Ak03),  
+214PO2cG 703.11 {I4} (1989Si17) and 703.09 {I9} (1993Di09,1994Mo06). Other:     
+214PO3cG 703.2 {I8} (1967Ma51).                                                 
+214PO cG RI$weighted average of 1.08 {I15} (1982Ak03), 1.02 {I4} (1989Si17),    
+214PO2cG 1.11 {I7} (1994Mo06) and 1.12 {I8} (2000Sa32).                         
+214PO  G 740.77    13 0.095  5  [M1,E2]                 0.029 16             C  
+214POS G KC=0.024 13$LC=0.0044 19$MC=0.0010 4$NC=2.7E-4 11$OC=5.6E-5 24$        
+214POS G PC=7.0E-6 33                                                           
+214PO cG E$weighted average of 740.83 {I20} (1982Ak03), 741.5 {I10} (1989Si17)  
+214PO2cG and 740.73 {I13} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.11 {I2} (1982Ak03), 0.09 {I4} (1989Si17),     
+214PO2cG 0.088 {I13} (1994Mo06) and 0.095 {I5} (2000Sa32).                      
+214PO  G 1509.211  10 4.68   3  (M1+E2)   -0.056 22    0.0073310             C  
+214POS G KC=0.00591 8$LC=0.000989 14$MC=0.0002317 33$NC=5.96E-5 8$              
+214POS G OC=1.249E-5 18$PC=1.623E-6 23                                          
+214PO cG E$weighted average of 1509.3 {I3} (1969Li10), 1509.19 {I4}             
+214PO2cG (1989Si17), 1509.228 {I15} (1993Di09,1994Mo06) and 1509.198 {I14}      
+214PO3cG (2002MoZP). Other: 1510 {I4} (1967Bu17) and 1510 {I2} (1969La03).      
+214PO cG M,MR$from |g|g(E2)(|q): A{-2}=-0.19 {I2}, A{-4}=0.01 {I4} (1986Ta16).  
+214PO cG RI$weighted average of 4.75 {I13} (1989Si17), 4.76 {I5} (1994Mo06),    
+214PO2cG 4.75 {I15} (1998Mo14), 4.63 {I15} (2000Sa32), 4.61 {I6} (2002De03),    
+214PO3cG 4.67 {I3} (2002MoZP) and 4.63 {I6} (2004Mo07).                         
+214PO  G 2118.513  25 2.545  20 M1                     0.003565              C  
+214POS G KC=0.002483 35$LC=0.000412 6$MC=9.65E-5 14$NC=2.481E-5 35$             
+214POS G OC=5.20E-6 7$PC=6.77E-7 9                                              
+214PO cG E$weighted average of 2118.7 {I3} (1969Li10), 2118.54 {I8}             
+214PO2cG (1989Si17), 2118.551 {I30} (1993Di09,1994Mo06) and 2118.483 {I25}      
+214PO3cG (2002MoZP). Other: 2119 (1960Lu07) and 2119 {I2} (1969La03).           
+214PO cG M$from |a(K)exp=0.0033 {I7} (1960Lu07); other: 0.0032 (1967Ma51).      
+214PO cG RI$weighted average of 2.62 {I6} (1989Si17), 2.56 {I3} (1994Mo06),     
+214PO2cG 2.55 {I8} (1998Mo14), 2.65 {I25} (2000Sa32), 2.536 {I20} (2002De03),   
+214PO3cG 2.548 {I21} (2002MoZP) and 2.537 {I20} (2004Mo07).                     
+214PO  B             4.33    4           6.801   16                             
+214POS B EAV=384.7 43                                                           
+214PO  L 2147.86   5  (1-,2+)                                                   
+214PO  G 486.6     3  0.049  20                                              C  
+214PO cG E$weighted average of 486.3 {I5} (1989Si17) and 486.7 {I3}             
+214PO2cG (1993Di09,1994Mo06). Other: 487.1 {I15} (1967Ma51).                    
+214PO cG RI$weighted average of 0.064 {I21} (1989Si17) and 0.035 {I20}          
+214PO2cG (2000Sa32); other: <0.012 (1994Mo06).                                  
+214PO  G 769.7     5  0.064  21                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17. Other: 768.8 {I5} (1967Ma51).                         
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 872.95    19 0.038  9                                               C  
+214PO cG E$weighted average of 872.51 {I36} (1982Ak03), 873.0 {I5} (1989Si17)   
+214PO2cG and 873.07 {I19} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.032 {I10} (1982Ak03), 0.036 {I13}             
+214PO2cG (1989Si17), 0.042 {I9} (1994Mo06) and 0.040 {I10} (2000Sa32).          
+214PO  G 1538.53   6  0.96   5  D(+Q)                                        C  
+214PO cG E$weighted average of 1538.7 {I3} (1969Li10), 1538.50 {I6} (1989Si17)  
+214PO2cG and 1538.66 {I14} (1993Di09,1994Mo06).                                 
+214PO cG M$from |g|g(E2)(|q): A{-2}=-0.21 {I5}, A{-4}=0.01 {I6} (1989Si17).     
+214PO cG RI$weighted average of 0.90 {I13} (1989Si17), 0.95 {I6} (1994Mo06)     
+214PO2cG and 0.98 {I5} (2000Sa32).                                              
+214PO  G 2148.00   12 0.030  3                                               C  
+214PO cG E$weighted average of 2147.7 {I10} (1969Li10), 2147.8 {I4} (1989Si17)  
+214PO2cG and 2148.02 {I12} (1993Di09,1994Mo06). Other: 2150 {I7} (1967Bu17)     
+214PO3cG and 2148 {I2} (1969La03).                                              
+214PO cG RI$weighted average of 0.034 {I6} (1989Si17), 0.029 {I2} (1994Mo06)    
+214PO2cG and 0.050 {I10} (2000Sa32).                                            
+214PO  B             0.46    3           7.73    4                              
+214POS B EAV=373.3 43                                                           
+214PO  L 2192.536  16 (2)+                                                      
+214PO  G 428.07    8  0.025  3                                               C  
+214PO cG E$weighted average of 428.0 {I5} (1989Si17) and 428.07 {I8}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.023 {I6} (1989Si17) and 0.025 {I3}            
+214PO2cG (2000Sa32); other: <0.0023 (1994Mo06).                                 
+214PO  G 649.20    5  0.121  15                                              C  
+214PO cG E$weighted average of 649.4 {I4} (1969Li10), 649.22 {I17} (1982Ak03),  
+214PO2cG 649.18 {I7} (1989Si17) and 649.23 {I10} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.114 {I15} (1982Ak03), 0.128 {I15}             
+214PO2cG (1989Si17), 0.13 {I2} (1994Mo06) and 0.10 {I3} (2000Sa32).             
+214PO  G 814.92    11 0.086  8                                               C  
+214PO cG E$weighted average of 815 {I1} (1969Li10), 814.86 {I19} (1982Ak03),    
+214PO2cG 815.08 {I15} (1989Si17) and 814.86 {I11} (1993Di09,1994Mo06).          
+214PO cG RI$weighted average of 0.087 {I13} (1982Ak03), 0.087 {I15}             
+214PO2cG (1989Si17), 0.081 {I8} (1994Mo06) and 0.110 {I20} (2000Sa32).          
+214PO  G 917.7     3  0.010  7                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 917.73 {I36} (1982Ak03) and 917.73 {I29}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1982Ak03 and 1994Mo06.                                         
+214PO  G 1583.203  17 1.557  13 M1                     0.006559              C  
+214POS G KC=0.00524 7$LC=0.000875 12$MC=0.0002051 29$NC=5.28E-5 7$              
+214POS G OC=1.106E-5 15$PC=1.437E-6 20                                          
+214PO cG E$weighted average of 1583.3 {I3} (1969Li10), 1583.22 {I4}             
+214PO2cG (1989Si17), 1583.21 {I12} (1993Di09,1994Mo06) and 1583.200 {I17}       
+214PO3cG (2002MoZP). Other: 1585 {I4} (1967Bu17) and 1584 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0062 {I9} (1960Lu07); others: |a(K)exp=0.0091        
+214PO2cG (1967Ma51); |g|g(E2)(|q): A{-2}=0.38 {I3}, A{-4}=0.10 {I6} (1986Ta16). 
+214PO cG RI$weighted average of 1.56 {I6} (1989Si17), 1.58 {I8} (1994Mo06),     
+214PO2cG 1.64 {I17} (2000Sa32) and 1.556 {I13} (2002MoZP).                      
+214PO  G 2192.58   16 0.086  9                                                  
+214PO cG E$weighted average of 2192.5 {I5} (1969Li10), 2192.6 {I2} (1989Si17)   
+214PO2cG and 2192.58 {I16} (1993Di09,1994Mo06). Other: 2193 {I2} (1969La03).    
+214PO cG RI$weighted average of 0.132 {I23} (1989Si17), 0.073 {I6} (1994Mo06)   
+214PO2cG and 0.093 {I5} (2000Sa32).                                             
+214PO  B             0.866   12          7.397   17                             
+214POS B EAV=356.1 43                                                           
+214PO  L 2204.103  23 1+                                                        
+214PO  G 461.06    11 0.095  14 [M1]                    0.158122             C  
+214POS G KC=0.1289 18$LC=0.02229 31$MC=0.00525 7$NC=0.001351 19$OC=0.000283 4$  
+214POS G PC=3.66E-5 5                                                           
+214PO cG E$weighted average of 460.97 {I24} (1982Ak03), 460.9 {I5} (1989Si17)   
+214PO2cG and 461.09 {I11} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.078 {I13} (1982Ak03), 0.085 {I21}             
+214PO2cG (1989Si17), 0.14 {I2} (1994Mo06) and 0.10 {I3} (2000Sa32).             
+214PO  G 474.43    5  0.213  20 [M1+E2]                 0.09  6              C  
+214POS G KC=0.07 5$LC=0.015 6$MC=0.0035 13$NC=9.1E-4 34$OC=1.9E-4 7$            
+214POS G PC=2.3E-5 11                                                           
+214PO cG E$weighted average of 474.6 {I3} (1969Li10), 474.46 {I17} (1982Ak03),  
+214PO2cG 474.38 {I10} (1989Si17) and 474.44 {I5} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.23 {I4} (1982Ak03), 0.26 {I3} (1989Si17),     
+214PO2cG 0.22 {I2} (1994Mo06) and 0.190 {I20} (2000Sa32).                       
+214PO  G 542.81    7  0.161  22 [M1+E2]                 0.06  4              C  
+214POS G KC=0.051 32$LC=0.010 4$MC=0.0024 10$NC=6.2E-4 25$OC=1.3E-4 5$          
+214POS G PC=1.6E-5 8                                                            
+214PO cG E$weighted average of 542.97 {I24} (1982Ak03), 543.4 {I5} (1989Si17)   
+214PO2cG and 542.78 {I7} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.14 {I2} (1982Ak03), 0.183 {I19} (1989Si17),   
+214PO2cG 0.13 {I2} (1994Mo06) and 0.27 {I4} (2000Sa32).                         
+214PO  G 660.87    14 0.104  11 [M1+E2]                 0.039 22             C  
+214POS G KC=0.031 19$LC=0.0059 26$MC=0.0014 6$NC=3.6E-4 15$OC=7.5E-5 33$        
+214POS G PC=9.E-6 5                                                             
+214PO cG E$weighted average of 660.74 {I24} (1982Ak03), 661.4 {I6} (1989Si17)   
+214PO2cG and 660.89 {I14} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.077 {I13} (1982Ak03), 0.09 {I4} (1989Si17),   
+214PO2cG 0.11 {I2} (1994Mo06) and 0.120 {I10} (2000Sa32).                       
+214PO  G 788.2     3  0.032  6  [M1]                    0.03855              C  
+214POS G KC=0.0315 4$LC=0.00536 8$MC=0.001260 18$NC=0.000324 5$OC=6.79E-5 10$   
+214POS G PC=8.80E-6 12                                                          
+214PO cG E$weighted average of 787.85 {I30} (1982Ak03), 789.0 {I5} (1989Si17)   
+214PO2cG and 788.2 {I5} (1993Di09,1994Mo06).                                    
+214PO cG RI$weighted average of 0.057 {I14} (1982Ak03), 0.026 {I6} (1989Si17),  
+214PO2cG 0.041 {I8} (1994Mo06) and 0.020 {I10} (2000Sa32).                      
+214PO  G 826.41    11 0.23   3  [M1+E2]                 0.022 12             C  
+214POS G KC=0.018 10$LC=0.0033 14$MC=7.8E-4 33$NC=2.0E-4 9$OC=4.2E-5 18$        
+214POS G PC=5.3E-6 25                                                           
+214PO cG E$weighted average of 826 {I1} (1969Li10), 826.40 {I19} (1982Ak03),    
+214PO2cG 826.2 {I3} (1989Si17) and 826.44 {I11} (1993Di09,1994Mo06).            
+214PO cG RI$weighted average of 0.29 {I4} (1982Ak03), 0.200 {I15} (1989Si17),   
+214PO2cG 0.28 {I3} (1994Mo06) and 0.29 {I4} (2000Sa32).                         
+214PO  G 1594.75   8  0.60   4  [M1+E2]                 0.004816             C  
+214POS G KC=0.0038 13$LC=6.5E-4 21$MC=1.5E-4 5$NC=3.9E-5 13$OC=8.2E-6 27$       
+214POS G PC=1.0E-6 4                                                            
+214PO cG E$weighted average of 1594.8 {I4} (1969Li10), 1594.73 {I8} (1989Si17)  
+214PO2cG and 1594.80 {I12} (1993Di09,1994Mo06). Other: 1595 {I2} (1969La03).    
+214PO cG RI$weighted average of 0.58 {I4} (1989Si17), 0.61 {I4} (1994Mo06) and  
+214PO2cG 0.63 {I10} (2000Sa32).                                                 
+214PO  G 2204.10   4  10.82  5  M1                     0.003335              C  
+214POS G KC=0.002243 31$LC=0.000372 5$MC=8.70E-5 12$NC=2.239E-5 31$             
+214POS G OC=4.69E-6 7$PC=6.11E-7 9                                              
+214PO cG E$weighted average of 2204.3 {I3} (1969Li10), 2204.12 {I7}             
+214PO2cG (1989Si17), 2204.215 {I40} (1993Di09,1994Mo06) and 2204.051 {I23}      
+214PO3cG (2002MoZP). Other: 2204 {I2} (1967Bu17) and 2204 {I2} (1969La03).      
+214PO cG M$from |a(K)exp=0.0029 {I3} (1960Lu07); other: 0.0026 (1967Ma51).      
+214PO cG RI$weighted average of 10.83 {I19} (1989Si17), 11.02 {I9} (1994Mo06),  
+214PO2cG 10.89 {I24} (1998Mo14), 11.1 {I3} (2000Sa32), 10.75 {I9} (2002MoZP)    
+214PO3cG and 10.76 {I5} (2004Mo07).                                             
+214PO  B             5.56    5           6.573   17                             
+214POS B EAV=351.8 42                                                           
+214PO  L 2208.69   4  (2-,3)                                                    
+214PO  G 547.21    17 0.075  7                                               C  
+214PO cG E$weighted average of 547.05 {I17} (1982Ak03), 547.1 {I3} (1989Si17),  
+214PO2cG 547.61 {I24} (1993Di09,1994Mo06).                                      
+214PO cG RI$weighted average of 0.08 {I1} (1982Ak03), 0.070 {I15} (1989Si17),   
+214PO2cG 0.074 {I7} (2000Sa32); other: <0.008 (1993Di09,1994Mo06).              
+214PO  G 934.1     2  0.107  21                                              C  
+214PO cG E$weighted average of 934.0 {I5} (1989Si17) and 934.10 {I20}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 1599.56   12 0.72   4  D+Q                                          C  
+214PO cG E$weighted average of 1599.5 {I4} (1969Li10), 1599.3 {I6} (1989Si17)   
+214PO2cG and 1599.58 {I12} (1993Di09,1994Mo06).                                 
+214PO cG M$from |g|g(E2)(|q): A{-2}=0.27 {I6}, A{-4}=-0.12 {I6} (1989Si17).     
+214PO cG RI$weighted average of 0.72 {I4} (1989Si17), 0.72 {I4} (1994Mo06) and  
+214PO2cG 0.73 {I7} (2000Sa32).                                                  
+214PO  B             0.22    3           7.97    7                              
+214POS B EAV=350.0 43                                                           
+214PO  L 2266.41   4  2+                                                        
+214PO  G 61.0      8            [M1+E2]                 40    32             C S
+214POF G FLAG=M                                                                 
+214POS G LC=30 23$MC=8 6$NC=2.0 16$OC=0.39 30$PC=0.036 25                       
+214PO cG E$from 1993Di09 and 1994Mo06, based on coincident analysis, no |g      
+214PO2cG transitions observed.                                                  
+214PO  G 501.97    12 0.040  5  [M1+E2]                 0.08  5              C  
+214POS G KC=0.06 4$LC=0.013 5$MC=0.0030 12$NC=7.8E-4 30$OC=1.6E-4 6$PC=2.0E-5 9 
+214PO cG E$weighted average of 501.96 {I20} (1982Ak03), 502.2 {I6} (1989Si17)   
+214PO2cG and 501.96 {I15} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.041 {I7} (1982Ak03), 0.039 {I9} (1989Si17),   
+214PO2cG 0.040 {I5} (1994Mo06) and 0.035 {I19} (2000Sa32).                      
+214PO  G 536.78    4  0.142  19 [M1+E2]                 0.07  4              C  
+214POS G KC=0.053 33$LC=0.010 4$MC=0.0025 10$NC=6.4E-4 26$OC=1.3E-4 6$          
+214POS G PC=1.6E-5 8                                                            
+214PO cG E$weighted average of 536.6 {I8} (1969Li10), 536.83 {I19} (1982Ak03),  
+214PO2cG 536.94 {I20} (1989Si17) and 536.77 {I4} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.14 {I2} (1982Ak03), 0.154 {I19} (1989Si17),   
+214PO2cG 0.14 {I2} (1994Mo06) and 0.12 {I3} (2000Sa32).                         
+214PO  G 723.01    12 0.080  9  E2                     0.0141120             C  
+214POS G KC=0.01066 15$LC=0.00261 4$MC=0.000638 9$NC=0.0001639 23$OC=3.33E-5 5$ 
+214POS G PC=3.89E-6 5                                                           
+214PO cG E$weighted average of 722.93 {I19} (1982Ak03), 723.4 {I3} (1989Si17)   
+214PO2cG and 722.98 {I12} (1993Di09,1994Mo06).                                  
+214PO cG M$|a(K)exp=0.010 {I4} (1960Lu07)                                       
+214PO cG RI$weighted average of 0.075 {I11} (1982Ak03), 0.10 {I5} (1989Si17),   
+214PO2cG 0.073 {I9} (1994Mo06) and 0.107 {I15} (2000Sa32).                      
+214PO  G 991.56    19 0.021  5  [E1]                   0.002764              C  
+214POF G FLAG=M                                                                 
+214POS G KC=0.002293 32$LC=0.000356 5$MC=8.27E-5 12$NC=2.119E-5 30$             
+214POS G OC=4.41E-6 6$PC=5.63E-7 8                                              
+214PO cG E$weighted average of 991.83 {I36} (1982Ak03) and  991.49 {I19}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.015 {I7} (1982Ak03), 0.022 {I5}               
+214PO2cG (1993Di09,1994Mo06) and 0.050 {I22} (2000Sa32).                        
+214PO  G 1657.04   18 0.11   1  [M1+E2]                 0.004415             C  
+214POS G KC=0.0035 12$LC=5.9E-4 19$MC=1.4E-4 4$NC=3.6E-5 11$OC=7.4E-6 24$       
+214POS G PC=9.6E-7 32                                                           
+214PO cG E$weighted average of 1657.4 {I6} (1989Si17) and 1657.00 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.16 {I7} (1989Si17), 0.10 {I1} (1994Mo06) and  
+214PO2cG 0.14 {I3} (2000Sa32).                                                  
+214PO  G 2266.52   13 0.037  2  [E2]                   2.00E-33              C  
+214POS G KC=0.001327 19$LC=0.0002170 30$MC=5.07E-5 7$NC=1.302E-5 18$            
+214POS G OC=2.72E-6 4$PC=3.49E-7 5                                              
+214PO cG E$weighted average of 2266.4 {I6} (1969Li10), 2266.6 {I3} (1989Si17)   
+214PO2cG and 2266.51 {I13} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.038 {I6} (1989Si17), 0.037 {I2}               
+214PO2cG (1993Di09,1994Mo06) and 0.034 {I4} (2000Sa32).                         
+214PO  B             0.192   12          7.94    4                              
+214POS B EAV=328.0 42                                                           
+214PO cB IB$since the transition intensity of the 61.0|g is not known, its      
+214PO2cB possible contribution is not included in I|b calculation.              
+214PO  L 2293.362  19 (1+,2+)                                                   
+214PO  G 878.02    12 0.024  6                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average 877.91 {I36} (1982Ak03) and 878.03 {I12}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.022 {I7} (1982Ak03) and 0.026 {I6}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 915.73    15 0.053  6                                               C  
+214PO cG E$weighted average of 915.68 {I24} (1982Ak03), 915.8 {I4} (1989Si17)   
+214PO2cG and 915.74 {I15} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.070 {I14} (1982Ak03), 0.049 {I13}             
+214PO2cG (1989Si17), 0.065 {I8} (1994Mo06) and 0.043 {I6} (2000Sa32).           
+214PO  G 1684.012  23 0.48   3  (M1+E2)                 0.004314             C  
+214POS G KC=0.0034 11$LC=5.7E-4 18$MC=1.3E-4 4$NC=3.4E-5 11$OC=7.2E-6 23$       
+214POS G PC=9.2E-7 30                                                           
+214PO cG E$weighted average of 1684.1 {I3} (1969Li10), 1683.99 {I4}             
+214PO2cG (1989Si17), 1683.96 {I14} (1993Di09,1994Mo06) and 1684.020 {I23}       
+214PO3cG (2002MoZP). Other: 1685 {I6} (1967Bu17) and 1685 {I2} (1969La03).      
+214PO cG RI$weighted average of 0.51 {I4} (1989Si17), 0.49 {I3} (1994Mo06) and  
+214PO2cG 0.43 {I4} (2000Sa32); other: 1.556 {I13} (2002MoZP).                   
+214PO cG M$from |g|g(E2)(|q): A{-2}=-0.05 {I6}, A{-4}=-0.03 {I7} (1989Si17).    
+214PO  G 2293.38   3  0.679  10                                                 
+214PO cG E$weighted average of 2293.7 {I3} (1969Li10), 2293.36 {I12}            
+214PO2cG (1989Si17), 2293.45 {I12} (1993Di09,1994Mo06) and 2293.37 {I3}         
+214PO3cG (2002MoZP). Other: 2292 {I4} (1967Bu17) and 2293 {I2} (1969La03).      
+214PO cG RI$weighted average of 0.70 {I4} (1989Si17), 0.67 {I3} (1994Mo06),     
+214PO2cG 0.72 {I6} (2000Sa32) and 0.677 {I10} (2002MoZP).                       
+214PO  B             0.563   16          7.433   22                             
+214POS B EAV=317.8 42                                                           
+214PO  L 2348.3    7  (1,2+)                                                    
+214PO  G 1739.1    8                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2348.0    13 0.0003 2                                                  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1994Mo06.                                                    
+214PO  B             0.00014 9           10.9    3                              
+214POS B EAV=297.2 42                                                           
+214PO  L 2360.97   17 (1,2+)                                                    
+214PO  G 631.2     4  0.039  5                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.036 {I13} (1989Si17), 0.039 {I5} (2000Sa32).  
+214PO  G 1751.6    7  0.010  8                                               C  
+214PO cG E$weighted average of 1752 {I1} (1989Si17) and 1751.44 {I74}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$unweighted average of 0.017 {I9} (1989Si17) and 0.002 {I1}          
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 2360.99   19 0.0036 5                                                  
+214PO cG E$weighted average of 2360.9 {I6} (1989Si17) and 2361.00 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0041 {I13} (1989Si17), 0.0033 {I3}            
+214PO2cG (1994Mo06) and 0.0060 {I10} (2000Sa32).                                
+214PO  B             0.024   5           8.69    10                             
+214POS B EAV=292.5 41                                                           
+214PO  L 2423.25   6  (1,2+)                                                    
+214PO  G 230.66    14                                                        C  
+214POF G FLAG=BM                                                                
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 334.80    8  0.071  8                                               C  
+214POF G FLAG=BM                                                                
+214PO cG E$weighted average of  334.87 {I19}  (1982Ak03) and 334.78 {I8}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.072 {I14} (1982Ak03),  0.066 {I8}             
+214PO2cG (1993Di09,1994Mo06) and 0.090 {I17} (2000Sa32).                        
+214PO  G 658.76    21 0.031  6                                               C  
+214PO cG E$weighted average of 658.61 {I24} (1982Ak03), 658.8 {I5} (1989Si17)   
+214PO2cG and 658.86 {I21} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.037 {I8} (1982Ak03), 0.019 {I6} (1989Si17),   
+214PO2cG 0.046 {I8} (1994Mo06) and 0.030 {I8} (2000Sa32).                       
+214PO  G 693.1     2  0.012  4                                               C ?
+214POF G FLAG=S                                                                 
+214PO cG E$weighted average of 693.3 {I8} (1969Li10), 693.00 {I24} (1982Ak03)   
+214PO2cG and 693.3 {I5} (1989Si17).                                             
+214PO cG RI$weighted average of 0.012 {I5} (1982Ak03), 0.013 {I6} (1989Si17)    
+214PO2cG and 0.012 {I4} (2000Sa32).                                             
+214PO  G 710.27    8                                                         C ?
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1045.73   16 0.047  6                                               C  
+214PO cG E$weighted average of 1045.4 {I6} (1989Si17) and 1045.76 {I17}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.029 {I15} (1989Si17), 0.051 {I6} (1994Mo06)   
+214PO2cG and 0.037 {I20} (2000Sa32)                                             
+214PO  G 1813.73   14 0.024  2                                               C  
+214PO cG E$weighted average of 1813.7 {I4} (1989Si17) and 1813.73 {I14}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.026 {I11} (1989Si17), 0.024 {I2} (1994Mo06)   
+214PO2cG and 0.020 {I10} (2000Sa32).                                            
+214PO  G 2423.32   13 0.011  1                                                  
+214PO cG E$weighted average of 2423.7 {I6} (1969Li10), 2423.5 {I3} (1989Si17)   
+214PO2cG and 2423.27 {I13} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.013 {I2} (1989Si17), 0.010 {I1} (1994Mo06)    
+214PO2cG and 0.018 {I4} (2000Sa32).                                             
+214PO  B             0.084   6           8.04    4                              
+214POS B EAV=269.5 41                                                           
+214PO  L 2447.701  19 1-                                                        
+214PO  G 255.16    10                                                        C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 452.91    9  0.067  8  [M1+E2]                 0.10  6              C  
+214POF G FLAG=M                                                                 
+214POS G KC=0.08 5$LC=0.017 7$MC=0.0040 15$NC=0.0010 4$OC=2.1E-4 8$PC=2.6E-5 12 
+214PO cG E$weighted average of 452.88 {I20} (1982Ak03) and 452.92 {I10}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.068 {I11} (1982Ak03) and 0.067 {I8}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 683.21    6  0.180  19 [E1]                   0.005518              C  
+214POS G KC=0.00456 6$LC=0.000728 10$MC=0.0001696 24$NC=4.34E-5 6$              
+214POS G OC=9.00E-6 13$PC=1.133E-6 16                                           
+214PO cG E$weighted average of 683.3 {I5} (1969Li10), 683.13 {I17} (1982Ak03),  
+214PO2cG 683.22 {I6} (1989Si17) and 683.2 {I9} (1993Di09,1994Mo06).             
+214PO cG RI$weighted average of 0.18 {I3} (1982Ak03), 0.171 {I19} (1989Si17),   
+214PO2cG 0.18 {I2} (1994Mo06) and 0.190 {I20} (2000Sa32).                       
+214PO  G 704.96    25 0.103  21 [E1]                   0.005197              C  
+214POS G KC=0.00429 6$LC=0.000684 10$MC=0.0001593 22$NC=4.08E-5 6$              
+214POS G OC=8.45E-6 12$PC=1.066E-6 15                                           
+214PO cG E$weighted average of 704.9 {I5} (1989Si17) and 704.97 {I25}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.094 {I21} (1989Si17), 0.11 {I3} (1994Mo06)    
+214PO2cG and 0.113 {I29} (2000Sa32).                                            
+214PO  G 786.35    16 0.70   9  [E1]                   0.004226              C  
+214POS G KC=0.00350 5$LC=0.000552 8$MC=0.0001285 18$NC=3.29E-5 5$OC=6.83E-6 10$ 
+214POS G PC=8.65E-7 12                                                          
+214PO cG E$weighted average of 786.1 {I4} (1969Li10), 786.1 {I4} (1989Si17)     
+214PO2cG and 786.43 {I16} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.68 {20} (1989Si17) and 0.70 {I10} (2000Sa32). 
+214PO  G 904.35    9  0.16   2  [E1]                   0.003265              C  
+214POS G KC=0.00270 4$LC=0.000423 6$MC=9.83E-5 14$NC=2.517E-5 35$OC=5.23E-6 7$  
+214POS G PC=6.66E-7 9                                                           
+214PO cG E$weighted average of 904.1 {I5} (1969Li10), 904.30 {I17} (1982Ak03),  
+214PO2cG 904.25 {I25} (1989Si17) and 904.38 {I9} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.15 {I2} (1982Ak03), 0.23 {I3} (1989Si17),     
+214PO2cG 0.14 {I2} (1994Mo06) and 0.16 {I4} (2000Sa32).                         
+214PO  G 1032.39   8  0.14   2  [E1]                   0.002574              C  
+214POS G KC=0.002134 30$LC=0.000331 5$MC=7.68E-5 11$NC=1.966E-5 28$             
+214POS G OC=4.09E-6 6$PC=5.23E-7 7                                              
+214PO cG E$weighted average of 1032.5 {I6} (1969Li10), 1032.37 {I8} (1989Si17)  
+214PO2cG and 1032.46 {I17} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.21 {I4} (1989Si17), 0.13 {I1} (1994Mo06) and  
+214PO2cG 0.17 {I3} (2000Sa32).                                                  
+214PO  G 1069.97   8  0.60   4  [E1]                   2.41E-33              C  
+214POS G KC=0.002003 28$LC=0.000310 4$MC=7.19E-5 10$NC=1.842E-5 26$             
+214POS G OC=3.84E-6 5$PC=4.91E-7 7                                              
+214PO cG E$weighted average of 1070.0 {I3} (1969Li10), 1069.96 {I8} (1989Si17)  
+214PO2cG and 1070.01 {I16} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.62 {I4} (1989Si17), 0.56 {I4} (1994Mo06) and  
+214PO2cG 0.65 {I6} (2000Sa32).                                                  
+214PO  G 1173.01   10 0.120  11 [E2]                   0.005428              C  
+214POS G KC=0.00434 6$LC=0.000824 12$MC=0.0001965 28$NC=5.05E-5 7$              
+214POS G OC=1.041E-5 15$PC=1.289E-6 18                                          
+214PO cG E$weighted average of 1172.9 {I6} (1969Li10), 1173.05 {I10}            
+214PO2cG (1989Si17) and 1172.90 {I17} (1993Di09,1994Mo06).                      
+214PO cG RI$weighted average of 0.13 {I3} (1989Si17), 0.098 {I12} (1994Mo06)    
+214PO2cG and 0.132 {I9} (2000Sa32).                                             
+214PO  G 1838.36   5  0.77   3  [E1]                   1.36E-32              C  
+214POS G KC=0.000800 11$LC=0.0001206 17$MC=2.79E-5 4$NC=7.15E-6 10$             
+214POS G OC=1.495E-6 21$PC=1.933E-7 27                                          
+214PO cG E$weighted average of 1838.6 {I3} (1969Li10), 1838.36 {I5} (1989Si17)  
+214PO2cG and 1838.33 {I11} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.83 {I4} (1989Si17), 0.74 {I3} (1994Mo06) and  
+214PO2cG 0.77 {I4} (2000Sa32).                                                  
+214PO  G 2447.69   3  3.40   2  E1                     1.42E-32              C  
+214POS G KC=0.000503 7$LC=7.52E-5 11$MC=1.735E-5 24$NC=4.45E-6 6$OC=9.31E-7 13$ 
+214POS G PC=1.210E-7 17                                                         
+214PO cG E$weighted average of 2448.0 {I3} (1969Li10), 2447.71 {I10}            
+214PO2cG (1989Si17), 2447.860 {I100} (1993Di09,1994Mo06) and 2447.67 {I3}       
+214PO3cG (2002MoZP). Other: 2448 {I2} (1969La03).                               
+214PO cG RI$weighted average of 3.37 {I4} (1989Si17), 3.42 {I3} (1994Mo06),     
+214PO2cG 3.46 {I9} (1998Mo14), 3.30 {I10} (2000Sa32), 3.41 {I4} (2002MoZP) and  
+214PO3cG 3.40 {I2} (2004Mo07).                                                  
+214PO cG M$from |a(K)exp|?0.0004 (1960Lu07) and |a(K)exp|?0.0003 (1967Ma51).    
+214PO  B             2.78    6           6.478   23                             
+214POS B EAV=260.5 41                                                           
+214PO  L 2482.460  17 (1-,2+)                                                   
+214PO  G 273.79    5  0.28   3                                               C  
+214PO cG E$weighted average of 273.5 {I5} (1969Li10), 273.76 {I24} (1982Ak03),  
+214PO2cG 273.7 {I4} (1989Si17) and 273.80 {I5} (1993Di09,1994Mo06).             
+214PO cG RI$weighted average of 0.25 {I5} (1982Ak03), 0.38 {I6} (1989Si17),     
+214PO2cG 0.27 {I3} (1994Mo06) and 0.29 {I10} (2000Sa32).                        
+214PO  G 334.9     5  0.12   2                                               C  
+214POF G FLAG=BS                                                                
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 394.04    8  0.029  3                                               C ?
+214POF G FLAG=S                                                                 
+214PO cG E$weighted average of 394.00 {I19} (1982Ak03), 394.0 {I10} (1989Si17)  
+214PO2cG and 394.05 {I8} (1993Di09).                                            
+214PO cG RI$weighted average of 0.033 {I4} (1982Ak03), 0.019 {I8} (1989Si17),   
+214PO2cG 0.024 {I3} (2000Sa32) and 0.032 {I3} (1993Di09).                       
+214PO  G 487.7     3  0.061  20                                              C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 487.25 {I20} (1969Li10) and 487.95 {I13}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1993Di09 and 1994Mo06.                                         
+214PO  G 634.77    16 0.014  5                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 634.84 {I24} (1982Ak03) and 634.72 {I21}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1994Mo06.                                                      
+214PO  G 752.84    3  0.29   2                                               C  
+214PO cG E$weighted average of 753.0 {I3} (1969Li10), 752.84 {I17} (1982Ak03),  
+214PO2cG 752.84 {I3} (1989Si17) and 752.86 {I9} (1993Di09,1994Mo06).            
+214PO cG RI$weighted average of 0.30 {I4} (1982Ak03), 0.29 {I3} (1989Si17),     
+214PO2cG 0.28 {I2} (1994Mo06) and 0.28 {I4} (2000Sa32).                         
+214PO  G 821.18    3  0.36   3                                               C  
+214PO cG E$weighted average of 821.2 {I3} (1969Li10), 821.17 {I17} (1982Ak03),  
+214PO2cG 821.18 {I3} (1989Si17) and 821.19 {I10} (1993Di09,1994Mo06). Other:    
+214PO3cG 821.7 {I10} (1967Ma51) and 825 {I5} (1967Bu17).                        
+214PO cG RI$weighted average of 0.37 {I6} (1982Ak03), 0.33 {I3} (1989Si17),     
+214PO2cG 0.36 {I3} (1994Mo06) and 0.37 {I3} (2000Sa32).                         
+214PO  G 939.6     5  0.043  9                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.038 {I13} (1989Si17) and 0.045 {I9}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 1104.68   19 0.168  9                                               C  
+214PO cG E$weighted average of 1104.0 {I4} (1969Li10), 1104.8 {I3} (1989Si17)   
+214PO2cG and 1104.79 {I19} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.17 {I1} (1989Si17), 0.16 {I3} (1994Mo06) and  
+214PO2cG 0.16 {I3} (2000Sa32).                                                  
+214PO  G 1207.68   3  1.00   4                                               C  
+214PO cG E$weighted average of 1207.8 {I3} (1969Li10), 1207.68 {I3} (1989Si17)  
+214PO2cG and 1207.72 {I12} (1993Di09,1994Mo06). Other: 1207.8 {I8} (1967Ma51)   
+214PO3cG and 1208 {I2} (1967Bu17).                                              
+214PO cG RI$weighted average of 1.00 {I4} (1989Si17), 0.98 {I6} (1994Mo06) and  
+214PO2cG 1.04 {I7} (2000Sa32).                                                  
+214PO  G 1873.16   5  0.47   2                                               C  
+214PO cG E$weighted average of 1873.4 {I3} (1969Li10), 1873.16 {I6} (1989Si17)  
+214PO2cG and 1873.10 {I12} (1993Di09,1994Mo06). Other: 1873 {I2} (1967Bu17).    
+214PO cG RI$weighted average of 0.49 {I4} (1989Si17), 0.46 {I2} (1994Mo06) and  
+214PO2cG 0.51 {I5} (2000Sa32).                                                  
+214PO  G 2482.8    4  0.0022 4                                                  
+214PO cG E$weighted average of 2482.8 {I4} (1989Si17) and 2482.7 {I4}           
+214PO2cG (1993Di09,1994Mo06). Other: 2482 {I3} (1967Bu17).                      
+214PO cG RI$weighted average of 0.0043 {I19} (1989Si17) and 0.0021 {I4}         
+214PO2cG (1994Mo06).                                                            
+214PO  B             1.28    4           6.75    3                              
+214POS B EAV=247.8 40                                                           
+214PO  L 2505.34   9  (1-,2+)                                                   
+214PO  G 961.66    17 0.023  3                                               C  
+214PO cG E$weighted average of 961.84 {I36} (1982Ak03), 962 {I1} (1989Si17)     
+214PO2cG and 961.61 {I17} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.046 {I12} (1982Ak03), 0.021 {I10}             
+214PO2cG (1989Si17), 0.03 {I2} (1994Mo06) and 0.022 {I3} (2000Sa32).            
+214PO  G 1230.6    4  0.018  8                                               C  
+214PO cG E$weighted average of 1230.5 {I10} (1989Si17) and 1230.65 {I38}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.047 {I24} (1989Si17), 0.015 {I6} (1994Mo06)   
+214PO2cG and 0.08 {I4} (2000Sa32).                                              
+214PO  G 1896.05   14 0.33   2                                               C  
+214PO cG E$weighted average of 1896.7 {I4} (1969Li10), 1896.3 {I3} (1989Si17)   
+214PO2cG and 1895.92 {I14} (1993Di09,1994Mo06). Other: 1896 {I2} (1969La03).    
+214PO cG RI$weighted average of 0.38 {I4} (1989Si17), 0.31 {I2} (1994Mo06) and  
+214PO2cG 0.35 {I4} (2000Sa32).                                                  
+214PO  G 2505.46   13 0.0124 21                                                 
+214PO cG E$weighted average of 2505.6 {I4} (1969Li10), 2505.6 {I2} (1989Si17)   
+214PO2cG and 2505.39 {I13} (1993Di09,1994Mo06). Other: 2505 {I3} (1969La03).    
+214PO cG RI$weighted average of 0.0128 {I21} (1989Si17), 0.012 {I1} (1994Mo06)  
+214PO2cG and 0.025 {I7} (2000Sa32).                                             
+214PO  B             0.174   10          7.57    4                              
+214POS B EAV=239.6 40                                                           
+214PO  L 2508.12   4  (0+)                                                      
+214PO  G 304.00    4  0.057  5                                               C  
+214POF G FLAG=BM                                                                
+214PO cG E$weighted average of 304.05 {I4} (1982Ak03) and 303.97 {I3}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 0.069 {I15} (1982Ak03), 0.055 {I5} (1993Di09,1994Mo06) and     
+214PO2cG 0.065 {I20} (2000Sa32).                                                
+214PO  G 496.89    18 0.015  4                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 496.88 {I24} (1982Ak03) and 496.90 {I18}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1982Ak03, 1993Di09 and 1994Mo06.                               
+214PO  G 965.00    10 0.023  7                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG $Placement from 965|g and 934|g coincidence (1989Si17). Possible       
+214PO2cG placement between the 2694- and 1729-keV levels from the energy fit    
+214PO3cG (1994Mo06).                                                            
+214PO cG RI$weighted average of 0.021 {I10} (1989Si17) and 0.024 {I7}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 1130.38   20 0.081  9                                               C  
+214PO cG E$weighted average of 1130.8 {I4} (1989Si17) and 1130.29 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.10 {I2} (1989Si17), 0.078 {I9} (1994Mo06)     
+214PO2cG and 0.080 {I11} (2000Sa32).                                            
+214PO  G 1898.68   16 0.11   2                                               C  
+214PO cG E$weighted average of 1898.7 {I4} (1989Si17) and 1898.68 {I16}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.14 {I5} (1989Si17), 0.11 {I2} (1994Mo06) and  
+214PO2cG 0.10 {I3} (2000Sa32).                                                  
+214PO  B             0.130   11          7.69    5                              
+214POS B EAV=238.6 40                                                           
+214PO cB IB$may be considered as an upper limit because of unknown intensity    
+214PO2cB of the 36.8|g feeding from the 2545-keV level.                         
+214PO  L 2544.92   11                                                           
+214PO  G 36.8      2                                                         C S
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06, based on coincident analysis, no |g      
+214PO2cG transitions observed.                                                  
+214PO  G 1167.26   18 0.027  4                                               C  
+214PO cG E$weighted average of 1166.9 {I10} (1989Si17) and 1167.27 {I18}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.026 {I9} (1989Si17), 0.027 {I4} (1994Mo06)    
+214PO2cG and 0.028 {I10} (2000Sa32).                                            
+214PO  G 1935.58   20 0.067  7                                               C  
+214PO cG E$weighted average of 1935.8 {I4} (1989Si17) and 1935.52 {I20}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1993Di09 and 1994Mo06; others: 0.11 {I5} (1989Si17) and 0.16   
+214PO2cG {I4} (2000Sa32).                                                       
+214PO  B             0.033   6           8.21    9                              
+214POS B EAV=225.4 40                                                           
+214PO cB IB$since I(|g+ce)(36.8|g) is not known, the given I|b may be           
+214PO2cB considered a lower limit.                                              
+214PO  L 2553.0    5                                                            
+214PO  G 1943.7    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1994Mo06.                                                       
+214PO  G 2553.0    6  0.0002 AP                                                 
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1994Mo06.                                                    
+214PO  B             9.09E-5 4           10.758  23                             
+214POS B EAV=222.5 40                                                           
+214PO  L 2562.4    5                                                            
+214PO  G 1953.4    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1994Mo06.                                                       
+214PO  G 2562.0    6  0.0004 2                                                  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1994Mo06.                                                    
+214PO  B             0.00018 9           10.44   22                             
+214POS B EAV=219.1 40                                                           
+214PO  L 2604.68   6  (2+)                                                      
+214PO  G 396.02    6  0.059  7                                               C  
+214PO cG E$weighted average of 396.3 {I6} (1969Li10), 396.05 {I17} (1982Ak03),  
+214PO2cG 396.01 {I12} (1989Si17) and 396.01 {I8} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.060 {I9} (1982Ak03), 0.066 {I13} (1989Si17),  
+214PO2cG 0.059 {I7} (1993Di09) and 0.053 {I10} (2000Sa32).                      
+214PO  G 840.4     5  0.021  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.019 {I6} (1989Si17) and 0.025 {I8}            
+214PO2cG (2000Sa32).                                                            
+214PO  G 891.8     3                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 943.33    12 0.036  6                                               C  
+214PO cG E$weighted average of 943.31 {I20} (1982Ak03), 943.3 {I4} (1989Si17)   
+214PO2cG and 943.34 {I12} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.034 {I8} (1982Ak03), 0.036 {I13} (1989Si17),  
+214PO2cG 0.037 {I6} (1994Mo06) and 0.050 {I26} (2000Sa32).                      
+214PO  G 1226.7    3  0.28   11                                              C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1994Mo06.                                                      
+214PO  G 1329.94   17 0.026  3                                               C  
+214PO cG E$weighted average of 1330.0 {I6} (1989Si17) and 1329.93 {I17}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.024 {I13} (1989Si17), 0.026 {I3} (1994Mo06)   
+214PO2cG and 0.039 {I17} (2000Sa32).                                            
+214PO  G 1994.6    6  0.015  6                                               C  
+214PO cG E$weighted average of 1994.7 {I15} (1969Li10), 1994.7 {I15}            
+214PO2cG (1989Si17) and 1994.6 {I6} (1993Di09,1994Mo06).                        
+214PO cG RI$weighted average of 0.013 {I7} (1989Si17) and 0.020 {I10}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 2604.5    5  0.0009 2                                                  
+214PO cG E$weighted average of 2604.5 {I10} (1989Si17) and 2604.5 {I5}          
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0010 {I3} (1989Si17) and 0.0008 {I2}          
+214PO2cG (1994Mo06).                                                            
+214PO  B             0.20    5           7.30    12                             
+214POS B EAV=204.2 39                                                           
+214PO  L 2630.84   9  (1,2+)                                                    
+214PO  G 866.0     8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1087.4       0.033  15                                              C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17; assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 1253.14   12                                                        C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2021.52   12 0.047  5                                               C  
+214PO cG E$weighted average of 2021.8 {I3} (1989Si17) and 2021.47 {I12}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.041 {I16} (1989Si17), 0.045 {I5} (1994Mo06)   
+214PO2cG and 0.057 {I11} (2000Sa32).                                            
+214PO  G 2630.9    3  0.0019 4                                                  
+214PO cG E$weighted average of 2630.9 {I5} (1989Si17) and 2630.90 {I28}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0021 {I11} (1989Si17), 0.0018 {I3}            
+214PO2cG (1994Mo06) and 0.0050 {I17} (2000Sa32).                                
+214PO  B             0.037   8           7.98    10                             
+214POS B EAV=195.0 39                                                           
+214PO  L 2662.33   9  (2+)                                                      
+214PO  G 651.50    16 0.004  LT                                              C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1994Mo06.                                                      
+214PO  G 949.8     3  0.011  5                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 949.81 {I36} (1982Ak03) and 949.83 {I50}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.009 {I6} (1982Ak03) and 0.012 {I5}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 1118.9    5  0.085  21                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 1284      1  0.026  2                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.026 {I2} (1989Si17) and 0.020 {I7}            
+214PO2cG (2000Sa32).                                                            
+214PO  G 1387.5    2                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2052.96   12 0.151  10                                              C  
+214PO cG E$weighted average of 2053.2 {I3} (1969Li10), 2052.94 {I15} and        
+214PO2cG 2052.94 {I12} (1993Di09,1994Mo06).                                     
+214PO cG RI$weighted average of 0.151 {I15} (1989Si17), 0.15 {I1} (1994Mo06)    
+214PO2cG and 0.16 {I3} (2000Sa32).                                              
+214PO  G 2662.4    7  0.0005 1                                                  
+214PO cG E$weighted average of 2662.0 {I10} and 2662.6 {I7}                     
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0010 {I3} (1989Si17), 0.0006 {I2} (1994Mo06)  
+214PO2cG and 0.0004 {I1} (2000Sa32).                                            
+214PO  B             0.125   11          7.38    5                              
+214POS B EAV=184.1 38                                                           
+214PO  L 2694.62   5  (1-,2+)                                                   
+214PO  G 247.2     8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 485.93    11 0.050  9                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 485.95 {I24} (1982Ak03) and 485.92 {I11}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.052 {I11} (1982Ak03) and 0.048 {I9}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 677.41    15 0.012  5                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 677.41 {I21} (1982Ak03) and 677.41 {I15}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1982Ak03, 1993Di09 and 1994Mo06.                               
+214PO  G 699.86    18 0.040  9                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 699.94 {I27} (1982Ak03) and 699.82 {I18}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.044 {I9} (1982Ak03) and 0.035 {I10}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 847.14    11 0.055  7                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 847.07 {I19} (1982Ak03) and 847.16 {I11}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.052 {I12} (1982Ak03), 0.057 {I7} (1994Mo06)   
+214PO2cG and 0.053 {I15} (2000Sa32).                                            
+214PO  G 930.2     2  0.058  17                                              C  
+214PO cG E$weighted average of 930.5 {I5} (1989Si17) and 930.15 {I17}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.043 {I11} (1989Si17), 0.10 {I2}               
+214PO2cG (1993Di09,1994Mo06) and  0.08 {I3} (2000Sa32).                         
+214PO  G 952.2     8  0.013  5                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  G 965.00    10                                                        C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1033.31   18 0.045  7                                               C  
+214PO cG E$weighted average of 1033.2 {I10} (1989Si17) and 1033.31 {I18}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.051 {I13} (1989Si17) and 0.043 {I7}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 1316.99   15 0.18   2                                               C  
+214PO cG E$weighted average of 1317.1 {I3} (1969Li10), 1316.96 {I15}            
+214PO2cG (1989Si17) and 1316.99 {I15} (1993Di09,1994Mo06).                      
+214PO cG RI$weighted average of 0.19 {I2} (1989Si17), 0.16 {I2} (1994Mo06) and  
+214PO2cG 0.20 {I3} (2000Sa32).                                                  
+214PO  G 1419.70   29 0.011  2                                               C  
+214PO cG E$weighted average of 1419.7 {I6} (1989Si17) and 1419.70 {I29}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.011 {I2} (1989Si17), 0.011 {I3} (1994Mo06)    
+214PO2cG and 0.013 {I3} (2000Sa32).                                             
+214PO  G 2085.19   15 0.018  1                                               C  
+214PO cG E$weighted average of 2084.2 {I12} (1969Li10), 2085.0 {I5} (1989Si17)  
+214PO2cG and 2085.22 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.021 {I6} (1989Si17) and 0.018 {I1}            
+214PO2cG (1994Mo06).                                                            
+214PO  G 2694.66   13 0.066  3                                                  
+214PO cG E$weighted average of 2695.1 {I4} (1969Li10), 2694.8 {I2} (1989Si17)   
+214PO2cG and 2694.55 {I13} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.070 {I4} (1989Si17), 0.066 {I3} (1994Mo06)    
+214PO2cG and 0.062 {I4} (2000Sa32).                                             
+214PO  B             0.249   15          7.00    4                              
+214POS B EAV=173.0 38                                                           
+214PO  L 2698.60   7  (1,2)+                                                    
+214PO cL E$from 1989Si17. Proposed as two levels at 2698.31 and 2699.12 keV in  
+214PO2cL 1993Di09 and 1994Mo06.                                                 
+214PO  G 494.21    9  0.024  3                                               C  
+214POL G FL=2204.103                                                            
+214PO cG E$weighted average of 494.31 {I20} (1982Ak03), 494.6 {I10} (1989Si17)  
+214PO2cG and 494.19 {I9} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.031 {I5} (1982Ak03), 0.019 {I6} (1989Si17),   
+214PO2cG 0.031 {I4} (1994Mo06) and 0.019 {I3} (2000Sa32).                       
+214PO  G 687.56    21 0.015  4                                               C  
+214PO cG E$weighted average of 687.51 {I24} (1982Ak03), 687.7 {I6} (1989Si17)   
+214PO2cG and 687.58 {I21} (1993Di09,1994Mo06).                                  
+214PO cG RI$weighted average of 0.016 {I5} (1982Ak03), 0.013 {I6} (1989Si17),   
+214PO2cG 0.015 {I4} (1994Mo06) and 0.014 {I5} (2000Sa32).                       
+214PO  G 934.5     5  0.021  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 1038.0    6  0.017  4                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 1155.6    5  0.034  9                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 1321.5       0.010  5                                               C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 2089.65   15 0.100  6  M1                     0.003655              C  
+214POS G KC=0.00257 4$LC=0.000427 6$MC=9.99E-5 14$NC=2.57E-5 4$OC=5.39E-6 8$    
+214POS G PC=7.01E-7 10                                                          
+214PO cG E$weighted average of 2089.7 {I7} (1969Li10), 2089.51 {I15}            
+214PO2cG (1989Si17) and 2089.79 {I15} (1993Di09,1994Mo06).                      
+214PO cG RI$weighted average of 0.121 {I13} (1989Si17), 0.096 {I5} (1994Mo06)   
+214PO2cG and 0.12 {I3} (2000Sa32).                                              
+214PO cG M$>M2 suggested by |a(K)exp=0.036 (1967Ma51). It is unlikely based on  
+214PO2cG the decay pattern; however E1 or E2 ruled out .                        
+214PO  G 2699.21   20 0.0061 5                                                  
+214PO cG E$weighted average of 2699.5 {I10} (1969Li10), 2699.4 {I3} (1989Si17)  
+214PO2cG and 2699.12 {I20} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.0064 {I19} (1989Si17) and 0.0061 {I5}         
+214PO2cG (1994Mo06).                                                            
+214PO  B             0.103   7           7.37    4                              
+214POS B EAV=171.6 38                                                           
+214PO  L 2719.26   5  1+                                                        
+214PO  G 600.0     5  0.017  6  [M1+E2]                 0.050 29             C  
+214POF G FLAG=S                                                                 
+214POS G KC=0.040 24$LC=0.0077 33$MC=0.0018 8$NC=4.7E-4 20$OC=1.0E-4 4$         
+214POS G PC=1.2E-5 6                                                            
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 630.81    7  0.036  4                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 630.93 {I17} (1982Ak03) and 630.79 {I7}          
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.039 {I6} (1982Ak03) and 0.035 {I4}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 708.95    23 0.027  3                                               C  
+214PO cG E$weighted average of 709.12 {I30} (1982Ak03) and 708.7 {I6}           
+214PO2cG (1989Si17) and 708.89 {I23} (1993Di09,1994Mo06).                       
+214PO cG RI$weighted average of 0.031 {I9} (1982Ak03), 0.030 {I9} (1989Si17),   
+214PO2cG 0.042 {I11} (1994Mo06) and 0.025 {I3} (2000Sa32).                      
+214PO  G 976.18    12 0.033  5                                               C  
+214PO cG E$weighted average of 976.18 {I19} (1982Ak03) and 976.2 {I10}          
+214PO2cG (1989Si17) and 976.18 {I12} (1993Di09,1994Mo06).                       
+214PO cG RI$weighted average of 0.029 {I8} (1982Ak03), 0.049 {I26} (1989Si17),  
+214PO2cG 0.033 {I5} (1994Mo06) and 0.035 {I13} (2000Sa32).                      
+214PO  G 1058.1       0.018  6  [M1+E2]                 0.012 6              C S
+214POF G FLAG=S                                                                 
+214POS G KC=0.010 5$LC=0.0018 7$MC=4.2E-4 17$NC=1.1E-4 4$OC=2.2E-5 9$           
+214POS G PC=2.8E-6 12                                                           
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 1303.75   8  0.23   2  M1                     0.0105415             C  
+214POS G KC=0.00861 12$LC=0.001446 20$MC=0.000339 5$NC=8.72E-5 12$              
+214POS G OC=1.827E-5 26$PC=2.372E-6 33                                          
+214PO cG E$weighted average of 1303.8 {I4} (1969Li10) and 1303.76 {I8}          
+214PO2cG (1989Si17) and 1303.73 {I14} (1993Di09,1994Mo06).                      
+214PO cG RI$weighted average of 0.26 {I2} (1989Si17), 0.21 {I2} (1994Mo06) and  
+214PO2cG 0.20 {I5} (2000Sa32).                                                  
+214PO cG M$from |a(K)exp=0.015 (1967Ma51).                                      
+214PO  G 1341.49   16 0.047  6  [M1+E2]                 0.007028             C  
+214POS G KC=0.0057 23$LC=1.0E-3 4$MC=2.3E-4 8$NC=5.9E-5 22$OC=1.2E-5 5$         
+214POS G PC=1.6E-6 6                                                            
+214PO cG E$weighted average of 1341.5 {I3} (1989Si17) and 1341.49 {I16}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.049 {I26} (1989Si17), 0.046 {I6} (1994Mo06)   
+214PO2cG and 0.059 {I29} (2000Sa32).                                            
+214PO  G 2109.98   12 0.188  10 [M1+E2]                 0.00297              C  
+214POS G KC=0.0020 5$LC=3.3E-4 8$MC=7.8E-5 20$NC=2.0E-5 5$OC=4.2E-6 11$         
+214POS G PC=5.4E-7 14                                                           
+214PO cG E$weighted average of 2110.4 {I3} (1969Li10), 2109.90 {I12}            
+214PO2cG (1989Si17) and 2109.96 {I14} (1993Di09,1994Mo06).                      
+214PO cG RI$weighted average of 0.189 {I17} (1989Si17), 0.19 {I1} (1994Mo06)    
+214PO2cG and 0.17 {I3} (2000Sa32).                                              
+214PO  G 2719.32   19 0.0039 4  [M1]                   0.002564                 
+214POS G KC=0.001308 18$LC=0.0002158 30$MC=5.05E-5 7$NC=1.299E-5 18$            
+214POS G OC=2.72E-6 4$PC=3.55E-7 5                                              
+214PO cG E$weighted average of 2719.4 {I10} (1969Li10), 2719.4 {I3} (1989Si17)  
+214PO2cG and 2719.28 {I19} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.0043 {I11} (1989Si17) and 0.0038 {I4}         
+214PO2cG (1994Mo06).                                                            
+214PO  B             0.273   12          6.89    4                              
+214POS B EAV=164.6 38                                                           
+214PO  L 2728.617  23 (0+,1,2)                                                  
+214PO  G 280.97    5  0.14   2                                               C  
+214PO cG E$weighted average of 281.1 {I6} (1969Li10), 281.00 {I20} (1982Ak03),  
+214PO2cG 280.94 {I12} (1989Si17) and 280.97 {I5} (1993Di09,1994Mo06).           
+214PO cG RI$weighted average of 0.13 {I2} (1982Ak03), 0.17 {I3} (1989Si17),     
+214PO2cG 0.13 {I2} (1994Mo06) and 0.17 {I4} (2000Sa32).                         
+214PO  G 519.90    5  0.036  4                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 519.93 {I20} (1982Ak03) and 519.90 {I5}          
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.035 {I6} (1982Ak03), 0.036 {I4} (1994Mo06)    
+214PO2cG and 0.039 {I11} (2000Sa32).                                            
+214PO  G 524.60    7  0.037  4                                               C  
+214PO cG E$weighted average of 524.61 {I20} (1982Ak03), 525.0 {I6} (1989Si17)   
+214PO2cG and 524.59 {I8} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.038 {I6} (1982Ak03), 0.034 {I13} (1989Si17),  
+214PO2cG 0.037 {I4} (1994Mo06) and 0.039 {I13} (2000Sa32).                      
+214PO  G 733.81    10 0.089  8                                               C  
+214PO cG E$weighted average of 734.3 {I6} (1969Li10), 733.90 {I17} (1982Ak03),  
+214PO2cG 733.65 {I10} (1989Si17) and 733.92 {I10} (1993Di09,1994Mo06).          
+214PO cG RI$weighted average of 0.086 {I12} (1982Ak03), 0.102 {I13}             
+214PO2cG (1989Si17), 0.085 {I8} (1994Mo06) and 0.092 {I17} (2000Sa32).          
+214PO  G 964.08    3  0.82   4                                               C  
+214PO cG E$weighted average of 964.1 {I3} (1969Li10), 964.10 {I17} (1982Ak03),  
+214PO2cG 964.08 {I3} (1989Si17) and 964.11 {I10} (1993Di09,1994Mo06). Other:    
+214PO3cG 964.8 {I10} (1967Ma51).                                                
+214PO cG RI$weighted average of 0.82 {I10} (1982Ak03), 0.83 {I4} (1989Si17),    
+214PO2cG 0.80 {I5} (1994Mo06) and 0.80 {I7} (2000Sa32).                         
+214PO  G 1067.4    3  0.056  13                                              C  
+214PO cG E$weighted average of 1066.9 {I8} (1989Si17) and 1067.50 {I27}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.062 {I26} (1989Si17), 0.055 {I20} (1994Mo06)  
+214PO2cG and 0.051 {I24} (2000Sa32).                                            
+214PO  G 1351      1  0.015  4                                               C ?
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.021 {I11} (1989Si17) and 0.014 {I4}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 2120.0    10 0.015  4                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17. Other: 2119 {I2} (1969La03).                          
+214PO cG RI$from 1989Si17.                                                      
+214PO  B             0.542   22          6.57    4                              
+214POS B EAV=161.4 38                                                           
+214PO  L 2769.91   13 (1,2+)                                                    
+214PO  G 1108.8       0.015  5                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 1226.8    6  0.066  19                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.058 {I19} (1989Si17) and 0.074 {I20}          
+214PO2cG (2000Sa32).                                                            
+214PO  G 1392.5    4  0.037  15                                              C ?
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$weighted average of 0.041 {I19} (1989Si17) and  0.035 {I15}         
+214PO2cG (2000Sa32).                                                            
+214PO  G 2160.4    3  0.004  1                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1994Mo06; other: 0.026 {I1} (2000Sa32).                        
+214PO  G 2769.92   15 0.054  3                                                  
+214PO cG E$weighted average of 2770.3 {I4} (1969Li10), 2770.0 {I2} (1989Si17)   
+214PO2cG and 2769.83 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.055 {I4} (1989Si17), 0.053 {I3} (1994Mo06)    
+214PO2cG and 0.048 {I15} (2000Sa32).                                            
+214PO  B             0.063   9           7.39    7                              
+214POS B EAV=147.5 37                                                           
+214PO  L 2785.97   9  (1,2+)                                                    
+214PO  G 581.9     8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 938.65    16 0.028  8                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 938.64 {I20} (1982Ak03) and 938.65 {I16}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.030 {I8} (1982Ak03) and 0.028 {I8}            
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO  G 1021.4    3  0.033  6                                               C  
+214PO cG E$weighted average of 1020.5 {I6} (1989Si17) and 1021.53 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.026 {I13} (1989Si17), 0.034 {I6} (1994Mo06)   
+214PO2cG and 0.036 {I15} (2000Sa32).                                            
+214PO  G 1370.5       0.022  5                                               C  
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$from 2000Sa32; other: <0.021 (1989Si17)                             
+214PO  G 2176.52   19 0.011  4                                               C  
+214PO cG E$weighted average of 2176.8 {I6} (1989Si17) and 2176.49 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$unweighted average of 0.007 {I1} (1994Mo06) and 0.015 {I6}          
+214PO2cG (2000Sa32); other: |?0.0085 (1989Si17).                                
+214PO  G 2785.93   15 0.012  1                                                  
+214PO cG E$weighted average of 2786.1 {I4} (1969Li10), 2786.1 {I2} (1989Si17)   
+214PO2cG and 2785.81 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.013 {I2} (1989Si17), 0.012 {I1} (1994Mo06)    
+214PO2cG and 0.030 {I11} (2000Sa32).                                            
+214PO  B             0.048   6           7.46    7                              
+214POS B EAV=142.2 37                                                           
+214PO  L 2794.1    6                                                            
+214PO  G 2184.8    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 2802.54   19                                                           
+214PO  G 598.5     8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1038.0    2  0.018  3                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06; other: 0.030 {I10} (2000Sa32).        
+214PO  G 2193.3    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  B             0.0082  14          8.18    9                              
+214POS B EAV=136.7 37                                                           
+214PO  L 2826.82   14 (1,2+)                                                    
+214PO  G 282.0     4  0.021  8                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E$weighted average of 282.04 {I36} (1982Ak03) and 282.0 {I4}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1982Ak03.                                                      
+214PO  G 1062.4       0.028  17                                              C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32; other: <0.021 (1989Si17).                            
+214PO  G 1448.85   24 0.04   2                                               C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$from 2000Sa32; other: <0.021 (1989Si17).                            
+214PO  G 2826.96   19 0.0053 6                                                  
+214PO cG E$weighted average of 2827.6 {I10} (1969Li10), 2827.0 {I3} (1989Si17)  
+214PO2cG and 2826.92 {I19} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.0064 {I6} (1989Si17), 0.0048 {I4} (1994Mo06)  
+214PO2cG and 0.011 {I6} (2000Sa32).                                             
+214PO  B             0.043   13          7.38    14                             
+214POS B EAV=128.8 36                                                           
+214PO  L 2860.93   13 (1,2+)                                                    
+214PO  G 1013.4    10 0.029  8                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$weighted average of 0.021 {I13} (1989Si17) and 0.034 {I11}          
+214PO2cG (2000Sa32).                                                            
+214PO  G 1317.7    4                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1483.5       0.028  10                                              C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32; other: <0.021 (1989Si17).                            
+214PO  G 2251.55   15 0.012  1                                               C  
+214PO cG E$weighted average of 2251.2 {I4} (1989Si17) and 2251.60 {I15}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.015 {I9} (1989Si17) and 0.012 {I1}            
+214PO2cG (1994Mo06).                                                            
+214PO  G 2861.1    4  0.0009 2                                                  
+214PO cG E$weighted average of 2860.9 {I8} (1989Si17) and 2861.1 {I4}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0007 {I4} (1989Si17), 0.0009 {I2} (1994Mo06)  
+214PO2cG and 0.0008 {I5} (2000Sa32).                                            
+214PO  B             0.032   6           7.40    9                              
+214POS B EAV=117.7 36                                                           
+214PO  L 2869.63   17 (2-,3-)                                                   
+214PO  G 422.0     8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1594.8    3  0.011  6                                               C  
+214PO cG E$weighted average of 1595 {I1} (1989Si17) and 1594.79 {I30}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 2260.32   20 0.019  1                                               C  
+214PO cG E$weighted average of 2259.7 {I4} (1989Si17) and 2260.39 {I13}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.019 {I9} (1989Si17), 0.019 {I1} (1994Mo06)    
+214PO2cG and 0.020 {I3} (2000Sa32).                                             
+214PO  B             0.014   3           7.73    11                             
+214POS B EAV=114.9 36                                                           
+214PO  L 2880.36   14 (1-,2+)                                                   
+214PO  G 2270.9    4  0.0029 5                                               C  
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1993Di09 and 1994Mo06; other: 0.010 {I5} (2000Sa32).           
+214PO  G 2880.35   14 0.022  3                                                  
+214PO cG E$weighted average of 2280.7 {I4} (1969Li10), 2280.4 {I3} (1989Si17)   
+214PO2cG and 2280.29 {I14} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.019 {I3} (1989Si17), 0.020 {I2} (1994Mo06)    
+214PO2cG and 0.030 {I3} (2000Sa32).                                             
+214PO  B             0.0113  14          7.78    7                              
+214POS B EAV=111.5 35                                                           
+214PO  L 2893.60   11 (1,2+)                                                    
+214PO  G 626.4     6  0.009  3                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$from 2000Sa32; other: |?0.005 (1989Si17).                           
+214PO  G 1515.7       0.039  10                                              C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$from 2000Sa32; other: <0.021 (1989Si17).                            
+214PO  G 2284.33   18 0.011  1                                               C  
+214PO cG E$weighted average of 2284.4 {I7} (1989Si17) and 2284.33 {I18}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.011 {I1} (1989Si17), 0.011 {I1} (1994Mo06)    
+214PO2cG and 0.011 {I3} (2000Sa32).                                             
+214PO  G 2893.59   14 0.013  1                                                  
+214PO cG E$weighted average of 2893.7 {I4} (1969Li10), 2893.6 {I2} (1989Si17)   
+214PO2cG and 2893.46 {I14} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.015 {I3} (1989Si17), 0.012 {I1} (1994Mo06)    
+214PO2cG and 0.017 {I3} (2000Sa32).                                             
+214PO  B             0.033   5           7.27    8                              
+214POS B EAV=107.3 35                                                           
+214PO  L 2896.98   23                                                           
+214PO  G 2287.65   23 0.010  1                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  B             0.0045  5           8.12    7                              
+214POS B EAV=106.2 35                                                           
+214PO  L 2919.5    3                                                            
+214PO  G 2310.2    3  0.003  2                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  B             0.0014  9           8.5     3                              
+214POS B EAV=99.1 35                                                            
+214PO  L 2921.89   11 (1,2+)                                                    
+214PO  G 2312.45   15 0.020  2                                               C  
+214PO cG E$weighted average of 2312.5 {I10} (1969Li10), 2312.2 {I4} (1989Si17)  
+214PO2cG and 2312.48 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.026 {I6} (1989Si17), 0.019 {I2} (1994Mo06)    
+214PO2cG and 0.018 {I5} (2000Sa32).                                             
+214PO  G 2921.97   15 0.030  2                                                  
+214PO cG E$weighted average of 2922.2 {I4} (1969Li10), 2922.1 {I2} (1989Si17)   
+214PO2cG and 2921.86 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.034 {I2} (1989Si17), 0.029 {I1} (1994Mo06)    
+214PO2cG and 0.035 {I4} (2000Sa32).                                             
+214PO  B             0.0227  13          7.32    6                              
+214POS B EAV=98.4 35                                                            
+214PO  L 2928.55   22 (1,2+)                                                    
+214PO  G 2319.3    3  0.0009 3                                                 ?
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1994Mo06; other: <0.0021 (1989Si17) and 0.005 {I1} (2000Sa32). 
+214PO  G 2928.53   22 0.0024 2                                                  
+214PO cG E$weighted average of 2928.7 {I8} (1989Si17) and 2928.52 {I22}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0021 {I13} (1989Si17), 0.0024 {I2}            
+214PO2cG (1994Mo06).                                                            
+214PO  B             0.00109 9           8.61    6                              
+214POS B EAV=96.3 35                                                            
+214PO  L 2934.54   18 (1,2+)                                                    
+214PO  G 2325.18   25 0.0037 4                                               C  
+214PO cG E$weighted average of 2324.8 {I10} (1989Si17) and 2325.20 {I25}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0043 {I21} (1989Si17), 0.0037 {I4}            
+214PO2cG (1994Mo06); other: 0.009 {I3} (2000Sa32).                              
+214PO  G 2934.54   25 0.0010 2                                                  
+214PO cG E$weighted average of 2934.9 {I8} (1989Si17) and 2934.51 {I25}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0012 {I5} (1989Si17, 0.012 listed as a typo   
+214PO2cG from Priv. Comm. from B. Singh with Y. A. Akovali, May 1995), 0.0010   
+214PO3cG {I2} (1994Mo06) and 0.005 {I3} (2000Sa32).                             
+214PO  B             0.00214 21          8.29    7                              
+214POS B EAV=94.4 35                                                            
+214PO  L 2940.67   10 (1-,2+)                                                   
+214PO  G 1279.0    7  0.029  5                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.026 {I6} (1989Si17) and 0.037 {I10}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 1665.86   19 0.019  6                                               C  
+214PO cG E$weighted average of 1667.0 {I15} (1989Si17) and 1665.84 {I19}        
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.013 {I6} (1989Si17), 0.018 {I3} (1994Mo06)    
+214PO2cG and 0.046 {I9} (2000Sa32).                                             
+214PO  G 2331.38   12 0.051  7                                               C  
+214PO cG E$weighted average of 2331.7 {I4} (1969Li10), 2331.3 {I3} (1989Si17)   
+214PO2cG and 2331.36 {I12} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.047 {I6} (1989Si17), 0.048 {I3} (1994Mo06)    
+214PO2cG and 0.076 {I7} (2000Sa32).                                             
+214PO  G 2940.0       0.008  3                                                  
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$from 2000Sa32; other: <0.0004 (1989Si17).                           
+214PO  B             0.049   5           6.91    7                              
+214POS B EAV=92.5 35                                                            
+214PO  L 2962.8    7                                                            
+214PO  G 2353.5    7  0.0008 3                                               C  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  B             0.00036 14          8.94    18                             
+214POS B EAV=85.7 34                                                            
+214PO  L 2967.6    5                                                            
+214PO  G 1693.4    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2358.0    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 2978.93   12 (1,2+)                                                    
+214PO  G 2369.56   17 0.006  1                                               C  
+214PO cG E$weighted average of 2369.3 {I6} (1989Si17) and 2369.58 {I17}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.006 {I1} (1994Mo06) and 0.008 {I3}            
+214PO2cG (2000Sa32); other: 0.0064 (1989Si17).                                  
+214PO  G 2978.94   15 0.030  1                                                  
+214PO cG E$weighted average of 2979.0 {I4} (1969Li10), 2978.8 {I2} (1989Si17)   
+214PO2cG and 2979.01 {I15} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.031 {I2} (1989Si17), 0.030 {I1} (1994Mo06)    
+214PO2cG and 0.034 {I7} (2000Sa32).                                             
+214PO  B             0.0164  7           7.21    6                              
+214POS B EAV=80.8 34                                                            
+214PO  L 2986.22   13 (2-,3)                                                    
+214PO  G 1711.0    8  0.004  2                                                 ?
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1993Di09 and 1994Mo06; others: <0.021 (1989Si17) and 0.05      
+214PO2cG {I1} (2000Sa32).                                                       
+214PO  G 2376.89   13 0.020  2                                                  
+214PO cG E$weighted average of 2377.2 {I5} (1969Li10), 2377.0 {I2} (1989Si17)   
+214PO2cG and 2376.83 {I13} (1993Di09,1994Mo06).                                 
+214PO cG RI$weighted average of 0.025 {I4} (1989Si17), 0.019 {I1} (1994Mo06)    
+214PO2cG and 0.034 {I7} (2000Sa32).                                             
+214PO  B             0.0091  9           7.43    7                              
+214POS B EAV=78.6 34                                                            
+214PO  L 3000.00   14 (1-,2+)                                                   
+214PO  G 280.6     4                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 551.9     8                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1723.7    8                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2390.82   21 0.0035 3                                               C  
+214PO cG E$weighted average of 2390.9 {I6} (1989Si17) and 2390.81 {I21}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.0043 {I13} (1989Si17), 0.0034 {I3}            
+214PO2cG (1994Mo06) and 0.006 {I3} (2000Sa32).                                  
+214PO  G 3000.0    2  0.019  2                                                  
+214PO cG E$weighted average of 3000.1 {I4} (1969Li10), 3000.0 {I2} (1989Si17)   
+214PO2cG and 2999.8 {I3} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.019 {I4} (1989Si17), 0.019 {I1} (1994Mo06)    
+214PO2cG and 0.030 {I5} (2000Sa32).                                             
+214PO  B             0.0102  10          7.31    8                              
+214POS B EAV=74.4 34                                                            
+214PO  L 3003.4    10                                                           
+214PO  G 1156      1  0.015  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  B             0.007   3           7.46    20                             
+214POS B EAV=73.4 34                                                            
+214PO  L 3005.8    6                                                            
+214PO  G 2396.5    6                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3014.11   15 (1,2+)                                                    
+214PO  G 314.9     8                                                         C  
+214POL G FL=2698.60                                                             
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1285.1    5  0.035  9                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$weighted average of 0.036 {I9} (1989Si17) and 0.033 {I9}            
+214PO2cG (2000Sa32).                                                            
+214PO  G 1353.0    8  0.0098 25                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 1471.1    6  0.0035 15                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, not assigned to {+214}Po in 1993Di09.                 
+214PO cG RI$from 2000Sa32.                                                      
+214PO  G 1598.0    5  0.013  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 1636.36   19 0.025  4                                               C  
+214PO cG E$weighted average of 1636.6 {I4} (1989Si17) and 1636.25 {I19}         
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.041 {I13} (1989Si17), 0.024 {I3} (1994Mo06)   
+214PO2cG and 0.06 {I3} (2000Sa32).                                              
+214PO  G 2405.1    5  0.0009 3                                               C  
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO cG RI$from 1993Di09 and 1994Mo06; others: |?0.0021 (1989Si17) and 0.0040  
+214PO2cG {I10} (2000Sa32).                                                      
+214PO  B             0.040   6           6.64    9                              
+214POS B EAV=70.2 33                                                            
+214PO  L 3022.3    3  (2-,3,4+)                                                 
+214PO  G 1011.8    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1361.2    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1644.0    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1747.2    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 2413.1    4                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3030.3    6                                                            
+214PO  G 2421.0    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3039.3    6                                                            
+214PO  G 2430.0    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3053.88   18 (1,2+)                                                    
+214PO  G 1206.4    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 1637      1  0.015  6                                               C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17.                                                       
+214PO cG RI$weighted average of 0.013 {I6} (1989Si17) and 0.020 {I10}           
+214PO2cG (2000Sa32).                                                            
+214PO  G 1676.1       0.005  LT                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17, assigned to {+210}Pb in 1993Di09.                  
+214PO  G 2444.7    7  0.017  5                                               C  
+214PO cG E$weighted average of 2444.6 {I7} (1989Si17) and 2444.9 {I8}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$weighted average of 0.017 {I9} (1989Si17) and 0.017 {I5}            
+214PO2cG (2000Sa32).                                                            
+214PO  G 3053.9    2  0.046  5                                                  
+214PO cG E$weighted average of 3054.0 {I4} (1969Li10), 3053.9 {I2} (1989Si17)   
+214PO2cG and 3053.8 {I5} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.049 {I4} (1989Si17), 0.041 {I2} (1994Mo06)    
+214PO2cG and 0.057 {I3} (2000Sa32).                                             
+214PO  B             0.037   5           6.44    10                             
+214POS B EAV=58.4 33                                                            
+214PO  L 3068.3    8                                                            
+214PO  G 2459.0    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3078.7    6                                                            
+214PO  G 2469.4    6                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3081.84   25 (1,2+)                                                    
+214PO  G 2472.9       0.0050 17                                              C  
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32; other: <0.0021 (1989Si17).                           
+214PO  G 3081.79   25 0.013  4                                                  
+214PO cG E$weighted average of 3081.7 {I4} (1969Li10), 3081.7 {I3} (1989Si17)   
+214PO2cG and 3081.89 {I25} (1993Di09,1994Mo06).                                 
+214PO cG RI$unweighted average of 0.0085 {I17} (1989Si17), 0.011 {I1}           
+214PO2cG (1994Mo06) and 0.020 {I4} (2000Sa32).                                  
+214PO  B             0.0082  20          6.91    14                             
+214POS B EAV=50.3 32                                                            
+214PO  L 3093.48   23 (1-,2+)                                                   
+214PO  G 1717.0    8  0.012  3                                                  
+214PO cG E$from 1993Di09 and 1994Mo06. Other: 1715.9 (1989Si17).                
+214PO cG RI$from 2000Sa32; other: <0.005 (1989Si17).                            
+214PO  G 1819.2    4  0.003  LT                                                 
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  G 2482.8    4  0.0045 19                                                 
+214POL G FL=609.318                                                             
+214POF G FLAG=S                                                                 
+214PO cG E,RI$from 1989Si17.                                                    
+214PO  G 3094.0    4  0.0013 4                                                  
+214PO cG E$weighted average of 3093.9 {I8} (1989Si17) and 3094.0 {I4}           
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$unweighted average of 0.0021 {I4} (1989Si17), 0.0008 {I1}           
+214PO2cG (1994Mo06) and 0.0010 {I3} (2000Sa32).                                 
+214PO  B             0.0088  17          6.79    13                             
+214POS B EAV=47.0 32                                                            
+214PO  L 3139.0    8                                                            
+214PO  G 2529.7    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3142.6    4  (1,2+)                                                    
+214PO  G 1481.3       0.0020 7                                               C S
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 2000Sa32; other: <0.011 (1989Si17).                            
+214PO  G 3142.6    4  0.0027 3                                                  
+214PO cG E$weighted average of 3142.5 {I7} (1969Li10), 3142.6 {I4} (1989Si17)   
+214PO2cG and 3142.5 {I4} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.0043 {I13} (1989Si17), 0.0026 {I2}            
+214PO2cG (1994Mo06) and 0.0060 {I28} (2000Sa32).                                
+214PO  B             0.0021  4           6.97    15                             
+214POS B EAV=33.2 31                                                            
+214PO  L 3149.2    5  (1,2+)                                                    
+214PO  G 2540.3    8                                                            
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  G 3149.0    5  0.00019AP                                                 
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  B             8.63E-5 4           8.29    13                             
+214POS B EAV=31.4 31                                                            
+214PO  L 3160.4    5  (1,2+)                                                    
+214PO  G 2550.6    7  0.0007 2                                               C  
+214PO cG E$weighted average of 2551.0 {I10} (1989Si17) and 2550.4 {I7}          
+214PO2cG (1993Di09,1994Mo06).                                                   
+214PO cG RI$from 1993Di09 and 1994Mo06.                                         
+214PO  G 3160.7    6  0.0012 3                                                  
+214PO cG E$weighted average of 3161.2 {I10} (1969Li10), 3160.5 {I7} (1989Si17)  
+214PO2cG and 3160.6 {I6} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.0021 {I5} (1989Si17), 0.0010 {I2} (1994Mo06)  
+214PO2cG and 0.0030 {I17} (2000Sa32).                                           
+214PO  B             0.00086 17          7.16    17                             
+214POS B EAV=28.3 31                                                            
+214PO  L 3164.4    8                                                            
+214PO  G 2555.1    8                                                         C  
+214POF G FLAG=M                                                                 
+214PO cG E$from 1993Di09 and 1994Mo06.                                          
+214PO  L 3173.3    6                                                            
+214PO  G 2564.0    6  0.0003 2                                                  
+214POF G FLAG=M                                                                 
+214PO cG E,RI$from 1993Di09 and 1994Mo06.                                       
+214PO  B             0.00014 9           7.8     4                              
+214POS B EAV=24.8 30                                                            
+214PO  L 3183.6    4  (1,2+)                                                    
+214PO  G 2574.2       0.0011 LT                                              C  
+214POF G FLAG=S                                                                 
+214PO cG E$from 1989Si17, assigned to {+210}Pb in 1993Di09.                     
+214PO cG RI$from 1989Si17.                                                      
+214PO  G 3183.6    4  0.0030 5                                                  
+214PO cG E$weighted average of 3182.8 {I10} (1969Li10), 3183.6 {I4} (1989Si17)  
+214PO2cG and 3183.6 {I4} (1993Di09,1994Mo06).                                   
+214PO cG RI$weighted average of 0.0042 {I11} (1989Si17), 0.0028 {I2}            
+214PO2cG (1994Mo06) and 0.0060 {I10} (2000Sa32).                                
+214PO  B             0.0016  3           6.57    20                             
+214POS B EAV=22.0 30                                                            
+214PO  L 3262.4    8                                                            
+214PO  G 1532.8    8                                                            
+214PO cG E$from 1993Di09.                                                       

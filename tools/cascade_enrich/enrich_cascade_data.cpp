@@ -12,7 +12,10 @@
  *   <positron ... lvl=>                              beta-plus fed level
  *
  * a2/a4 are computed from the nuclear spin sequence + multipole mixing via the
- * F-coefficient (Racah) formalism (see AngularCorrelation). All injected
+ * F-coefficient (Racah) formalism (see AngularCorrelation), with the mixing
+ * ratios' signs taken from mixing_ratio_signs.tsv (make_mixing_sign_table.py):
+ * GEANT4 writes ENSDF's unsigned mixing ratios as positive, so where ENSDF gives
+ * no sign the correlation is averaged over both signs. All injected
  * attributes are optional; a database without them parses identically (the
  * CeeLo adapter / InterSpec fall back to the transition-group x-ray model and
  * isotropic emission).
@@ -22,13 +25,20 @@
  * is the single source of truth and re-running on the tool's own output is a
  * fixed point (verify with a double-run diff).
  *
+ * Each gamma is matched to a GEANT4 edge by StructureMatch (energy plus the
+ * coincidence graph); ensdf_placements.tsv (make_ensdf_placement_table.py), from
+ * ENSDF decay-dataset placements, then confirms that edge, replaces it with one
+ * consistent with the placement, or vetoes it (see PlacementTable).
+ *
  * A per-transition "cascade-match:" audit comment records SandiaDecay gammas the
  * structure-aware matcher (StructureMatch) could not map to a GEANT4 transition,
  * bucketed by a per-transition detection threshold (real gap / below-threshold /
  * I=0 / SD-duplicate), plus the GEANT4 branches SandiaDecay lacks.
  *
  * Usage: enrich_cascade_data <in.xml> <out.xml> [photonEvapDir] [radDecayDir]
- *   dirs default to $G4LEVELGAMMADATA / $G4RADIOACTIVEDATA.
+ *                            [mixingSignTable] [placementTable]
+ *   dirs default to $G4LEVELGAMMADATA / $G4RADIOACTIVEDATA; the tables default to
+ *   mixing_ratio_signs.tsv and ensdf_placements.tsv in this source directory.
  */
 
 #include "AngularCorrelation.h"
@@ -46,6 +56,7 @@
 #include <fstream>
 #include <iostream>
 #include <map>
+#include <sstream>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -523,7 +534,9 @@ const char* const kHeaderDoc =
 "                   needs the energy-aware ICC-sentinel convention or separately\n"
 "                   sourced evaluated provenance; this enricher supplies neither\n"
 "                   claim through mult.\n"
-"   delta           multipole mixing ratio, written when nonzero.\n"
+"   delta           GEANT4's multipole mixing ratio <higher L>/<lower L>, written\n"
+"                   when nonzero. A positive value may be an unsigned (|delta|)\n"
+"                   ENSDF value; a2/a4 below use the signs ENSDF actually gives.\n"
 "   e0Verified      1 only for a pure-E0 transition verified against a reviewed\n"
 "                   primary nuclear-data evaluation. It is independent of mult\n"
 "                   and absent otherwise. Curated records are O-16 6048.2 keV\n"
@@ -535,7 +548,10 @@ const char* const kHeaderDoc =
 "   fl, tl          \"from level\" and \"to level\": indices of the nuclear levels\n"
 "                   (in the GEANT4 progeny level scheme) that this gamma\n"
 "                   connects. Together they give the cascade topology, i.e. which\n"
-"                   gammas follow one another within a decay.\n"
+"                   gammas follow one another within a decay. Where the ENSDF\n"
+"                   decay dataset places the line (NNDC ENSDF distribution of\n"
+"                   5-Nov-2026), the edge is one consistent with that placement;\n"
+"                   otherwise it is matched by energy and coincidence structure.\n"
 "\n"
 " [C] on <electronCapture> and <positron>:\n"
 "   ecK, ecL        fraction of electron captures from the K / L atomic shell.\n"
@@ -549,6 +565,14 @@ const char* const kHeaderDoc =
 "                   W(theta) = 1 + a2*P2(cos theta) + a4*P4(cos theta). Non-zero\n"
 "                   means the two gammas prefer a correlated relative angle, used\n"
 "                   when summing coincident gammas; a2 = a4 = 0 means isotropic.\n"
+"                   Computed for adjacent gammas from the GEANT4 level spins and\n"
+"                   multipolarities, with ENSDF mixing ratios in the\n"
+"                   Krane-Steffen sign convention (the sign from ENSDF, not from\n"
+"                   GEANT4, which writes unsigned values as positive; measured\n"
+"                   gamma-gamma values where ENSDF gives them only in comments),\n"
+"                   or taken from a measured correlation. Where ENSDF gives no\n"
+"                   sign, a2/a4 are the average over both signs, and over\n"
+"                   |delta| < X for an upper limit. Absent when a spin is unknown.\n"
 "\n"
 "==============================================================================\n"
 " Per-transition \"cascade-match:\" audit comments.\n"
@@ -578,6 +602,10 @@ const char* const kHeaderDoc =
 "                   two or more otherwise-accepted SandiaDecay records selected\n"
 "                   the same GEANT4 edge. All owners were rejected: one G4 edge\n"
 "                   is not evidence that either Sandia record is a duplicate.\n"
+"         ensdf-conflict\n"
+"                   the ENSDF decay dataset places the line between levels that\n"
+"                   GEANT4 has no edge for at this energy; the GEANT4 edges near\n"
+"                   E belong to other levels.\n"
 "         annih511  the 511 keV annihilation line (not a nuclear transition).\n"
 "         reviewed-unplaced\n"
 "                   a measured line with no level placement in any evaluation,\n"
@@ -689,12 +717,248 @@ int level_twoJ(const G4LevelScheme& s, int idx, bool& known) {
   return l->twoJ;
 }
 
+// Signs of GEANT4 mixing ratios, from mixing_ratio_signs.tsv (written by
+// make_mixing_sign_table.py from ENSDF). GEANT4 cannot tell an unsigned ENSDF
+// delta (|delta| only, e.g. from conversion coefficients) from a positive one,
+// nor an upper limit from a value, so a positive GEANT4 delta has a known sign
+// only when the table lists it; a negative one is signed unless the table says
+// otherwise. Rows can also give a measured correlation for one cascade pair.
+// Energies are GEANT4's own.
+struct MixingSignTable {
+  enum class Kind { Signed, Unsigned, Limit };
+  struct Delta { double level_keV, gamma_keV; Kind kind; double value; };
+  struct Pair { double level_keV, gamma_keV, lower_gamma_keV, a2, a4; };
+  struct Rows { std::vector<Delta> deltas; std::vector<Pair> pairs; };
+  std::map<long, Rows> by_za;   // keyed by zakey(Z, A)
+};
+
+constexpr double kTableEnergyTol = 0.01;  // keV; the table is written from the same G4 files
+
+MixingSignTable load_mixing_sign_table(const std::string& path) {
+  std::ifstream in(path);
+  if (!in)
+    throw std::runtime_error("Cannot open mixing-ratio sign table '" + path + "'");
+  MixingSignTable t;
+  std::string line;
+  size_t nrows = 0;
+  while (std::getline(in, line)) {
+    if (line.empty() || line[0] == '#')
+      continue;
+    std::istringstream is(line);
+    std::string kind;
+    int Z = 0, A = 0;
+    double level = 0.0, gamma = 0.0;
+    if (!(is >> kind >> Z >> A >> level >> gamma))
+      throw std::runtime_error("Malformed mixing-ratio sign table line: " + line);
+    MixingSignTable::Rows& rows = t.by_za[zakey(Z, A)];
+    double v1 = 0.0, v2 = 0.0, v3 = 0.0;
+    if (kind == "delta" || kind == "unsigned" || kind == "limit") {
+      if (!(is >> v1) || (kind == "delta" && v1 == 0.0) || (kind != "delta" && v1 <= 0.0))
+        throw std::runtime_error("Bad mixing-ratio sign table line: " + line);
+      const MixingSignTable::Kind k = (kind == "delta") ? MixingSignTable::Kind::Signed
+          : (kind == "unsigned") ? MixingSignTable::Kind::Unsigned
+                                 : MixingSignTable::Kind::Limit;
+      rows.deltas.push_back({level, gamma, k, v1});
+    } else if (kind == "pair") {
+      if (!(is >> v1 >> v2 >> v3))
+        throw std::runtime_error("Bad mixing-ratio sign table line: " + line);
+      rows.pairs.push_back({level, gamma, v1, v2, v3});
+    } else {
+      throw std::runtime_error("Unknown mixing-ratio sign table row kind: " + line);
+    }
+    ++nrows;
+  }
+  if (nrows == 0)
+    throw std::runtime_error("Empty mixing-ratio sign table '" + path + "'");
+  return t;
+}
+
+bool same_edge(double level_a, double gamma_a, double level_b, double gamma_b) {
+  return std::fabs(level_a - level_b) < kTableEnergyTol &&
+         std::fabs(gamma_a - gamma_b) < kTableEnergyTol;
+}
+
+// The mixing ratio to correlate with (after correlation_multipoles) and whether
+// its sign is known. A pure transition (delta == 0) has nothing to resolve.
+// For an upper limit |delta| < X, delta becomes the magnitude whose sign-averaged
+// A_k equals the average over delta uniform in [-X, X]: the mean M(L') fraction
+// <d^2/(1+d^2)> = 1 - atan(X)/X = w, i.e. d^2 = w/(1-w).
+void resolve_mixing_sign(const MixingSignTable& t, int Z, int A, double level_keV,
+                         const G4Transition& tr, double& delta, bool& sign_known) {
+  sign_known = true;
+  if (delta == 0.0)
+    return;
+  sign_known = (delta < 0.0);
+  const auto it = t.by_za.find(zakey(Z, A));
+  if (it == t.by_za.end())
+    return;
+  for (const MixingSignTable::Delta& d : it->second.deltas) {
+    if (!same_edge(d.level_keV, d.gamma_keV, level_keV, tr.gamma_keV))
+      continue;
+    switch (d.kind) {
+      case MixingSignTable::Kind::Signed:
+        sign_known = true;
+        delta = d.value;
+        break;
+      case MixingSignTable::Kind::Unsigned:
+        sign_known = false;
+        break;
+      case MixingSignTable::Kind::Limit: {
+        const double w = 1.0 - std::atan(d.value) / d.value;
+        sign_known = false;
+        delta = std::sqrt(w / (1.0 - w));
+        break;
+      }
+    }
+    return;
+  }
+}
+
+const MixingSignTable::Pair* measured_pair(const MixingSignTable& t, int Z, int A,
+                                           double upper_level_keV,
+                                           double upper_gamma_keV,
+                                           double lower_gamma_keV) {
+  const auto it = t.by_za.find(zakey(Z, A));
+  if (it == t.by_za.end())
+    return nullptr;
+  for (const MixingSignTable::Pair& p : it->second.pairs)
+    if (same_edge(p.level_keV, p.gamma_keV, upper_level_keV, upper_gamma_keV) &&
+        std::fabs(p.lower_gamma_keV - lower_gamma_keV) < kTableEnergyTol)
+      return &p;
+  return nullptr;
+}
+
+// Fail closed if a table row names no transition of a loaded GEANT4 scheme (e.g.
+// after a GEANT4 data update); a stale row would otherwise silently do nothing.
+void check_sign_table_rows(const MixingSignTable& t,
+                           const std::map<long, G4LevelScheme>& schemes) {
+  for (const auto& za : t.by_za) {
+    const auto sit = schemes.find(za.first);
+    if (sit == schemes.end() || !sit->second.loaded)
+      continue;
+    const G4LevelScheme& s = sit->second;
+    auto has_edge = [&s](double level_keV, double gamma_keV) {
+      for (const G4Transition& tr : s.transitions) {
+        const G4Level* l = s.level(tr.from_level);
+        if (l && same_edge(l->excitation_keV, tr.gamma_keV, level_keV, gamma_keV))
+          return true;
+      }
+      return false;
+    };
+    for (const MixingSignTable::Delta& d : za.second.deltas)
+      if (!has_edge(d.level_keV, d.gamma_keV))
+        throw std::runtime_error("Mixing-ratio sign table row (Z=" + std::to_string(s.Z) +
+                                 ", A=" + std::to_string(s.A) + ", " +
+                                 std::to_string(d.gamma_keV) +
+                                 " keV) matches no GEANT4 transition");
+    for (const MixingSignTable::Pair& p : za.second.pairs)
+      if (!has_edge(p.level_keV, p.gamma_keV))
+        throw std::runtime_error("Mixing-ratio sign table pair (Z=" + std::to_string(s.Z) +
+                                 ", A=" + std::to_string(s.A) + ", " +
+                                 std::to_string(p.gamma_keV) +
+                                 " keV) matches no GEANT4 transition");
+  }
+}
+
+// GEANT4 edges allowed by ENSDF decay-dataset placements, from ensdf_placements.tsv
+// (make_ensdf_placement_table.py). GEANT4's level scheme is the adopted levels of
+// every reaction, so the energy + coincidence matcher can pick an edge this decay
+// does not populate; the decay dataset places the line in the decay itself. A
+// `select` row lists the GEANT4 edges consistent with that placement, best first:
+// the matcher's edge is kept when it is one of them, otherwise the first is used.
+// A `reject` row means ENSDF places the gamma where GEANT4 has no edge the matcher
+// could accept, so it gets no topology rather than a wrong one. Rows name a gamma
+// by its energy attribute text and its occurrence among the transition's gammas
+// with that text, and carry its intensity text, which must still match.
+struct PlacementTable {
+  struct Edge { int from_level, to_level; double gamma_keV; };
+  struct Row {
+    std::string energy;
+    int occurrence = 0;
+    std::string intensity;
+    bool reject = false;
+    std::vector<Edge> edges;
+    bool used = false;
+  };
+  std::map<std::string, std::vector<Row>> by_transition;  // keyed by transition_key()
+};
+
+// `occurrence` counts earlier <transition>s with the same parent, child and mode.
+std::string transition_key(const std::string& parent, const std::string& child,
+                           const std::string& mode, int occurrence) {
+  return parent + '\t' + child + '\t' + mode + '\t' + std::to_string(occurrence);
+}
+
+PlacementTable load_placement_table(const std::string& path) {
+  std::ifstream in(path);
+  if (!in)
+    throw std::runtime_error("Cannot open ENSDF placement table '" + path + "'");
+  PlacementTable t;
+  std::string line;
+  size_t nrows = 0;
+  while (std::getline(in, line)) {
+    if (line.empty() || line[0] == '#')
+      continue;
+    std::vector<std::string> f;
+    std::istringstream is(line);
+    for (std::string s; std::getline(is, s, '\t');)
+      f.push_back(s);
+    if (f.size() < 9 || (f[0] != "select" && f[0] != "reject"))
+      throw std::runtime_error("Malformed ENSDF placement table line: " + line);
+    PlacementTable::Row row;
+    row.energy = f[5];
+    row.occurrence = std::atoi(f[6].c_str());
+    row.intensity = f[7];
+    row.reject = (f[0] == "reject");
+    if (!row.reject) {
+      std::istringstream es(f[8]);
+      for (std::string e; std::getline(es, e, ',');) {
+        PlacementTable::Edge edge{};
+        if (std::sscanf(e.c_str(), "%d:%d:%lf", &edge.from_level, &edge.to_level,
+                        &edge.gamma_keV) != 3)
+          throw std::runtime_error("Bad edge in ENSDF placement table line: " + line);
+        row.edges.push_back(edge);
+      }
+      if (row.edges.empty())
+        throw std::runtime_error("ENSDF placement select row lists no edge: " + line);
+    } else if (f[8] != "-") {
+      throw std::runtime_error("ENSDF placement reject row lists edges: " + line);
+    }
+    std::vector<PlacementTable::Row>& rows =
+        t.by_transition[transition_key(f[1], f[2], f[3], std::atoi(f[4].c_str()))];
+    for (const PlacementTable::Row& other : rows)
+      if (other.energy == row.energy && other.occurrence == row.occurrence)
+        throw std::runtime_error("Duplicate ENSDF placement table row: " + line);
+    rows.push_back(row);
+    ++nrows;
+  }
+  if (nrows == 0)
+    throw std::runtime_error("Empty ENSDF placement table '" + path + "'");
+  return t;
+}
+
+// The GEANT4 transition a table edge names; fails closed if GEANT4 has none (the
+// table was written from other data).
+int placement_edge_index(const G4LevelScheme& s, const PlacementTable::Edge& e,
+                         const std::string& where) {
+  for (std::size_t t = 0; t < s.transitions.size(); ++t) {
+    const G4Transition& g = s.transitions[t];
+    if (g.from_level == e.from_level && g.to_level == e.to_level &&
+        std::fabs(g.gamma_keV - e.gamma_keV) < kTableEnergyTol)
+      return static_cast<int>(t);
+  }
+  throw std::runtime_error("ENSDF placement table edge " + std::to_string(e.from_level) +
+                           "->" + std::to_string(e.to_level) + " (" + where +
+                           ") is not a GEANT4 transition; regenerate the table");
+}
+
 } // namespace
 
 int main(int argc, char** argv) {
   if (argc < 3) {
     std::cerr << "Usage: " << argv[0]
-              << " <in.xml> <out.xml> [photonEvapDir] [radDecayDir]\n";
+              << " <in.xml> <out.xml> [photonEvapDir] [radDecayDir] [mixingSignTable]"
+                 " [placementTable]\n";
     return 1;
   }
   const std::string in_path = argv[1];
@@ -707,6 +971,12 @@ int main(int argc, char** argv) {
       ? argv[4]
       : env_or("G4RADIOACTIVEDATA",
                "/Users/wcjohns/install/GEANT4-11.4.0/share/Geant4/data/RadioactiveDecay6.1.2");
+  const std::string sign_table_path = (argc > 5)
+      ? argv[5]
+      : std::string(CASCADE_ENRICH_SOURCE_DIR) + "/mixing_ratio_signs.tsv";
+  const std::string placement_table_path = (argc > 6)
+      ? argv[6]
+      : std::string(CASCADE_ENRICH_SOURCE_DIR) + "/ensdf_placements.tsv";
 
   {
     std::ifstream test(out_path);
@@ -717,6 +987,9 @@ int main(int argc, char** argv) {
   }
 
   try {
+    const MixingSignTable sign_table = load_mixing_sign_table(sign_table_path);
+    PlacementTable placement_table = load_placement_table(placement_table_path);
+
     rapidxml::file<char> xmlfile(in_path.c_str());
     rapidxml::xml_document<char> doc;
     doc.parse<rapidxml::parse_full>(xmlfile.data());
@@ -835,6 +1108,7 @@ int main(int argc, char** argv) {
          n_reviewed_unplaced = 0,
          n_struct_changed = 0,
          n_struct_used = 0, n_ambiguous = 0, n_coinc = 0, n_coinc_a2a4 = 0,
+         n_coinc_measured = 0, n_coinc_sign_averaged = 0,
          n_icc = 0, n_ec = 0, n_ec_shell = 0, n_ec_level = 0,
          n_ec_summary = 0, n_ec_q_ambiguous = 0,
          n_positron = 0, n_positron_level = 0,
@@ -851,8 +1125,11 @@ int main(int argc, char** argv) {
          n_th234_gamma_normalized = 0, n_th234_parent_branch = 0,
          n_u238_alpha_feed_fixed = 0, n_u238_parent_branch = 0,
          n_level_feed_transitions = 0, n_level_feed_records = 0,
-         n_level_feed_omitted = 0;
+         n_level_feed_omitted = 0,
+         n_ensdf_rows = 0, n_ensdf_confirmed = 0, n_ensdf_changed = 0,
+         n_ensdf_added = 0, n_ensdf_vetoed = 0, n_ensdf_collision = 0;
     std::map<std::string, long> level_feed_omit_reasons;
+    std::map<std::string, int> same_key_seen;   // <transition>s per parent/child/mode so far
 
     for (xml_node<char>* tr = root->first_node("transition"); tr;
          tr = tr->next_sibling("transition")) {
@@ -864,6 +1141,9 @@ int main(int argc, char** argv) {
       bool hbr = false;
       const double branch_ratio = attr_double(tr, "branchRatio", hbr);
       const char* mode = ma ? ma->value() : "";
+      const std::string placement_key = transition_key(
+          pa->value(), ca->value(), mode,
+          same_key_seen[transition_key(pa->value(), ca->value(), mode, 0)]++);
       const bool n16_o16_branch = std::string(pa->value()) == "N16" &&
           std::string(ca->value()) == "O16";
       if (n16_o16_branch)
@@ -1164,6 +1444,116 @@ int main(int argc, char** argv) {
       // edge independently of the general matcher result.
       const std::vector<GammaMatch> mm = match_gammas(scheme, sg);
 
+      // ENSDF decay-dataset placements (see PlacementTable) select or veto the
+      // matcher's edge. pick[i] is the chosen GEANT4 transition (-1 none);
+      // by_ensdf[i] marks a gamma whose pick ENSDF made or confirmed.
+      enum class PickWhy { Matcher, EnsdfVeto, EnsdfCollision };
+      std::vector<int> pick(ng, -1);
+      std::vector<PickWhy> pick_why(ng, PickWhy::Matcher);
+      std::vector<char> by_ensdf(ng, 0);
+      std::vector<std::vector<int>> ensdf_edges(ng);
+      {
+        const auto rows_it = placement_table.by_transition.find(placement_key);
+        std::map<std::string, int> occurrence;
+        for (std::size_t i = 0; i < ng; ++i) {
+          pick[i] = mm[i].accepted ? mm[i].g4 : -1;
+          xml_attribute<char>* ea = gs[i].node->first_attribute("energy");
+          const std::string etext(ea->value(), ea->value_size());
+          const int occ = occurrence[etext]++;
+          if (rows_it == placement_table.by_transition.end())
+            continue;
+          PlacementTable::Row* row = nullptr;
+          for (PlacementTable::Row& r : rows_it->second)
+            if (r.energy == etext && r.occurrence == occ)
+              row = &r;
+          if (!row)
+            continue;
+          row->used = true;
+          xml_attribute<char>* ia = gs[i].node->first_attribute("intensity");
+          if (!ia || row->intensity != std::string(ia->value(), ia->value_size()))
+            throw std::runtime_error("ENSDF placement table row (" + placement_key + ", " +
+                                     etext + " keV) was written for intensity " +
+                                     row->intensity + "; regenerate the table");
+          // Reviewed identities (unplaced lines, verified E0 edges) take precedence.
+          if (sg[i].reviewed_unplaced ||
+              (hbr && verified_e0_identity(pa->value(), ca->value(), mode,
+                                           branch_ratio, gs[i].energy)))
+            continue;
+          ++n_ensdf_rows;
+          by_ensdf[i] = 1;
+          if (row->reject) {
+            if (pick[i] >= 0) ++n_ensdf_vetoed;
+            pick[i] = -1;
+            pick_why[i] = PickWhy::EnsdfVeto;
+            by_ensdf[i] = 0;
+            continue;
+          }
+          const std::string where = std::string(pa->value()) + " " + etext + " keV";
+          for (const PlacementTable::Edge& e : row->edges)
+            ensdf_edges[i].push_back(placement_edge_index(scheme, e, where));
+          bool confirmed = false;
+          if (pick[i] >= 0) {
+            const G4Transition& m = scheme.transitions[pick[i]];
+            for (int t : ensdf_edges[i])
+              confirmed = confirmed ||
+                  (scheme.transitions[t].from_level == m.from_level &&
+                   scheme.transitions[t].to_level == m.to_level);
+          }
+          if (confirmed) {
+            ++n_ensdf_confirmed;
+          } else {
+            ++(pick[i] >= 0 ? n_ensdf_changed : n_ensdf_added);
+            pick[i] = ensdf_edges[i].front();
+          }
+        }
+
+        // One edge, one gamma. An ENSDF-placed gamma wins an edge from a
+        // matcher-only one; ENSDF-placed gammas sharing an edge first move to
+        // another of their consistent edges that is free, and any edge still
+        // shared is rejected for all of them, as the matcher does (one GEANT4
+        // edge is no evidence that either record is a duplicate).
+        auto owners = [&]() {
+          std::map<int, std::vector<std::size_t>> m;
+          for (std::size_t i = 0; i < ng; ++i)
+            if (pick[i] >= 0) m[pick[i]].push_back(i);
+          return m;
+        };
+        auto drop = [&](std::size_t i) {
+          pick[i] = -1;
+          pick_why[i] = PickWhy::EnsdfCollision;
+          by_ensdf[i] = 0;
+          ++n_ensdf_collision;
+        };
+        for (bool moved = true; moved;) {
+          moved = false;
+          for (const auto& own : owners()) {
+            const std::vector<std::size_t>& who = own.second;
+            if (who.size() < 2) continue;
+            std::size_t n_by_ensdf = 0;
+            for (std::size_t i : who) n_by_ensdf += by_ensdf[i];
+            if (n_by_ensdf == 0) continue;   // cannot happen: the matcher is injective
+            for (std::size_t i : who)
+              if (!by_ensdf[i]) drop(i);
+            if (n_by_ensdf < 2) continue;
+            const std::map<int, std::vector<std::size_t>> taken = owners();
+            for (std::size_t i : who) {
+              for (int t : ensdf_edges[i]) {
+                if (t != own.first && !taken.count(t)) {
+                  pick[i] = t;
+                  moved = true;
+                  break;
+                }
+              }
+              if (moved) break;
+            }
+            if (moved) break;
+          }
+        }
+        for (const auto& own : owners())
+          if (own.second.size() > 1)
+            for (std::size_t i : own.second) drop(i);
+      }
+
       std::vector<int> from_lvl(ng, -1), to_lvl(ng, -1);
       std::vector<const G4Transition*> gtr(ng, nullptr);
       std::set<int> populated;
@@ -1175,7 +1565,7 @@ int main(int argc, char** argv) {
             ? verified_e0_identity(pa->value(), ca->value(), mode,
                                    branch_ratio, gs[i].energy)
             : nullptr;
-        int matched_index = mm[i].accepted ? mm[i].g4 : -1;
+        int matched_index = pick[i];
         if (e0_override) {
           matched_index = -1;
           for (std::size_t candidate = 0;
@@ -1194,8 +1584,10 @@ int main(int argc, char** argv) {
         }
         if (matched_index < 0) continue;
         ++n_accepted;
-        if (mm[i].structure_changed) ++n_struct_changed;
-        if (mm[i].structure_used) ++n_struct_used;
+        if (mm[i].accepted && matched_index == mm[i].g4) {
+          if (mm[i].structure_changed) ++n_struct_changed;
+          if (mm[i].structure_used) ++n_struct_used;
+        }
         gtr[i] = &scheme.transitions[matched_index];
         for (std::size_t previous = 0; previous < i; ++previous)
           if (gtr[previous] == gtr[i])
@@ -1311,29 +1703,67 @@ int main(int argc, char** argv) {
           const int j = it->second;
           if (j < 0 || !gtr[j]) continue;
 
-          int twoJ_up = -1, twoJ_inter = -1, twoJ_low = -1;
-          int Lu0 = 0, Lup = 0, Ll0 = 0, Llp = 0;
-          double du = 0.0, dl = 0.0;
-          bool adj = false, k1 = false, k2 = false, k3 = false;
+          // Order the pair as cascade: `up` feeds the level `lo` leaves.
+          const G4Transition* up = nullptr;
+          const G4Transition* lo = nullptr;
           if (to_lvl[i] == from_lvl[j]) {
-            adj = true;
-            twoJ_up = level_twoJ(scheme, from_lvl[i], k1);
-            twoJ_inter = level_twoJ(scheme, to_lvl[i], k2);
-            twoJ_low = level_twoJ(scheme, to_lvl[j], k3);
-            Lu0 = gtr[i]->L0; Lup = gtr[i]->Lp; du = gtr[i]->mixing_delta;
-            Ll0 = gtr[j]->L0; Llp = gtr[j]->Lp; dl = gtr[j]->mixing_delta;
+            up = gtr[i];
+            lo = gtr[j];
           } else if (to_lvl[j] == from_lvl[i]) {
-            adj = true;
-            twoJ_up = level_twoJ(scheme, from_lvl[j], k1);
-            twoJ_inter = level_twoJ(scheme, to_lvl[j], k2);
-            twoJ_low = level_twoJ(scheme, to_lvl[i], k3);
-            Lu0 = gtr[j]->L0; Lup = gtr[j]->Lp; du = gtr[j]->mixing_delta;
-            Ll0 = gtr[i]->L0; Llp = gtr[i]->Lp; dl = gtr[i]->mixing_delta;
+            up = gtr[j];
+            lo = gtr[i];
           }
-          if (!adj || !(k1 && k2 && k3)) continue;
-          const AngularCorrCoeffs c = angular_correlation(
-              twoJ_up, Lu0, Lup, du, twoJ_inter, Ll0, Llp, dl, twoJ_low);
-          if (!c.valid) continue;
+          if (!up) continue;
+          bool k1 = false, k2 = false, k3 = false;
+          const int twoJ_up = level_twoJ(scheme, up->from_level, k1);
+          const int twoJ_inter = level_twoJ(scheme, up->to_level, k2);
+          const int twoJ_low = level_twoJ(scheme, lo->to_level, k3);
+          if (!(k1 && k2 && k3)) continue;
+          const G4Level* up_level = scheme.level(up->from_level);
+          const G4Level* lo_level = scheme.level(lo->from_level);
+          if (!up_level || !lo_level) continue;
+
+          if (const MixingSignTable::Pair* m = measured_pair(
+                  sign_table, scheme.Z, scheme.A, up_level->excitation_keV,
+                  up->gamma_keV, lo->gamma_keV)) {
+            set_attr(doc, cg, "a2", m->a2);
+            set_attr(doc, cg, "a4", m->a4);
+            ++n_coinc_a2a4;
+            ++n_coinc_measured;
+            continue;
+          }
+
+          int Lu = 0, Lup = 0, Ll = 0, Llp = 0;
+          double du = up->mixing_delta, dl = lo->mixing_delta;
+          if (!correlation_multipoles(up->multipole_code, du, Lu, Lup) ||
+              !correlation_multipoles(lo->multipole_code, dl, Ll, Llp))
+            continue;
+          bool su = true, sl = true;
+          resolve_mixing_sign(sign_table, scheme.Z, scheme.A,
+                              up_level->excitation_keV, *up, du, su);
+          resolve_mixing_sign(sign_table, scheme.Z, scheme.A,
+                              lo_level->excitation_keV, *lo, dl, sl);
+
+          // An unknown sign leaves the interference term unknown; the expected
+          // correlation is the average over the equally likely signs (a_k is
+          // linear in each transition's A_k, so this drops the cross terms).
+          AngularCorrCoeffs c;
+          int n_choices = 0;
+          for (const double fu : {1.0, -1.0}) {
+            for (const double fl : {1.0, -1.0}) {
+              if ((fu < 0.0 && su) || (fl < 0.0 && sl)) continue;
+              const AngularCorrCoeffs alt = angular_correlation(
+                  twoJ_up, Lu, Lup, fu * du, twoJ_inter, Ll, Llp, fl * dl, twoJ_low);
+              if (!alt.valid) continue;
+              c.a2 += alt.a2;
+              c.a4 += alt.a4;
+              ++n_choices;
+            }
+          }
+          if (n_choices == 0) continue;
+          c.a2 /= n_choices;
+          c.a4 /= n_choices;
+          if (n_choices > 1) ++n_coinc_sign_averaged;
           set_attr(doc, cg, "a2", c.a2);
           set_attr(doc, cg, "a4", c.a4);
           ++n_coinc_a2a4;
@@ -1358,7 +1788,7 @@ int main(int argc, char** argv) {
       int n_zero = 0;                // I <= 0
       int nd_above = 0;
       for (std::size_t i = 0; i < ng; ++i) {
-        if (mm[i].accepted) continue;
+        if (gtr[i]) continue;
         const double I = gs[i].intensity;
         if (I <= 0.0) { ++n_zero; continue; }
         if (I < T) { below_T.push_back(gs[i].energy); continue; }
@@ -1366,7 +1796,10 @@ int main(int argc, char** argv) {
           const char* reason;
           if (sg[i].reviewed_unplaced) {
             reason = "reviewed-unplaced";
-          } else if (mm[i].collision_rejected) {
+          } else if (pick_why[i] == PickWhy::EnsdfVeto) {
+            reason = "ensdf-conflict";
+          } else if (mm[i].collision_rejected ||
+                     pick_why[i] == PickWhy::EnsdfCollision) {
             reason = "edge-collision";
           } else if (std::fabs(gs[i].energy - 510.999) < 1.0) {
             reason = "annih511";
@@ -1959,6 +2392,12 @@ int main(int argc, char** argv) {
         (n_eu152_e0_parent_branch != 1 || n_eu152_e0_verified != 1))
       throw std::runtime_error(
           "Reviewed Eu152->Gd152 E0 override did not match exactly once");
+    check_sign_table_rows(sign_table, level_cache);
+    for (const auto& tr_rows : placement_table.by_transition)
+      for (const PlacementTable::Row& row : tr_rows.second)
+        if (!row.used)
+          throw std::runtime_error("ENSDF placement table row (" + tr_rows.first + ", " +
+                                   row.energy + " keV) names no gamma; regenerate the table");
     if (n_pa234_e0_parent_branch &&
         (n_pa234_e0_parent_branch != 1 || n_pa234_e0_verified != 1))
       throw std::runtime_error(
@@ -2015,9 +2454,15 @@ int main(int argc, char** argv) {
                 n_ambiguous, n_struct_changed, n_struct_used);
     std::printf("  records rejected by accepted-edge collisions: %ld\n",
                 n_collision_rejected);
+    std::printf("  ENSDF placements: %ld gammas with a row; matcher edge confirmed %ld, "
+                "changed %ld, added %ld; vetoed %ld; dropped in edge collisions %ld\n",
+                n_ensdf_rows, n_ensdf_confirmed, n_ensdf_changed, n_ensdf_added,
+                n_ensdf_vetoed, n_ensdf_collision);
     std::printf("  reviewed unplaced records kept out of matching: %ld\n",
                 n_reviewed_unplaced);
     std::printf("  coincidences scanned: %ld; got a2/a4: %ld\n", n_coinc, n_coinc_a2a4);
+    std::printf("    measured (table): %ld; averaged over an unknown mixing sign: %ld\n",
+                n_coinc_measured, n_coinc_sign_averaged);
     std::printf("  gammas with ICC written: %ld\n", n_icc);
     std::printf("  electronCapture shell fractions: %ld/%ld; exact fed levels: %ld; "
                 "summary-only shell fallbacks: %ld; ambiguous Q matches suppressed: %ld\n",

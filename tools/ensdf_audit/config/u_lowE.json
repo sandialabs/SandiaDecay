@@ -1,0 +1,162 @@
+{
+  "description": "Uranium low-energy review (2026-10): U-235, U-234, U-236 and U-238 decays plus the short-lived daughters that are in equilibrium in aged uranium, and the ingrowth members that can put lines into the < 300 keV region of aged U standards.  'nucleus'+'dsid' address NuDat3's getdecaydataset.jsp; 'iaea' + 'iaea_parent_level' select rows of the IAEA LiveChart decay_rads CSV (a separate serving of ENSDF whose vintage can differ; compare the publication cut-off of both).",
+  "root": "U235",
+  "transitions": [
+    {
+      "parent": "U235",
+      "child": "Th231",
+      "mode": "a",
+      "nucleus": "231TH",
+      "dsid": "235u a decay (7.04e+8 y)",
+      "iaea": "235u",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Th231",
+      "child": "Pa231",
+      "mode": "b-",
+      "nucleus": "231PA",
+      "dsid": "231th bM decay (25.57 h)",
+      "iaea": "231th",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Pa231",
+      "child": "Ac227",
+      "mode": "a",
+      "nucleus": "227AC",
+      "dsid": "231pa a decay (3.276e+4 y)",
+      "iaea": "231pa",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Ac227",
+      "child": "Th227",
+      "mode": "b-",
+      "nucleus": "227TH",
+      "dsid": "227ac bM decay (21.772 y)",
+      "iaea": "227ac",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Ac227",
+      "child": "Fr223",
+      "mode": "a",
+      "nucleus": "223FR",
+      "dsid": "227ac a decay",
+      "iaea": "227ac",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Th227",
+      "child": "Ra223",
+      "mode": "a",
+      "nucleus": "223RA",
+      "dsid": "227th a decay",
+      "iaea": "227th",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Ra223",
+      "child": "Rn219",
+      "mode": "a",
+      "nucleus": "219RN",
+      "dsid": "223ra a decay (11.4366 d)",
+      "iaea": "223ra",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "U238",
+      "child": "Th234",
+      "mode": "a",
+      "nucleus": "234TH",
+      "dsid": "238u a decay",
+      "iaea": "238u",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Th234",
+      "child": "Pa234m",
+      "mode": "b-",
+      "nucleus": "234PA",
+      "dsid": "234th bM decay",
+      "iaea": "234th",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Pa234m",
+      "child": "U234",
+      "mode": "b-",
+      "nucleus": "234U",
+      "dsid": "234pa bM decay (1.159 m)",
+      "iaea": "234pa",
+      "iaea_parent_level": 73.92
+    },
+    {
+      "parent": "Pa234m",
+      "child": "Pa234",
+      "mode": "it",
+      "nucleus": "234PA",
+      "dsid": "234pa it decay (1.159 m)",
+      "iaea": "234pa",
+      "iaea_parent_level": 73.92
+    },
+    {
+      "parent": "Pa234",
+      "child": "U234",
+      "mode": "b-",
+      "nucleus": "234U",
+      "dsid": "234pa bM decay (6.70 h)",
+      "iaea": "234pa",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "U234",
+      "child": "Th230",
+      "mode": "a",
+      "nucleus": "230TH",
+      "dsid": "234u a decay",
+      "iaea": "234u",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "Th230",
+      "child": "Ra226",
+      "mode": "a",
+      "nucleus": "226RA",
+      "dsid": "230th a decay",
+      "iaea": "230th",
+      "iaea_parent_level": 0.0
+    },
+    {
+      "parent": "U236",
+      "child": "Th232",
+      "mode": "a",
+      "nucleus": "232TH",
+      "dsid": "236u a decay",
+      "iaea": "236u",
+      "iaea_parent_level": 0.0
+    }
+  ],
+  "fix_scope": [
+    "U235",
+    "Th231",
+    "U234",
+    "U238",
+    "Th234",
+    "Pa234m",
+    "Pa234",
+    "U236"
+  ],
+  "ensdf_exclude": [
+    {
+      "parent": "Th234",
+      "child": "Pa234m",
+      "mode": "b-",
+      "energies": [
+        73.92
+      ],
+      "reason": "The Th-234 beta-minus dataset lists the 73.92 keV IT gamma of Pa-234m (multiply placed, '*'); SandiaDecay emits it from the Pa234m->Pa234 IT transition, so counting it here too would double it."
+    }
+  ]
+}

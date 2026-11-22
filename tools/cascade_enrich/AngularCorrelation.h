@@ -12,10 +12,15 @@
 //
 // with a_k = A_k(gamma1) * A_k(gamma2), and per-transition
 //
-//     A_k = [F_k(L,L) + 2 d F_k(L,L') + d^2 F_k(L',L')] / (1 + d^2),
+//     A_k(gamma2) = [F_k(L,L) + 2 d F_k(L,L') + d^2 F_k(L',L')] / (1 + d^2),
+//     A_k(gamma1) = [F_k(L,L) - 2 d F_k(L,L') + d^2 F_k(L',L')] / (1 + d^2),
 //
 // where each F_k references the transition's "far" level and the shared
-// intermediate level. Spins are passed as 2*J (integers).
+// intermediate level, L' = L + 1, and d = <L'>/<L> is the mixing ratio in the
+// Krane-Steffen sign convention (Phys. Rev. C 2, 724 (1970); used by ENSDF and
+// so by GEANT4). In that convention d is defined the same way for both
+// emissions, so the interference term changes sign for the first transition of
+// the cascade. Spins are passed as 2*J (integers).
 
 namespace cascade_enrich {
 
@@ -23,10 +28,20 @@ namespace cascade_enrich {
 /// the two spins are passed as 2*J. j_inter is the shared intermediate level.
 double F_coefficient(int k, int L, int Lp, int two_j_far, int two_j_inter);
 
-/// Per-transition orientation coefficient A_k (mixing-weighted), referencing the
-/// transition's far level and the shared intermediate level.
+/// Orientation coefficient A_k (mixing-weighted) for emission from the oriented
+/// level j_inter to j_far: the second-transition form above (+2 d cross term).
 double A_coefficient(int k, int L, int Lp, double mixing_delta,
                      int two_j_far, int two_j_inter);
+
+/// Multipoles for the correlation from a GEANT4 PhotonEvaporation multipolarity
+/// code and mixing ratio. GEANT4 writes a mixed code in ENSDF's text order
+/// (dominant multipole first, e.g. 403 = E2+M1), but ENSDF's delta is always
+/// <higher L>/<lower L>; so a nonzero delta gives L = lower, Lp = higher. A zero
+/// delta means none was evaluated: the first-listed multipole is used, pure. An
+/// E0 component emits no photon; ENSDF's delta for E0+M1+E2 is E2/M1, so a code
+/// with E0 and a nonzero delta gives L = 1, Lp = 2. Returns false for an unknown
+/// or pure-E0 code. On return, delta is zeroed when the result is pure.
+bool correlation_multipoles(int code, double& delta, int& L, int& Lp);
 
 struct AngularCorrCoeffs {
   double a2 = 0.0;
@@ -35,9 +50,9 @@ struct AngularCorrCoeffs {
 };
 
 /// a2/a4 for the J0->J1->J2 cascade. Pass 2*J for each spin; (L,Lp,delta) per
-/// transition. Returns valid=false when a spin is unknown (negative) or the
-/// geometry is degenerate (e.g. J0 or J2 == 0 gives a known nonzero result; a
-/// spin-0 intermediate gives isotropic a2=a4=0, valid=true).
+/// transition, with Krane-Steffen deltas. Returns valid=false when a spin is
+/// unknown (negative) or a multipole order is not positive; a spin-0
+/// intermediate gives isotropic a2=a4=0, valid=true.
 AngularCorrCoeffs angular_correlation(int two_j0,
                                       int L1, int L1p, double delta1,
                                       int two_j1_inter,

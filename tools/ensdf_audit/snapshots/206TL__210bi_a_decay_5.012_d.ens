@@ -1,0 +1,37 @@
+206TL    210BI A DECAY (5.012 D)       1962KA27,1959WA05,1969LA1825NDS    202503
+206TL  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$       
+206TL c  Data are primarily from 1959Wa05, 1962Ka27, and 1969La18. See also     
+206TL2c  1960Wa14 and 1961Nu01. Others: 1947Br36, 1953Lo09, 1956Ro18            
+206TL cL E$From a least-squares fit to E|g                                      
+206TL cL J,T$From adopted levels.                                               
+206TL cA HF$r{-0}({+206}Tl)=1.46 {I3}, unweighted average of 1.449 {I21}        
+206TL2cA ({+206}Hg), 1.408790 {I38} ({+206}Pb) and 1.52177 {I18} ({+208}Pb)     
+206TLxcA (2020Si16)                                                             
+206TL cA E$Placement of |a branches is from |a|g coincidences (1969La18).       
+206TL cA IA$From 1959Wa05 and 1969La18.                                         
+206TL cG E,M$From adopted gammas.                                               
+210BI  P 0.0         1-                5.012 D   5              5036.5    8     
+210BI cP J,T$From 2014Ba41                                                      
+210BI cP QP$From 2021Wa16                                                       
+210BI cP $Dominant configuration=|p(h{-9/2}{++1})~#|n(g{-9/2}{++1})             
+206TL  N                       13.2E-7 10                                       
+206TL cN BR$From 1962Ka27. Others: 5|*10{+-5} (1947Br36), 12.5|*10{+-5}         
+206TL2cN (1959Wa05), and 19|*10{+-5} {I4} (1961Nu01).                           
+206TL  L   0         0-                4.202 M   14                             
+206TL cL $Dominant configuration=|p(s{-1/2}{+-1})~#|n(p{-1/2}{+-1})             
+206TL  L 265.832   5 2-                2.29 NS   14                             
+206TL cL $Dominant configuration=|p(d{-3/2}{+-1})~#|n(p{-1/2}{+-1})             
+206TL  A 4687      4  40     AP  155   AP                                       
+206TL cA E$From 1991Ri01, based on 4686 keV (1959Wa05,1960Wa14) and 4697 keV    
+206TL2cA (1969La18). Other: 4700 keV (1962Ka27)                                 
+206TL  G 265.832   5           E2                      0.1602                   
+206TLS G KC=0.0855 12$LC=0.0561 8$MC=0.01440 21$NC+=0.00428 6                   
+206TLS G NC=0.00361 5$OC=0.000639 9$PC=3.09E-5 5                                
+206TL  L 304.896    61-                4.2 PS    14                             
+206TL cL $Dominant configuration=|p(s{-1/2}{+-1})~#|n(p{-1/2}{+-1})             
+206TL  A 4650      4  60     AP   58   AP                                       
+206TL cA E$From 1991Ri01, based on 4649 keV (1959Wa05,1960Wa14) and             
+206TL2cA 4660 keV (1969La18). Other: 4660 keV (1962Ka27)                        
+206TL  G 304.896   6           M1                      0.375                    
+206TLS G KC=0.307 5$LC=0.0519 8$MC=0.01210 17$NC+=0.00371 6                     
+206TLS G NC=0.00306 5$OC=0.000594 9$PC=5.62E-5 8                                

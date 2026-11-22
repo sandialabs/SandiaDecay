@@ -1,0 +1,384 @@
+{
+ "206HG__210pb_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$",
+  "identification": "206HG    210PB A DECAY                                           25NDS    202503",
+  "sha256_raw": "9978eb5a18fa950ad8466ad22d8980997c0d56e9fe952daf9890990d3632056b",
+  "sha256_records": "bcc924fedb7089417e36faced3ff84940dfa0c3de9d0914c715d015fb4f68305",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=206HG&dsid=210pb+a+decay"
+ },
+ "206PB__206tl_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$",
+  "identification": "206PB    206TL B- DECAY                1968ZO02,1972COYX,1972GR0125NDS    202503",
+  "sha256_raw": "09cc8b339429f88c003bccc71cbc5d6e10cac59d0cab1d45324b2a5041d04e03",
+  "sha256_records": "b8bb8c690e7e66090a1a4b581a5f151c7cd5f4ea82bbc42e3d647aad1c69737a",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=206PB&dsid=206tl+bM+decay"
+ },
+ "206PB__210po_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$",
+  "identification": "206PB    210PO A DECAY                 1964EiZZ,1973Go39         25NDS    202503",
+  "sha256_raw": "080f983ff934fb1fce529f7cd1d7957893112184593c2a98f4e2ca2e52a5b9fb",
+  "sha256_records": "4aa151c7585cb59206d3b4ed5e3c878976345c595e8b03ccfab3c1e221fdaec9",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=206PB&dsid=210po+a+decay"
+ },
+ "206TL__206hg_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$",
+  "identification": "206TL    206HG B- DECAY                1970AS05,1968WO08         25NDS    202503",
+  "sha256_raw": "80e90d6682dd759dac529aef4abe9e18001a0af45cef01a7a01c1063f00cf613",
+  "sha256_records": "6955ffd6a473973e7d4ebada27cddfda79fefc3882826dac23714a1175f0edd4",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=206TL&dsid=206hg+bM+decay"
+ },
+ "206TL__210bi_a_decay_5.012_d.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$",
+  "identification": "206TL    210BI A DECAY (5.012 D)       1962KA27,1959WA05,1969LA1825NDS    202503",
+  "sha256_raw": "2ee68f32393e5ac186a5479586de9d4c0fd7b3afcb62a416b2e250033968304e",
+  "sha256_records": "121c20e900dfdc92b2bbdc2bf0bf7fe72dd73e2484bc295d42ad66094e789aa1",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=206TL&dsid=210bi+a+decay+%285.012+d%29"
+ },
+ "210BI__210pb_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$",
+  "identification": "210BI    210PB B- DECAY                1981HE15,1990SC08,1990HI0314NDS    201408",
+  "sha256_raw": "adf8d8164a70f3d58cf493be7364e64301721e1670c0b92398a0dcfacb39b9d3",
+  "sha256_records": "c9231c272ed3381c206ec78bcc3f85ee9f80eaa660e3216974f337fdc082c7df",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=210BI&dsid=210pb+bM+decay"
+ },
+ "210PB__210tl_bM_decay_1.30_m.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$",
+  "identification": "210PB    210TL B- DECAY (1.30 M)       1964WE06,1981HA54         14NDS    201408",
+  "sha256_raw": "10c77566b923f510de8c44cea75b539f08b491c0756cd27912c3cc919566b44a",
+  "sha256_records": "5f8a9583c1f59f1b9e790812d0ac9e5f1cfb34f4afa8b78e351cab6f9eba08f4",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=210PB&dsid=210tl+bM+decay+%281.30+m%29"
+ },
+ "210PB__214po_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$",
+  "identification": "210PB    214PO A DECAY                 1976KU08,1971GR17,1961RY0214NDS    201408",
+  "sha256_raw": "4d74140428bd307cdb8e9b5eccd5b69d49f6551bda8f3de00497f15a3b1bbdc6",
+  "sha256_records": "27a9e4d56cfb948aa2324bc4393693a4341e8c1a41050a3b9be3ff6176dd48b1",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=210PB&dsid=214po+a+decay"
+ },
+ "210PO__210bi_bM_decay_5.012_d.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$",
+  "identification": "210PO    210BI B- DECAY (5.012 D)      1971BE01                  14NDS    201408",
+  "sha256_raw": "3f5a0e5a7376bace74621ea388b609f3f4ca9bb93d55a688e3e9c7b53530eeab",
+  "sha256_records": "18395892a70138047b03709d5d7bf163f43372b8703ea1539d43fbce48671184",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=210PO&dsid=210bi+bM+decay+%285.012+d%29"
+ },
+ "210TL__214bi_a_decay_19.9_m.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$",
+  "identification": "210TL    214BI A DECAY (19.9 M)        1960WA14                  14NDS    201408",
+  "sha256_raw": "bdb1a4a0cff583dfa8e19945de8498626379b61be5c62f98d7a6b8b475b3c1d4",
+  "sha256_records": "fc5f563efc10abf5d6e61cc395e0102224be6ab5b1bf849e7368805e55f503ff",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=210TL&dsid=214bi+a+decay+%2819.9+m%29"
+ },
+ "214BI__214pb_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$",
+  "identification": "214BI    214PB B- DECAY                1991Be06                  21NDS    202106",
+  "sha256_raw": "a8ce388aac8eda8cffcfd6560bba74ffe0423e9e103bf2fd14d62649a45a371d",
+  "sha256_records": "bca4b9402aab21218e3ea076909772fec3595bc29fd8bf5c7a685fc5406cd826",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=214BI&dsid=214pb+bM+decay"
+ },
+ "214BI__218at_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$",
+  "identification": "214BI    218AT A DECAY                 2019Cu02                  21NDS    202106",
+  "sha256_raw": "509fc007863dd98dc08cc666552a91eb48927ff49577bf8cd68bf740364c7e20",
+  "sha256_records": "bfe82efdef631854c5b86ac6f8f795dd0a06d64d0858c052b1fad0fe65e8f06f",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=214BI&dsid=218at+a+decay"
+ },
+ "214PB__218po_a_decay_3.097_m.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$",
+  "identification": "214PB    218PO A DECAY (3.097 M)       1958Wa16,1971Gr17         21NDS    202106",
+  "sha256_raw": "2d215d6759f6d2f608a474f48b1afaeb6be5101ecf96f797bf83822cadf6df2a",
+  "sha256_records": "77bd4de94412f2451a4df14bf9a1fc26861714ebf9e752006a82b1ad12c81b57",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=214PB&dsid=218po+a+decay+%283.097+m%29"
+ },
+ "214PO__214bi_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$",
+  "identification": "214PO    214BI B- DECAY                1994Mo06,1989Si17         21NDS    202106",
+  "sha256_raw": "60383eea8b625c9d8ec2e4d43666a1ec9e27143c085723beb3bc0b4a68a471c4",
+  "sha256_records": "265119438f73670ac125f40a6c33b468ee7bf6e2c60c9f4a4e08537e1946167c",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=214PO&dsid=214bi+bM+decay"
+ },
+ "214PO__218rn_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$",
+  "identification": "214PO    218RN A DECAY                                           21NDS    202106",
+  "sha256_raw": "2fa5fdcbadd14617328f3823b53c56513fe9bb09126fcf48545a0542575d2d38",
+  "sha256_records": "6853440b3efe76e2d81a94a883fb5a8c2b201c2941571a1b0762be30f0796ce2",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=214PO&dsid=218rn+a+decay"
+ },
+ "218PO__222rn_a_decay_3.8222_d.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Balraj Singh, M.S. Basunia, Murray Martin et al.,$",
+  "identification": "218PO    222RN A DECAY (3.8222 D)      1958WA16,1956MA28,1971GR1719NDS    201911",
+  "sha256_raw": "6f203ce5264fa3100c9b9a29cd489e9494a1794254dfad6440e92e657e20b886",
+  "sha256_records": "78be7bc69cfb79c2b97f51487d6c3d94fc644750dc7310ff83b56435452d3d3f",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=218PO&dsid=222rn+a+decay+%283.8222+d%29"
+ },
+ "222RN__226ra_a_decay_1603_y.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=Balraj Singh, M.S. Basunia, Jun Chen et al.,$",
+  "identification": "222RN    226RA A DECAY (1603 Y)        2017MA22,1963BA62,1971LO1923NDS    202310",
+  "sha256_raw": "d9c963015319a909551918330bf6f4cc3751c7990ec1012082fd1b7935fd0dc1",
+  "sha256_records": "23af9600e1747691670bed86837cfe0d99a06d20960d1888389ee99a325d4465",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=222RN&dsid=226ra+a+decay+%281603+y%29"
+ },
+ "226RA__230th_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=ERR$AUT=J. Tuli$DAT=18-DEC-2007$COM=typos observed by PNPI group$",
+  "identification": "226RA    230TH A DECAY                                           96NDS    199604",
+  "sha256_raw": "5cedc30e3928d91f788a4d56eaf7781796219e973cb659c218c455ad56825963",
+  "sha256_records": "0450001343b1fcb181e6e5af6cd3a88065abd3da8ebe0c5e014368c6b4f32820",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=226RA&dsid=230th+a+decay"
+ },
+ "230TH__234u_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=C. Morse$CIT=NDS 197, 259 (2024).$CUT=26-Sep-2023$",
+  "identification": "230TH    234U A DECAY                                            24NDS    202408",
+  "sha256_raw": "8ff2fa1b79477f676b6a981bd34d3c742e4cb00312d2107c5d25ba6c1bf6ee84",
+  "sha256_records": "4214d5cccc95f7a969633a8866309934225fce4e279322ccc29b82bc4104694d",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=230TH&dsid=234u+a+decay"
+ },
+ "234PA__234pa_it_decay_1.159_m.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$",
+  "identification": "234PA    234PA IT DECAY (1.159 M)                                26NDS    202601",
+  "sha256_raw": "cd8b266d79dcae18ea9f3c20a50ef1174c0cc03e44d37dfbfc57ca29e5ef9d8a",
+  "sha256_records": "805ca038c57f6fd92c020a805ed4e38f56e14cdefa648555791632ad2b26a999",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=234PA&dsid=234pa+it+decay+%281.159+m%29"
+ },
+ "234PA__234th_bM_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$",
+  "identification": "234PA    234TH B- DECAY                                          26NDS    202601",
+  "sha256_raw": "c72c943001f96279d30b92c8e09c0e58060d9e9d8bb669be586d14baef525a76",
+  "sha256_records": "3637ccb4de0cff30b8544b535d56d4fe69433fe271b50641c60fa6a702f8222e",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=234PA&dsid=234th+bM+decay"
+ },
+ "234TH__238u_a_decay.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$",
+  "identification": "234TH    238U A DECAY                  2014Po02,2000Ga05,1959Ko5826NDS    202601",
+  "sha256_raw": "49f5a769f68f1a20660f2d9d28541f620dae2db99ba88c1f5ef1f9c58da6572c",
+  "sha256_records": "48a02872281017e80b13e9a285e8a7e367f7fa5749808ceb8c80602b953065aa",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=234TH&dsid=238u+a+decay"
+ },
+ "234U__234pa_bM_decay_1.159_m.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$",
+  "identification": "234U     234PA B- DECAY (1.159 M)      1963Bj02,1967Wa09,1975Ar2326NDS    202601",
+  "sha256_raw": "21143322cd06785f93e01b34c0a39be0feaf88033e4952ff37a44dd25ef3314f",
+  "sha256_records": "3d9fb2756624a8b241c86bdd546b578a044c723e05617ea8a65d4d4330f113c9",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=234U&dsid=234pa+bM+decay+%281.159+m%29"
+ },
+ "234U__234pa_bM_decay_6.70_h.ens": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "history": "TYP=FUL$AUT=S. Ota$CIT=NDS 207, 351 (2026)$CUT=1-Dec-2023$",
+  "identification": "234U     234PA B- DECAY (6.70 H)       1986AR05,1968BJ06         26NDS    202601",
+  "sha256_raw": "038dba062823eddf15eee3c65b08a6dbb35caf73fae9ccb8a25e71ded7a7f51d",
+  "sha256_records": "b90190191b32ce8d590c79aa8de258d77bdd70e7de6823a148e819389c79bd1c",
+  "url": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?nucleus=234U&dsid=234pa+bM+decay+%286.70+h%29"
+ },
+ "iaea_206hg_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "dc735cd7898d7967365f2a7beba856f8dd522ab5bc8f58bbb6bfd0d69995099f",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=206hg&rad_types=g"
+ },
+ "iaea_206hg_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "8c3a55a70d94caa4b4b3e26721df9587d7dffcd33a8a4b502e9ed32351b93902",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=206hg&rad_types=x"
+ },
+ "iaea_206tl_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "eb580c674b8bf6ad95ff4cd578b250335bbe2f627014066a99ce7c3924242d4d",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=206tl&rad_types=g"
+ },
+ "iaea_206tl_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "27a5667484af9d1bc130063e5888f1f1ea8ff36be4c8c2420ec146f5e7609792",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=206tl&rad_types=x"
+ },
+ "iaea_210bi_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "3eb95fff219eec7105e51a78bdd34a5b6f1a3763438c5bbe1f1ffc5ac2beb912",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210bi&rad_types=g"
+ },
+ "iaea_210bi_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "bd51b45e048c05d5fc0bee9ae2edd705d7b42ca56dd5a3fc9d28e4357ae16538",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210bi&rad_types=x"
+ },
+ "iaea_210pb_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "cff66ad65508b2f40395ee9fe434048d1d02d33c82141d1f3f49a77174cc8a26",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210pb&rad_types=g"
+ },
+ "iaea_210pb_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "8c87ad4e87ea0cff65fab6b1540ba87a15d6d794cfa35ae1c3760ed589ce0ef9",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210pb&rad_types=x"
+ },
+ "iaea_210po_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "bf9a81e18cb25368f12dca9bd74c42f0704617c8ed55bfa8d7a42b3706b94133",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210po&rad_types=g"
+ },
+ "iaea_210po_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "6e3d04bd5c40aecd78a5cd8a431b37ed57046b7430ee35e8056c4792115aa275",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210po&rad_types=x"
+ },
+ "iaea_210tl_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "eedb09ee02501040591f1b2d6c0f672023e2333a4d9bbeb7481f8f9045976585",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210tl&rad_types=g"
+ },
+ "iaea_210tl_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "219b1e7adb32de402fdc3325f270d77b72ff35db34e402af6455eadff64c8082",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=210tl&rad_types=x"
+ },
+ "iaea_214bi_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "a61f0e783c4d95d42af356afdd617381c5930d8796607db24eaaf83ada7209db",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214bi&rad_types=g"
+ },
+ "iaea_214bi_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "895847d5eff5f556bce0aa20f8f879506e6387d128def18083588293e0ea156d",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214bi&rad_types=x"
+ },
+ "iaea_214pb_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "712f00682e631203f345c2041f3287f566bd794972395e44c63b06847d8bbb20",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214pb&rad_types=g"
+ },
+ "iaea_214pb_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "218d6f2f3c6204b2a94d3b1db50ba8e41ee8a8b61320a2215ed2e341147cc577",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214pb&rad_types=x"
+ },
+ "iaea_214po_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "da74ee450c32e8a2ed423b99a1530beeaee6cd4fcd9ea39a1a35a10e053b682f",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214po&rad_types=g"
+ },
+ "iaea_214po_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "b65e7ddcde1f61c74581754b3d50be8e8612e0bed5219ae157242913f9dfec6e",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=214po&rad_types=x"
+ },
+ "iaea_218at_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "9a5557d8492993b7d74639918ccf9f737e9c37080b3739a09e176ca5892cc9ea",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218at&rad_types=g"
+ },
+ "iaea_218at_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218at&rad_types=x"
+ },
+ "iaea_218po_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218po&rad_types=g"
+ },
+ "iaea_218po_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218po&rad_types=x"
+ },
+ "iaea_218rn_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "c1f41684037c4a1dd98961f8d1f85da498bb6f4f7a312771948abd731c59d6cb",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218rn&rad_types=g"
+ },
+ "iaea_218rn_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "2a5b044bbff7b6656bb2cdc85a536a024147e5c57999f16a91b4f87e0c99b84c",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218rn&rad_types=x"
+ },
+ "iaea_222rn_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "d53f39e3f87a9eb55bdc4e271ac35c0f7937d547847c38dcfb9a25ab8b104e7e",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=222rn&rad_types=g"
+ },
+ "iaea_222rn_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "a244e999ad0672d043c6df5299cfdd5a7eb5aff6ed24ca49651ef5fb8c5429f3",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=222rn&rad_types=x"
+ },
+ "iaea_226ra_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "331bb17e5ca0979bb1cf6b70014626c94d6b02d1f2da53ff730aa057d1c4b023",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=226ra&rad_types=g"
+ },
+ "iaea_226ra_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "57afc05e2fbb4b487b6d3170464f3e1bfea0c6d17a999b27f1cb9833458bb531",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=226ra&rad_types=x"
+ },
+ "iaea_230th_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "8d63a003532ef295cb922dcb3fccbf37e0224d0ea5bfa0294c9c51ff470ce320",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=230th&rad_types=g"
+ },
+ "iaea_230th_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "5802e226f44398415c446cf8c707f778ae1c73c84c6f73603335d94024faa9ec",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=230th&rad_types=x"
+ },
+ "iaea_234pa_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "a27e29fb3aade178dff87ad57f5861fc89b64d04e4b2ea88287ea7135c09f261",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234pa&rad_types=g"
+ },
+ "iaea_234pa_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "5fb4b1dbd8372a2a5624d11e67045a228df11487b0246c25414c5390c0f699e3",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234pa&rad_types=x"
+ },
+ "iaea_234th_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "2a5480f025ce05af8a9db825e8ead90135a4a2ffea6373d76abbf363669854b1",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234th&rad_types=g"
+ },
+ "iaea_234th_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "f8f404c3ba59ffdbb81f78f7be2edced90b70988bd5f271c4c9d2de9a70d0687",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234th&rad_types=x"
+ },
+ "iaea_234u_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "e77c66435c0e697971837619ef5d86418d0ec97a50e82899c592922a64cf09c3",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234u&rad_types=g"
+ },
+ "iaea_234u_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "ed9573a73b6504fc6215cc6966da611134158ce6f3fb84cadbb77a184c0f1ada",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234u&rad_types=x"
+ },
+ "iaea_238u_g.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "c794b0228e020cf70284e1c0f30e8521bd16a19b06883dea62686bb0db0a85b1",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=238u&rad_types=g"
+ },
+ "iaea_238u_x.csv": {
+  "fetched_utc": "2026-10-02T19:49:01Z",
+  "sha256_raw": "07f8fe4ec1dc27a322be2a85cfdee4b5a6859467d9d7fc1911b8ccfc02a1b2a5",
+  "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=238u&rad_types=x"
+ }
+}

@@ -1,0 +1,28 @@
+210PO    210BI B- DECAY (5.012 D)      1971BE01                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C            1971Be01: Measured internal bremsstrahlung (IBS) at          
+210PO2C  7 angles (THETA=15 DEG to 120 DEG) via (B)-(IBS) coin. Others:         
+210PO3C  1966Mu08, 1969Fl02, 1983El09.                                          
+210PO C            1977Sc07: XLA/XLB/XLG exp=2.41 19/2.37 19/0.44 4; XL/Xb-     
+210PO2C  exp=5.1E-4 5, from L-shell autoionization in B- decay. Other: 1954Bo01.
+210BI  P 0.0         1-                5.012 D   5              1162.2    8     
+210PO  N                       1.0       1.0                                    
+210PO  L 0.0         0+                138.376 D 2                              
+210PO CL J,T$From Adopted Levels                                                
+210PO  B 1161.5    15 100                8.0                                    
+210POS B EAV=   389.0  4$                                                       
+210PO CB E         from 1967Hs01; F-K, shape factor analyses; semi detector.    
+210PO2CB Other values: 1155 5 (1954Pl30), 1160.5 5 (1962Da03); 1162.1 8         
+210PO3CB (1995AU04).                                                            
+210PO4CB see also 1939Fl02, 1940Ne04, 1949La06, 1953Ba80, 1955Li02, 1969Fl02.   
+210PO CB           Measured longitudinal pol (-v/c)=0.718 24 for EB=900 KEV     
+210PO2CB (1977Po08); pol(-v/c)=0.70 7, 0.70 5, 0.71 5 for EB=150-, 220- and     
+210PO3CB 300 KEV, respectively (1980Ri07).                                      
+210PO4CB Others: 1958Ge34, 1958Bu09, 1959Al01, 1959We31, 1961Ul01, 1964Sc11,    
+210POxCB 1965Cu04.                                                              
+210PO CB           BETA shape factor and longitudinal pol data of others        
+210PO2CB analyzed (1974Be23)                                                    
+210PO CB           BETA anisotropy via pol 210BI decay studied (1973NaYV)       
+210PO CB           BETA transition proceeds from CONF=((P,1H9/2) (N,2G9/2))     
+210PO2CB to CONF=(P,1H9/2,2) predominantly                                      

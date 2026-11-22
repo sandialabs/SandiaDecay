@@ -1,0 +1,36 @@
+{
+  "description": "U-238 decay chain: SandiaDecay transitions and the ENSDF decay datasets that evaluate them. 'nucleus'+'dsid' address NuDat3's getdecaydataset.jsp; 'iaea' + 'iaea_parent_level' select rows of the IAEA relnsd decay_rads CSV (an independent, sometimes older, serving of ENSDF).",
+  "root": "U238",
+  "transitions": [
+    {"parent": "U238", "child": "Th234", "mode": "a", "nucleus": "234TH", "dsid": "238u a decay", "iaea": "238u", "iaea_parent_level": 0.0},
+    {"parent": "Th234", "child": "Pa234m", "mode": "b-", "nucleus": "234PA", "dsid": "234th bM decay", "iaea": "234th", "iaea_parent_level": 0.0},
+    {"parent": "Pa234m", "child": "U234", "mode": "b-", "nucleus": "234U", "dsid": "234pa bM decay (1.159 m)", "iaea": "234pa", "iaea_parent_level": 73.92},
+    {"parent": "Pa234m", "child": "Pa234", "mode": "it", "nucleus": "234PA", "dsid": "234pa it decay (1.159 m)", "iaea": "234pa", "iaea_parent_level": 73.92},
+    {"parent": "Pa234", "child": "U234", "mode": "b-", "nucleus": "234U", "dsid": "234pa bM decay (6.70 h)", "iaea": "234pa", "iaea_parent_level": 0.0},
+    {"parent": "U234", "child": "Th230", "mode": "a", "nucleus": "230TH", "dsid": "234u a decay", "iaea": "234u", "iaea_parent_level": 0.0},
+    {"parent": "Th230", "child": "Ra226", "mode": "a", "nucleus": "226RA", "dsid": "230th a decay", "iaea": "230th", "iaea_parent_level": 0.0},
+    {"parent": "Ra226", "child": "Rn222", "mode": "a", "nucleus": "222RN", "dsid": "226ra a decay (1603 y)", "iaea": "226ra", "iaea_parent_level": 0.0},
+    {"parent": "Rn222", "child": "Po218", "mode": "a", "nucleus": "218PO", "dsid": "222rn a decay (3.8222 d)", "iaea": "222rn", "iaea_parent_level": 0.0},
+    {"parent": "Po218", "child": "Pb214", "mode": "a", "nucleus": "214PB", "dsid": "218po a decay (3.097 m)", "iaea": "218po", "iaea_parent_level": 0.0},
+    {"parent": "Po218", "child": "At218", "mode": "b-", "nucleus": null, "dsid": null, "iaea": null},
+    {"parent": "At218", "child": "Bi214", "mode": "a", "nucleus": "214BI", "dsid": "218at a decay", "iaea": "218at", "iaea_parent_level": 0.0},
+    {"parent": "At218", "child": "Rn218", "mode": "b-", "nucleus": null, "dsid": null, "iaea": null},
+    {"parent": "Rn218", "child": "Po214", "mode": "a", "nucleus": "214PO", "dsid": "218rn a decay", "iaea": "218rn", "iaea_parent_level": 0.0},
+    {"parent": "Pb214", "child": "Bi214", "mode": "b-", "nucleus": "214BI", "dsid": "214pb bM decay", "iaea": "214pb", "iaea_parent_level": 0.0},
+    {"parent": "Bi214", "child": "Po214", "mode": "b-", "nucleus": "214PO", "dsid": "214bi bM decay", "iaea": "214bi", "iaea_parent_level": 0.0},
+    {"parent": "Bi214", "child": "Tl210", "mode": "a", "nucleus": "210TL", "dsid": "214bi a decay (19.9 m)", "iaea": "214bi", "iaea_parent_level": 0.0},
+    {"parent": "Po214", "child": "Pb210", "mode": "a", "nucleus": "210PB", "dsid": "214po a decay", "iaea": "214po", "iaea_parent_level": 0.0},
+    {"parent": "Tl210", "child": "Pb210", "mode": "b-", "nucleus": "210PB", "dsid": "210tl bM decay (1.30 m)", "iaea": "210tl", "iaea_parent_level": 0.0},
+    {"parent": "Pb210", "child": "Bi210", "mode": "b-", "nucleus": "210BI", "dsid": "210pb bM decay", "iaea": "210pb", "iaea_parent_level": 0.0},
+    {"parent": "Pb210", "child": "Hg206", "mode": "a", "nucleus": "206HG", "dsid": "210pb a decay", "iaea": "210pb", "iaea_parent_level": 0.0},
+    {"parent": "Bi210", "child": "Po210", "mode": "b-", "nucleus": "210PO", "dsid": "210bi bM decay (5.012 d)", "iaea": "210bi", "iaea_parent_level": 0.0},
+    {"parent": "Bi210", "child": "Tl206", "mode": "a", "nucleus": "206TL", "dsid": "210bi a decay (5.012 d)", "iaea": "210bi", "iaea_parent_level": 0.0},
+    {"parent": "Po210", "child": "Pb206", "mode": "a", "nucleus": "206PB", "dsid": "210po a decay", "iaea": "210po", "iaea_parent_level": 0.0},
+    {"parent": "Hg206", "child": "Tl206", "mode": "b-", "nucleus": "206TL", "dsid": "206hg bM decay", "iaea": "206hg", "iaea_parent_level": 0.0},
+    {"parent": "Tl206", "child": "Pb206", "mode": "b-", "nucleus": "206PB", "dsid": "206tl bM decay", "iaea": "206tl", "iaea_parent_level": 0.0}
+  ],
+  "fix_scope": ["U238", "Th234", "Pa234m", "Pa234", "U234"],
+  "ensdf_exclude": [
+    {"parent": "Th234", "child": "Pa234m", "mode": "b-", "energies": [73.92], "reason": "The Th-234 beta-minus dataset lists the 73.92 keV IT gamma of Pa-234m (multiply placed, '*'); SandiaDecay emits it from the Pa234m->Pa234 IT transition, so counting it here too would double it."}
+  ]
+}

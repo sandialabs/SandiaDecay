@@ -1,0 +1,13 @@
+206HG    210PB A DECAY                                           25NDS    202503
+206HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 201, 346 (2025)$CUT=21-Jan-2025$       
+206HG cA HF$Using r{-0}({+206}Hg)=1.449 {I21}, so that HF=1.0                   
+206HG  N                       1.9E-8  4                                        
+210PB  P 0.0         0+                22.20 Y   22             3792      20    
+210PB cP T$From 2003Br13                                                        
+210PB cP $Q(|a) from 2021Wa16                                                   
+210PB cP $%|a is weighted average of 1.7|*10{+-6} {I3} (1962Ka27), 2.7|*10{+-6} 
+210PBxcP {I6} (1964Wo05)                                                        
+206HG  L 0.0         0+                8.32 M    13                             
+206HG cL T$From adopted levels                                                  
+206HG  A 3720      20 100        1.0                                            
+206HG cA E$From 1962Ka27                                                        

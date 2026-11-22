@@ -24,6 +24,9 @@ target_include_directories( cascade_enrich PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} )
 add_executable( enrich_cascade_data enrich_cascade_data.cpp )
 target_link_libraries( enrich_cascade_data cascade_enrich )
 target_include_directories( enrich_cascade_data PUBLIC ${RAPID_XML_DIR} )
+# Default location of mixing_ratio_signs.tsv (see make_mixing_sign_table.py).
+target_compile_definitions( enrich_cascade_data PRIVATE
+  CASCADE_ENRICH_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}" )
 
 # Unit tests.
 enable_testing()
