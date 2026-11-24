@@ -57,8 +57,9 @@ fixes this from the ENSDF decay dataset of each transition:
   `ensdf-conflict`;
 - an edge claimed by an ENSDF-placed gamma is taken from a matcher-only one; ENSDF-placed gammas that
   still share an edge are all rejected, as the matcher does;
-- an `e0` row is a select row for a line the decay dataset lists as a pure E0 transition (no photon
-  intensity), on GEANT4's photon-free E0 edge. The enricher marks it `e0Verified`: SandiaDecay keeps its
+- an `e0` row is a select row for a line the decay dataset lists as a pure E0 transition that emits no
+  photon (RI blank, an upper limit, or between two J = 0 levels: I-118 957 keV gives RI = TI), on
+  GEANT4's photon-free E0 edge. The enricher marks it `e0Verified`: SandiaDecay keeps its
   intensity as level flux (CeeLo uses it) but emits no photon. Before, SandiaDecay emitted 204 such
   "photons", e.g. Pa-230 634.9 keV at 0.27 per decay, Nb-98 734.6 keV 0.26, Tl-184 375.2 keV 0.17;
 - where GEANT4 lists one edge twice, as a pure and as a mixed multipole (Ne-22 3181.66 keV), the mixed

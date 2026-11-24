@@ -72,8 +72,9 @@
                    2026) and Th-230 634.9 keV [E0] following U-234 alpha
                    decay (NDS 197, 2024). It is also set where the ENSDF decay
                    dataset (NNDC distribution of 5-Nov-2026) lists the line as a
-                   pure E0 transition with no photon intensity and it sits on
-                   GEANT4's photon-free E0 edge; its intensity is then the
+                   pure E0 transition with no photon (RI blank, an upper limit,
+                   or between two J = 0 levels) and it sits on GEANT4's
+                   photon-free E0 edge; its intensity is then the
                    transition intensity, and no photon is emitted.
    fl, tl          "from level" and "to level": indices of the nuclear levels
                    (in the GEANT4 progeny level scheme) that this gamma
@@ -213645,7 +213646,6 @@
 		<gamma energy="524.40" id="9" intensity="8.4216E-03" iccTotal="0.008368" iccK="0.00725171" mult="3" fl="7" tl="3">
 			<coincidentGamma id="4" intensity="0.968321" a2="0" a4="0"/>
 			<coincidentGamma id="1" intensity="0.986066"/>
-			<coincidentGamma id="15" intensity="0.00916522"/>
 		</gamma>
 		<gamma energy="528.40" intensity="1.2441E-03"/>
 		<gamma energy="545.00" id="0" intensity="1.0048E-01" iccTotal="0.006421" iccK="0.00548418" mult="403" delta="17" fl="4" tl="1">
@@ -213656,11 +213656,7 @@
 			<coincidentGamma id="1" intensity="0.726694"/>
 			<coincidentGamma id="2" intensity="0.269503" a2="0.102041" a4="0.00907029"/>
 		</gamma>
-		<gamma energy="560.00" intensity="9.5700E-05">
-			<coincidentGamma id="4" intensity="0.968321"/>
-			<coincidentGamma id="1" intensity="0.986066"/>
-			<coincidentGamma id="15" intensity="0.00916522"/>
-		</gamma>
+		<gamma energy="560.00" intensity="9.5700E-05" iccTotal="3.1E+20" iccK="2.76644E+20" mult="1" e0Verified="1" fl="8" tl="3"/>
 		<gamma energy="600.60" id="3" intensity="8.0388E-02" iccTotal="0.004943" iccK="0.00423319" mult="4" fl="6" tl="1">
 			<coincidentGamma id="1" intensity="0.995187" a2="0.102041" a4="0.00907029"/>
 		</gamma>
@@ -213711,7 +213707,6 @@
 			<coincidentGamma id="10" intensity="0.75236"/>
 			<coincidentGamma id="2" intensity="0.0106555"/>
 			<coincidentGamma id="11" intensity="0.0924405"/>
-			<coincidentGamma id="15" intensity="0.00104418"/>
 		</gamma>
 		<gamma energy="869.70" intensity="2.8710E-03" fl="16" tl="4">
 			<coincidentGamma id="0" intensity="0.72555"/>
@@ -213724,12 +213719,11 @@
 		<gamma energy="905.70" id="13" intensity="2.3925E-03" fl="12" tl="3">
 			<coincidentGamma id="4" intensity="0.968321"/>
 			<coincidentGamma id="1" intensity="0.986066"/>
-			<coincidentGamma id="15" intensity="0.00916522"/>
 		</gamma>
 		<gamma energy="911.60" intensity="3.0624E-03" iccTotal="0.001779" iccK="0.00153706" mult="4" fl="8" tl="1">
 			<coincidentGamma id="1" intensity="0.995187" a2="0.357143" a4="1.14286"/>
 		</gamma>
-		<gamma energy="957.00" id="15" intensity="2.2011E-04"/>
+		<gamma energy="957.00" id="15" intensity="2.2011E-04" iccTotal="9.5E+19" iccK="8.48635E+19" mult="1" e0Verified="1" fl="3" tl="0"/>
 		<gamma energy="1018.00" intensity="3.4452E-03" fl="27" tl="7">
 			<coincidentGamma id="8" intensity="0.0385169"/>
 			<coincidentGamma id="4" intensity="0.110319"/>
@@ -213739,7 +213733,6 @@
 			<coincidentGamma id="10" intensity="0.75236"/>
 			<coincidentGamma id="2" intensity="0.0106555"/>
 			<coincidentGamma id="11" intensity="0.0924405"/>
-			<coincidentGamma id="15" intensity="0.00104418"/>
 		</gamma>
 		<gamma energy="1023.20" intensity="5.3592E-03" iccTotal="0.001736" iccK="0.00150858" mult="3" fl="19" tl="6">
 			<coincidentGamma id="3" intensity="0.995081" a2="0.196429" a4="0"/>
@@ -213799,7 +213792,6 @@
 			<coincidentGamma id="13" intensity="0.0892857"/>
 			<coincidentGamma id="2" intensity="0.043313"/>
 			<coincidentGamma id="14" intensity="0.75"/>
-			<coincidentGamma id="15" intensity="0.000818323"/>
 		</gamma>
 		<gamma energy="1414.90" intensity="1.5982E-02" fl="16" tl="1">
 			<coincidentGamma id="1" intensity="0.995187"/>
@@ -213810,7 +213802,7 @@
 			<coincidentGamma id="2" intensity="0.269503"/>
 		</gamma>
 		<gamma energy="1482.00" id="11" intensity="6.8904E-03" iccTotal="0.0007665" iccK="0.000666932" mult="3" fl="7" tl="0"/>
-		<gamma energy="1517.00" intensity="8.6130E-06"/>
+		<gamma energy="1517.00" intensity="8.6130E-06" iccTotal="2.8E+19" iccK="2.50152E+19" mult="1" e0Verified="1" fl="8" tl="0"/>
 		<gamma energy="1524.00" intensity="2.3925E-03" fl="34" tl="6">
 			<coincidentGamma id="3" intensity="0.995081"/>
 			<coincidentGamma id="1" intensity="0.995187"/>
@@ -213834,7 +213826,6 @@
 			<coincidentGamma id="10" intensity="0.75236"/>
 			<coincidentGamma id="2" intensity="0.0106555"/>
 			<coincidentGamma id="11" intensity="0.0924405"/>
-			<coincidentGamma id="15" intensity="0.00104418"/>
 		</gamma>
 		<gamma energy="1895.50" intensity="6.0291E-03" fl="27" tl="1">
 			<coincidentGamma id="1" intensity="0.995187"/>
@@ -213870,7 +213861,7 @@
 		<xray energy="31.237" intensity="5.3E-05" assignment="Kb5"/>
 		<xray energy="31.704" intensity="0.00167" assignment="Kb2"/>
 		<xray energy="31.774" intensity="0.000255" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 528.40(I=0.00124,neartol); 3 SD gammas below detectable threshold T=0.000776/decay: 560.0 957.0 1517.0; G4-listed-not-in-SD[keV]: 526.82(rI=23); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 528.40(I=0.00124,neartol); G4-listed-not-in-SD[keV]: 526.82(rI=23); -->
 	</transition>
 	<transition parent="I118m" child="Te118" mode="b+" branchRatio="1">
 		<electronCapture energy="3744.20" intensity="2.6000E-03" logFT="6.940" ecK="0.858036" lvl="44"/>
@@ -301853,11 +301844,9 @@
 		<gamma energy="253" intensity="0" iccTotal="0.0842" iccK="0.0662822" mult="4" fl="7" tl="4">
 			<coincidentGamma id="0" intensity="0.859302"/>
 			<coincidentGamma id="11" intensity="0.996457" a2="0" a4="0"/>
-			<coincidentGamma id="14" intensity="0.000631682"/>
 		</gamma>
 		<gamma energy="253" intensity="0">
 			<coincidentGamma id="11" intensity="0.99936647303941251"/>
-			<coincidentGamma id="14" intensity="0.0006335269605874848"/>
 			<coincidentGamma id="0" intensity="0.858562262061351"/>
 		</gamma>
 		<gamma energy="399.7" id="3" intensity="0.26" iccTotal="0.0203" iccK="0.0167069" mult="4" fl="2" tl="1">
@@ -301892,7 +301881,7 @@
 		<gamma energy="931.6" intensity="0.04" iccTotal="0.00241" iccK="0.00205862" mult="304" delta="4.2" fl="5" tl="1">
 			<coincidentGamma id="0" intensity="0.859106529209622" a2="-0.196965" a4="-0.0772532"/>
 		</gamma>
-		<gamma energy="1052" id="14" intensity="7.1E-05"/>
+		<gamma energy="1052" id="14" intensity="7.1E-05" iccTotal="2.239E+10" iccK="1.98174E+10" mult="1" e0Verified="1" fl="4" tl="0"/>
 		<gamma energy="1094.1" intensity="0.014" fl="10" tl="2">
 			<coincidentGamma id="0" intensity="0.859106529209622"/>
 			<coincidentGamma id="3" intensity="0.98010389101244733"/>
@@ -301927,7 +301916,7 @@
 		<positron energy="7358.60" intensity="0.0465" logFT="5.85"/>
 		<positron energy="7621.40" intensity="0.162" logFT="5.38"/>
 		<positron energy="8021.00" intensity="0.493" logFT="5"/>
-		<!-- cascade-match: 1 SD gammas below detectable threshold T=0.000859/decay: 1052.0; 3 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 869.40(rI=56) 531.73(rI=7.1) 442.70(rI=20) 1105.01(rI=18) 1282.03(rI=9.4) 808.00(rI=100); -->
+		<!-- cascade-match: 3 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 869.40(rI=56) 531.73(rI=7.1) 442.70(rI=20) 1105.01(rI=18) 1282.03(rI=9.4) 808.00(rI=100); -->
 	</transition>
 	<transition branchRatio="1" child="Ce130" mode="ec" parent="Pr130">
 		<gamma energy="253.7" id="0" intensity="1" iccTotal="0.084" iccK="0.06615" mult="4" fl="4" tl="0"/>
@@ -353848,7 +353837,6 @@
 			<coincidentGamma id="73" intensity="0.17311" a2="0" a4="0"/>
 			<coincidentGamma id="71" intensity="0.033694"/>
 			<coincidentGamma id="51" intensity="0.121628"/>
-			<coincidentGamma id="21" intensity="0.0220992"/>
 			<coincidentGamma id="0" intensity="0.139152"/>
 			<coincidentGamma id="43" intensity="0.0219027"/>
 			<coincidentGamma id="60" intensity="0.279527"/>
@@ -353875,7 +353863,6 @@
 			<coincidentGamma id="73" intensity="0.17311" a2="0" a4="0"/>
 			<coincidentGamma id="71" intensity="0.033694"/>
 			<coincidentGamma id="51" intensity="0.121628"/>
-			<coincidentGamma id="21" intensity="0.0220992"/>
 			<coincidentGamma id="0" intensity="0.139152"/>
 			<coincidentGamma id="43" intensity="0.0219027"/>
 			<coincidentGamma id="60" intensity="0.279527"/>
@@ -353934,10 +353921,7 @@
 			<coincidentGamma id="0" intensity="0.132546"/>
 			<coincidentGamma id="71" intensity="0.646314" a2="-0.025" a4="0"/>
 		</gamma>
-		<gamma energy="665.8" id="21" intensity="5.82E-05">
-			<coincidentGamma id="43" intensity="0.991107"/>
-			<coincidentGamma id="0" intensity="0.203705"/>
-		</gamma>
+		<gamma energy="665.8" id="21" intensity="5.82E-05" iccTotal="1.6E+19" iccK="1.40352E+19" mult="1" e0Verified="1" fl="31" tl="5"/>
 		<gamma energy="707.1" id="22" intensity="0.0006499" iccTotal="0.00224" iccK="0.00191654" mult="2" fl="69" tl="14">
 			<coincidentGamma id="58" intensity="0.000297366"/>
 			<coincidentGamma id="51" intensity="0.00119096"/>
@@ -354270,7 +354254,7 @@
 		<xray energy="49.038" intensity="0.000196" assignment="Kb5"/>
 		<xray energy="49.959" intensity="0.0042" assignment="Kb2"/>
 		<xray energy="50.099" intensity="0.00161" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 963.00(I=0.00034,neartol); 1 SD gammas below detectable threshold T=0.000102/decay: 665.8; G4-listed-not-in-SD[keV]: 987.95(rI=45) 532.48(rI=31) 651.05(rI=5.6) 569.77(rI=11) 579.84(rI=39.6) 673.69(rI=50) 698.40(rI=72) 1738.87(rI=100) 484.75(rI=22) 608.80(rI=20.9) 697.13(rI=14.8) 721.84(rI=9) 1762.31(rI=100) 793.86(rI=7.7) 912.56(rI=23) 1962.05(rI=56) 456.60(rI=18) 526.95(rI=100) 587.32(rI=8.1) 1707.27(rI=64) 796.06(rI=7.4) 1765.95(rI=17.9) 1965.16(rI=100) 2054.13(rI=9.7) 601.78(rI=33.9) ...; -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 963.00(I=0.00034,neartol); G4-listed-not-in-SD[keV]: 987.95(rI=45) 532.48(rI=31) 651.05(rI=5.6) 569.77(rI=11) 579.84(rI=39.6) 673.69(rI=50) 698.40(rI=72) 1738.87(rI=100) 484.75(rI=22) 608.80(rI=20.9) 697.13(rI=14.8) 721.84(rI=9) 1762.31(rI=100) 793.86(rI=7.7) 912.56(rI=23) 1962.05(rI=56) 456.60(rI=18) 526.95(rI=100) 587.32(rI=8.1) 1707.27(rI=64) 796.06(rI=7.4) 1765.95(rI=17.9) 1965.16(rI=100) 2054.13(rI=9.7) 601.78(rI=33.9) ...; -->
 		<levelFeed lvl="0" probability="0.3220810886" q="2452"/>
 		<levelFeed lvl="5" probability="0.01288304354" q="1402.513"/>
 		<levelFeed lvl="8" probability="0.04126713948" q="1283.814"/>
@@ -443049,7 +443033,6 @@
 		<gamma energy="177.9" intensity="0.00062"/>
 		<gamma energy="182.3" id="4" intensity="0.000992" iccTotal="0.344" iccK="0.212317" mult="4" fl="10" tl="6">
 			<coincidentGamma id="5" intensity="0.770826"/>
-			<coincidentGamma id="62" intensity="0.00717606"/>
 			<coincidentGamma id="42" intensity="0.983121" a2="0" a4="0"/>
 		</gamma>
 		<gamma energy="192.14" id="5" intensity="0.62" iccTotal="0.288" iccK="0.182246" mult="4" fl="3" tl="0"/>
@@ -443074,7 +443057,6 @@
 			<coincidentGamma id="5" intensity="0.696063"/>
 			<coincidentGamma id="97" intensity="0.31487403538085329"/>
 			<coincidentGamma id="41" intensity="0.0969084" a2="0.25" a4="0"/>
-			<coincidentGamma id="62" intensity="0.000725339"/>
 			<coincidentGamma id="31" intensity="0.0203937"/>
 			<coincidentGamma id="27" intensity="0.138441" a2="0.0167582" a4="0"/>
 			<coincidentGamma id="43" intensity="0.0296341"/>
@@ -443082,7 +443064,6 @@
 			<coincidentGamma id="79" intensity="0.087827"/>
 		</gamma>
 		<gamma energy="268.31" id="10" intensity="0.001984" iccTotal="0.0974" iccK="0.0693488" mult="4" fl="14" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="-0.0218659" a4="0.00259151"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="0.102041" a4="0.00907029"/>
@@ -443115,7 +443096,6 @@
 			<coincidentGamma id="5" intensity="0.776398" a2="0.102041" a4="0.00907029"/>
 		</gamma>
 		<gamma energy="352.3" id="15" intensity="0.000434" iccTotal="0.01253" iccK="0.0105929" mult="2" fl="16" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="0.0153061" a4="0"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="-0.0714286" a4="0"/>
@@ -443138,7 +443118,6 @@
 			<coincidentGamma id="5" intensity="0.696063"/>
 			<coincidentGamma id="97" intensity="0.31487403538085329"/>
 			<coincidentGamma id="41" intensity="0.0969084"/>
-			<coincidentGamma id="62" intensity="0.000725339"/>
 			<coincidentGamma id="31" intensity="0.0203937"/>
 			<coincidentGamma id="27" intensity="0.138441"/>
 			<coincidentGamma id="43" intensity="0.0296341"/>
@@ -443190,7 +443169,6 @@
 		<gamma energy="415" intensity="0.000558"/>
 		<gamma energy="416.88" intensity="0.000744" iccTotal="0.02666" iccK="0.0207388" mult="4" fl="32" tl="14">
 			<coincidentGamma id="87" intensity="0.861562" a2="0.200437" a4="0.0926466"/>
-			<coincidentGamma id="62" intensity="1.95148e-05"/>
 			<coincidentGamma id="42" intensity="0.00267353"/>
 			<coincidentGamma id="12" intensity="0.013785" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="61" intensity="0.0231425"/>
@@ -443216,7 +443194,6 @@
 			<coincidentGamma id="5" intensity="0.696063"/>
 			<coincidentGamma id="97" intensity="0.31487403538085329"/>
 			<coincidentGamma id="41" intensity="0.0969084"/>
-			<coincidentGamma id="62" intensity="0.000725339"/>
 			<coincidentGamma id="31" intensity="0.0203937"/>
 			<coincidentGamma id="27" intensity="0.138441"/>
 			<coincidentGamma id="43" intensity="0.0296341"/>
@@ -443224,7 +443201,6 @@
 			<coincidentGamma id="79" intensity="0.087827"/>
 		</gamma>
 		<gamma energy="428.53" id="27" intensity="0.00372" iccTotal="0.029" iccK="0.0231449" mult="403" delta="1.5" fl="18" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="-0.00513007" a4="0.0645885"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="0.0239403" a4="0.22606"/>
@@ -443273,7 +443249,6 @@
 			<coincidentGamma id="64" intensity="0.326302" a2="0.25" a4="0"/>
 		</gamma>
 		<gamma energy="500.4" intensity="0.004278" iccTotal="0.033" iccK="0.0277695" mult="304" delta="0.5" fl="22" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="-0.0484842" a4="0.00678295"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="0.22626" a4="0.0237403"/>
@@ -443298,7 +443273,6 @@
 		</gamma>
 		<gamma energy="580.5" intensity="0.00031" iccTotal="5.468E+10" iccK="4.76974E+10" mult="1" fl="17" tl="6">
 			<coincidentGamma id="5" intensity="0.29584635101460688"/>
-			<coincidentGamma id="62" intensity="0.00444872127605973"/>
 			<coincidentGamma id="42" intensity="0.609474814820183"/>
 		</gamma>
 		<gamma energy="597.12" id="39" intensity="0.00093" iccTotal="0.2" iccK="0.16672" mult="103" fl="18" tl="7">
@@ -443309,7 +443283,6 @@
 		<gamma energy="599.8" intensity="0.00186"/>
 		<gamma energy="611.19" id="41" intensity="0.002604" iccTotal="0.00999" iccK="0.00811088" mult="4" fl="18" tl="6">
 			<coincidentGamma id="5" intensity="0.770826"/>
-			<coincidentGamma id="62" intensity="0.00717606"/>
 			<coincidentGamma id="42" intensity="0.983121" a2="0" a4="0"/>
 		</gamma>
 		<gamma energy="614.26" id="42" intensity="0.016988" iccTotal="0.00987" iccK="0.00801641" mult="4" fl="6" tl="3">
@@ -443331,7 +443304,6 @@
 		</gamma>
 		<gamma energy="676.8" intensity="0.001054" iccTotal="0.007868" iccK="0.00643838" mult="4" fl="91" tl="85"/>
 		<gamma energy="684.85" intensity="0.003348" iccTotal="0.01571" iccK="0.0132797" mult="3" fl="32" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="-0.0535714" a4="0"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="0.25" a4="0"/>
@@ -443376,7 +443348,6 @@
 		</gamma>
 		<gamma energy="763.9" intensity="0.000806" iccTotal="0.005972" iccK="0.0049269" mult="4" fl="26" tl="6">
 			<coincidentGamma id="5" intensity="0.770826"/>
-			<coincidentGamma id="62" intensity="0.00717606"/>
 			<coincidentGamma id="42" intensity="0.983121" a2="0" a4="0"/>
 		</gamma>
 		<gamma energy="777.45" intensity="0.00062" iccTotal="0.005745" iccK="0.00474422" mult="4" fl="15" tl="4">
@@ -443384,7 +443355,6 @@
 			<coincidentGamma id="14" intensity="0.952744" a2="0.200437" a4="0.0926466"/>
 		</gamma>
 		<gamma energy="780.7" intensity="0.000744" fl="37" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227"/>
 			<coincidentGamma id="79" intensity="0.616523"/>
@@ -443413,7 +443383,6 @@
 			<coincidentGamma id="139" intensity="0.052714924913116024"/>
 			<coincidentGamma id="12" intensity="0.00048802378861879166"/>
 			<coincidentGamma id="158" intensity="0.14935895392049542"/>
-			<coincidentGamma id="62" intensity="8.9975968924578291E-06"/>
 			<coincidentGamma id="31" intensity="0.012856546472198591"/>
 			<coincidentGamma id="6" intensity="3.4612226579019551E-05"/>
 			<coincidentGamma id="80" intensity="0.01060411515882782"/>
@@ -443430,7 +443399,7 @@
 		<gamma energy="796.85" id="61" intensity="0.011346" iccTotal="0.113" iccK="0.0948748" mult="104" fl="10" tl="3">
 			<coincidentGamma id="5" intensity="0.776398" a2="-0.0765306" a4="0.326531"/>
 		</gamma>
-		<gamma energy="806.2" id="62" intensity="0.000124"/>
+		<gamma energy="806.2" id="62" intensity="0.000124" iccTotal="1.39E+20" iccK="1.21361E+20" mult="1" e0Verified="1" fl="6" tl="0"/>
 		<gamma energy="814.75" id="63" intensity="0.011532" iccTotal="0.00202" iccK="0.00172064" mult="2" fl="16" tl="4">
 			<coincidentGamma id="5" intensity="0.776398"/>
 			<coincidentGamma id="14" intensity="0.952744" a2="-0.140306" a4="0"/>
@@ -443439,7 +443408,6 @@
 		<gamma energy="831.02" intensity="0.000806"/>
 		<gamma energy="834.4" intensity="0.001116" iccTotal="0.004922" iccK="0.00408083" mult="4" fl="31" tl="6">
 			<coincidentGamma id="5" intensity="0.770826"/>
-			<coincidentGamma id="62" intensity="0.00717606"/>
 			<coincidentGamma id="42" intensity="0.983121" a2="0" a4="0"/>
 		</gamma>
 		<gamma energy="851.19" id="67" intensity="0.04712" iccTotal="0.0056" iccK="0.00467824" mult="403" delta="1.2" fl="11" tl="3">
@@ -443480,7 +443448,6 @@
 		<gamma energy="968.3" intensity="0.000434"/>
 		<gamma energy="971.6" id="77" intensity="0.000806" iccTotal="0.003566" iccK="0.00297761" mult="4" fl="50" tl="14">
 			<coincidentGamma id="87" intensity="0.861562" a2="0.200437" a4="0.0926466"/>
-			<coincidentGamma id="62" intensity="1.95148e-05"/>
 			<coincidentGamma id="42" intensity="0.00267353"/>
 			<coincidentGamma id="12" intensity="0.013785" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="61" intensity="0.0231425"/>
@@ -443549,7 +443516,6 @@
 			<coincidentGamma id="64" intensity="0.326302"/>
 		</gamma>
 		<gamma energy="1239.8" id="101" intensity="0.001984" iccTotal="0.00367" iccK="0.00311216" mult="3" fl="50" tl="10">
-			<coincidentGamma id="62" intensity="0.000161251"/>
 			<coincidentGamma id="42" intensity="0.0220914"/>
 			<coincidentGamma id="61" intensity="0.191227" a2="-0.0535714" a4="0"/>
 			<coincidentGamma id="79" intensity="0.616523" a2="0.25" a4="0"/>
@@ -443560,7 +443526,6 @@
 		</gamma>
 		<gamma energy="1253.65" intensity="0.001178" fl="47" tl="6">
 			<coincidentGamma id="5" intensity="0.770826"/>
-			<coincidentGamma id="62" intensity="0.00717606"/>
 			<coincidentGamma id="42" intensity="0.983121"/>
 		</gamma>
 		<gamma energy="1262.4" intensity="0.000868"/>
@@ -443660,7 +443625,6 @@
 		</gamma>
 		<gamma energy="1867.25" intensity="0.002976" fl="61" tl="6">
 			<coincidentGamma id="5" intensity="0.29584635101460688"/>
-			<coincidentGamma id="62" intensity="0.00444872127605973"/>
 			<coincidentGamma id="42" intensity="0.609474814820183"/>
 		</gamma>
 		<gamma energy="1879.1" intensity="0.00124"/>
@@ -443812,7 +443776,7 @@
 		<xray energy="56.054" intensity="0.00066" assignment="Kb5"/>
 		<xray energy="57.142" intensity="0.0117" assignment="Kb2"/>
 		<xray energy="57.313" intensity="0.00345" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 104.60(I=0.000744,absent) 177.90(I=0.00062,absent) 240.00(I=0.00248,absent) 248.08(I=0.00229,absent) 359.10(I=0.00062,absent) 504.70(I=0.00446,absent) 599.80(I=0.00186,neartol) 667.40(I=0.00118,neartol) 703.90(I=0.00236,neartol) 831.02(I=0.000806,absent) 889.60(I=0.00124,edge-collision) 978.45(I=0.000868,absent) 1008.60(I=0.00124,neartol) 1052.45(I=0.00093,absent) 1132.90(I=0.00155,absent) 1206.90(I=0.000868,neartol) 1217.20(I=0.00118,neartol) 1225.90(I=0.0136,edge-collision) 1262.40(I=0.000868,neartol) 1303.30(I=0.00372,absent) 1311.85(I=0.00174,neartol) 1319.45(I=0.00167,absent) 1407.80(I=0.00174,absent) 1428.50(I=0.000806,neartol) 1453.70(I=0.00124,absent) ...; 10 SD gammas below detectable threshold T=0.00062/decay: 175.0 415.0 635.5 697.3 806.2 968.3 2656.0 2686.0 2838.0 3000.0; G4-listed-not-in-SD[keV]: 1225.40(rI=367) 618.68(rI=76) 1061.80(rI=100) 906.20(rI=100) 1026.00(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 104.60(I=0.000744,absent) 177.90(I=0.00062,absent) 240.00(I=0.00248,absent) 248.08(I=0.00229,absent) 359.10(I=0.00062,absent) 504.70(I=0.00446,absent) 599.80(I=0.00186,neartol) 667.40(I=0.00118,neartol) 703.90(I=0.00236,neartol) 831.02(I=0.000806,absent) 889.60(I=0.00124,edge-collision) 978.45(I=0.000868,absent) 1008.60(I=0.00124,neartol) 1052.45(I=0.00093,absent) 1132.90(I=0.00155,absent) 1206.90(I=0.000868,neartol) 1217.20(I=0.00118,neartol) 1225.90(I=0.0136,edge-collision) 1262.40(I=0.000868,neartol) 1303.30(I=0.00372,absent) 1311.85(I=0.00174,neartol) 1319.45(I=0.00167,absent) 1407.80(I=0.00174,absent) 1428.50(I=0.000806,neartol) 1453.70(I=0.00124,absent) ...; 9 SD gammas below detectable threshold T=0.00062/decay: 175.0 415.0 635.5 697.3 968.3 2656.0 2686.0 2838.0 3000.0; G4-listed-not-in-SD[keV]: 1225.40(rI=367) 618.68(rI=76) 1061.80(rI=100) 906.20(rI=100) 1026.00(rI=100); -->
 	</transition>
 	<transition branchRatio="1" child="Er159" mode="ec" parent="Tm159">
 		<gamma energy="38.32" id="0" intensity="0.02528" iccTotal="0.801" iccK="0" mult="2" fl="6" tl="5">
@@ -450696,7 +450660,6 @@
 			<coincidentGamma id="173" intensity="0.818594" a2="0.18375" a4="0"/>
 		</gamma>
 		<gamma energy="775.47" intensity="0.000469" iccTotal="0.01152" iccK="0.00974477" mult="3" fl="101" tl="38">
-			<coincidentGamma id="140" intensity="0.00095896946564885492"/>
 			<coincidentGamma id="91" intensity="3.0587972653793712E-06"/>
 			<coincidentGamma id="83" intensity="0.015982824427480918" a2="0" a4="0"/>
 			<coincidentGamma id="102" intensity="1.1597939631230114E-05"/>
@@ -450809,15 +450772,7 @@
 			<coincidentGamma id="2" intensity="0.10758"/>
 			<coincidentGamma id="172" intensity="0.532916" a2="0.000481325" a4="0.249519"/>
 		</gamma>
-		<gamma energy="926.6" id="84" intensity="0.000201">
-			<coincidentGamma id="2" intensity="0.192599"/>
-			<coincidentGamma id="98" intensity="0.982942"/>
-			<coincidentGamma id="29" intensity="0.00795905"/>
-			<coincidentGamma id="79" intensity="0.00365924"/>
-			<coincidentGamma id="13" intensity="0.000108996"/>
-			<coincidentGamma id="43" intensity="0.00013147"/>
-			<coincidentGamma id="172" intensity="0.00438232"/>
-		</gamma>
+		<gamma energy="926.6" id="84" intensity="0.000201" iccTotal="5E+19" iccK="4.3675E+19" mult="1" e0Verified="1" fl="76" tl="9"/>
 		<gamma energy="928.27" intensity="0.000536"/>
 		<gamma energy="934.9" intensity="0.000469"/>
 		<gamma energy="963.9" id="87" intensity="0.000335" iccTotal="0.04" iccK="0.033704" mult="304" fl="81" tl="10">
@@ -450974,7 +450929,6 @@
 			<coincidentGamma id="60" intensity="0.0611552" a2="0" a4="0"/>
 			<coincidentGamma id="98" intensity="0.0120232"/>
 			<coincidentGamma id="90" intensity="0.00116263"/>
-			<coincidentGamma id="84" intensity="0.012231"/>
 			<coincidentGamma id="108" intensity="0.220159" a2="0" a4="0"/>
 			<coincidentGamma id="16" intensity="0.0326161" a2="0" a4="0"/>
 			<coincidentGamma id="128" intensity="0.0518307"/>
@@ -450991,7 +450945,6 @@
 			<coincidentGamma id="105" intensity="0.00110513"/>
 			<coincidentGamma id="123" intensity="0.00176822"/>
 			<coincidentGamma id="134" intensity="0.000210605"/>
-			<coincidentGamma id="140" intensity="4.07623e-06"/>
 		</gamma>
 		<gamma energy="1373.9" intensity="0.000536"/>
 		<gamma energy="1378.5" intensity="0.000268" iccTotal="0.001776" iccK="0.00149965" mult="4" fl="15" tl="1">
@@ -451068,7 +451021,7 @@
 		<gamma energy="1696.86" intensity="0.002613" iccTotal="0.0048" iccK="0.00407376" mult="304" fl="39" tl="1">
 			<coincidentGamma id="2" intensity="0.194553" a2="0.25" a4="0"/>
 		</gamma>
-		<gamma energy="1702.1" intensity="0.000201" fl="29" tl="0"/>
+		<gamma energy="1702.1" intensity="0.000201" iccTotal="5.7E+18" iccK="4.98636E+18" mult="1" e0Verified="1" fl="30" tl="0"/>
 		<gamma energy="1714.1" intensity="0.0005226" fl="124" tl="10">
 			<coincidentGamma id="33" intensity="0.0118252"/>
 			<coincidentGamma id="102" intensity="0.538045"/>
@@ -451086,7 +451039,7 @@
 		<gamma energy="1750.2" intensity="0.000201" iccTotal="0.001133" iccK="0.000961237" mult="4" fl="44" tl="1">
 			<coincidentGamma id="2" intensity="0.194553" a2="0.357143" a4="1.14286"/>
 		</gamma>
-		<gamma energy="1765.8" id="140" intensity="0.000201"/>
+		<gamma energy="1765.8" id="140" intensity="0.000201" iccTotal="3.2E+19" iccK="2.79936E+19" mult="1" e0Verified="1" fl="38" tl="0"/>
 		<gamma energy="1783.6" id="141" intensity="0.00067" iccTotal="0.001554" iccK="0.00132012" mult="3" fl="47" tl="1">
 			<coincidentGamma id="2" intensity="0.194553" a2="-0.25" a4="0"/>
 		</gamma>
@@ -451347,7 +451300,7 @@
 		<xray energy="56.054" intensity="0.00123" assignment="Kb5"/>
 		<xray energy="57.142" intensity="0.0217" assignment="Kb2"/>
 		<xray energy="57.313" intensity="0.0064" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 575.30(I=0.000268,edge-collision) 652.50(I=0.000268,neartol) 871.29(I=0.000335,neartol) 926.60(I=0.000201,ensdf-conflict) 928.27(I=0.000536,neartol) 934.90(I=0.000469,absent) 1118.90(I=0.000201,absent) 1238.30(I=0.000335,absent) 1273.50(I=0.000268,absent) 1373.90(I=0.000536,absent) 1415.80(I=0.000268,edge-collision) 1466.00(I=0.000268,absent) 1765.80(I=0.000201,ensdf-conflict) 1900.50(I=0.000335,absent) 1932.80(I=0.000402,neartol) 2010.70(I=0.000168,absent) 2052.50(I=0.000268,neartol) 2353.00(I=0.00121,edge-collision) 2353.00(I=0.00121,edge-collision) 2389.90(I=0.000201,absent) 2421.40(I=0.000469,absent) 2476.50(I=0.000127,absent) 2484.10(I=0.00114,neartol) 2489.70(I=0.000603,absent) 2518.20(I=0.000134,absent) ...; 2 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 1017.11(rI=10) 1332.07(rI=100) 315.46(rI=11.9) 841.95(rI=36) 1610.82(rI=100) 1875.26(rI=37.5) 1703.17(rI=39) 588.52(rI=133) 2025.77(rI=15) 152.70(rI=17) 296.93(rI=100) 534.02(rI=100) 2353.15(rI=26) 2548.82(rI=71) 2670.82(rI=93) 3041.82(rI=47) 2050.89(rI=36) 1892.93(rI=50) 2351.62(rI=225) 505.50(rI=100) 1935.18(rI=100) 2352.02(rI=72) 2522.53(rI=32) 584.50(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 575.30(I=0.000268,edge-collision) 652.50(I=0.000268,neartol) 871.29(I=0.000335,neartol) 928.27(I=0.000536,neartol) 934.90(I=0.000469,absent) 1118.90(I=0.000201,absent) 1238.30(I=0.000335,absent) 1273.50(I=0.000268,absent) 1373.90(I=0.000536,absent) 1415.80(I=0.000268,edge-collision) 1466.00(I=0.000268,absent) 1900.50(I=0.000335,absent) 1932.80(I=0.000402,neartol) 2010.70(I=0.000168,absent) 2052.50(I=0.000268,neartol) 2353.00(I=0.00121,edge-collision) 2353.00(I=0.00121,edge-collision) 2389.90(I=0.000201,absent) 2421.40(I=0.000469,absent) 2476.50(I=0.000127,absent) 2484.10(I=0.00114,neartol) 2489.70(I=0.000603,absent) 2518.20(I=0.000134,absent) 2531.30(I=0.000335,absent) 2690.50(I=0.000214,absent) ...; 2 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 1017.11(rI=10) 1332.07(rI=100) 315.46(rI=11.9) 841.95(rI=36) 1610.82(rI=100) 1875.26(rI=37.5) 1703.17(rI=39) 588.52(rI=133) 2025.77(rI=15) 152.70(rI=17) 296.93(rI=100) 534.02(rI=100) 2353.15(rI=26) 2548.82(rI=71) 2670.82(rI=93) 3041.82(rI=47) 2050.89(rI=36) 1892.93(rI=50) 2351.62(rI=225) 505.50(rI=100) 1935.18(rI=100) 2352.02(rI=72) 2522.53(rI=32) 584.50(rI=100); -->
 	</transition>
 	<transition branchRatio="0.2" child="Er164" mode="ec" parent="Tm164m">
 		<gamma energy="73" intensity="0.0095" iccTotal="0.743" iccK="0.610449" mult="2" fl="28" tl="24">
@@ -478483,7 +478436,6 @@
 			<coincidentGamma id="582" intensity="0.00328668"/>
 			<coincidentGamma id="589" intensity="0.0087504"/>
 			<coincidentGamma id="598" intensity="0.00508088"/>
-			<coincidentGamma id="294" intensity="0.000678051"/>
 		</gamma>
 		<gamma energy="134.05" intensity="0.00012516" iccTotal="0.1579" iccK="0.13131" iccL1="0.014271" iccL2="0.00306168" iccL3="0.0034059" mult="2" fl="156" tl="140">
 			<coincidentGamma id="433" intensity="0.0161107" a2="-0.25" a4="0"/>
@@ -478563,7 +478515,6 @@
 			<coincidentGamma id="556" intensity="0.000122319"/>
 			<coincidentGamma id="562" intensity="0.00155202"/>
 			<coincidentGamma id="571" intensity="0.00305347"/>
-			<coincidentGamma id="294" intensity="0.000821973"/>
 		</gamma>
 		<gamma energy="142.5" intensity="9.387E-05" iccTotal="0.1344" iccK="0.111901" iccL1="0.0122506" iccL2="0.00251866" iccL3="0.00277402" mult="2" fl="177" tl="158">
 			<coincidentGamma id="504" intensity="0.0143882" a2="-0.025" a4="0"/>
@@ -478626,7 +478577,6 @@
 			<coincidentGamma id="579" intensity="0.0105714"/>
 			<coincidentGamma id="601" intensity="0.00122953"/>
 			<coincidentGamma id="610" intensity="6.08569e-05"/>
-			<coincidentGamma id="294" intensity="0.00078535"/>
 		</gamma>
 		<gamma energy="152.6" id="5" intensity="0.0027267" iccTotal="0.1123" iccK="0.0936245" iccL1="0.010335" iccL2="0.00202365" iccL3="0.00220782" mult="2" fl="126" tl="117">
 			<coincidentGamma id="362" intensity="0.0451979" a2="0.05" a4="0"/>
@@ -478710,7 +478660,6 @@
 			<coincidentGamma id="568" intensity="0.00152379"/>
 			<coincidentGamma id="569" intensity="0.000497805"/>
 			<coincidentGamma id="575" intensity="0.00428259"/>
-			<coincidentGamma id="294" intensity="0.00317194"/>
 		</gamma>
 		<gamma energy="160.2" intensity="0" iccTotal="3.637E+10" iccK="3.15219E+10" iccL1="4.7972E+09" iccL2="4.7972E+07" iccL3="0" mult="1" e0Verified="1" fl="9" tl="5"/>
 		<gamma energy="166.7" id="679" intensity="6.0345E-05" iccTotal="0.64" iccK="0.46528" iccL1="0.05968" iccL2="0.0432" iccL3="0.0317568" mult="3" fl="91" tl="78">
@@ -478798,7 +478747,6 @@
 			<coincidentGamma id="538" intensity="0.00122845"/>
 			<coincidentGamma id="543" intensity="0.000421212"/>
 			<coincidentGamma id="568" intensity="0.00614227"/>
-			<coincidentGamma id="294" intensity="0.00197064"/>
 		</gamma>
 		<gamma energy="170.8" intensity="3.129E-05" iccTotal="0.08354" iccK="0.0697726" iccL1="0.00781015" iccL2="0.00141266" iccL3="0.00151625" mult="2" fl="176" tl="148">
 			<coincidentGamma id="646" intensity="0.247977" a2="-0.25" a4="0"/>
@@ -478900,7 +478848,6 @@
 			<coincidentGamma id="542" intensity="0.0012981"/>
 			<coincidentGamma id="543" intensity="0.000561284"/>
 			<coincidentGamma id="556" intensity="0.000709362"/>
-			<coincidentGamma id="294" intensity="0.000609636"/>
 		</gamma>
 		<gamma energy="199.65" intensity="8.94E-05" iccTotal="0.0557" iccK="0.0466209" iccL1="0.00531155" iccL2="0.000862793" iccL3="0.000905125" mult="2" fl="180" tl="155">
 			<coincidentGamma id="127" intensity="0.0845921" a2="0.125" a4="0"/>
@@ -478963,7 +478910,6 @@
 			<coincidentGamma id="571" intensity="0.0266789"/>
 			<coincidentGamma id="572" intensity="0.0288496"/>
 			<coincidentGamma id="579" intensity="0.0265932"/>
-			<coincidentGamma id="294" intensity="1.30563e-06"/>
 		</gamma>
 		<gamma energy="201.75" id="14" intensity="0.00015645" iccTotal="0.0542" iccK="0.0453708" iccL1="0.00517556" iccL2="0.00083468" iccL3="0.000874246" mult="2" fl="29" tl="15">
 			<coincidentGamma id="320" intensity="0.360652" a2="0.5" a4="0"/>
@@ -479036,7 +478982,6 @@
 			<coincidentGamma id="571" intensity="0.0266789"/>
 			<coincidentGamma id="572" intensity="0.0288496"/>
 			<coincidentGamma id="579" intensity="0.0265932"/>
-			<coincidentGamma id="294" intensity="1.30563e-06"/>
 		</gamma>
 		<gamma energy="220.9" id="17" intensity="1.8997E-04" iccTotal="0.28" iccK="0.215516" iccL1="0.028056" iccL2="0.0133224" iccL3="0.0084448" mult="3" fl="104" tl="85">
 			<coincidentGamma id="286" intensity="0.0449621" a2="-0.25" a4="0"/>
@@ -479061,7 +479006,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="222.4" id="18" intensity="0.0004023" iccTotal="0.355" iccK="0.297312" iccL1="0.0410025" iccL2="0.00344811" iccL3="0.0004544" mult="3" fl="105" tl="85">
 			<coincidentGamma id="286" intensity="0.0449621" a2="0.5" a4="0"/>
@@ -479086,7 +479030,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="222.4" intensity="0.0004023" iccTotal="0.355" iccK="0.297312" iccL1="0.0410025" iccL2="0.00344811" iccL3="0.0004544" mult="3" fl="184" tl="155">
 			<coincidentGamma id="127" intensity="0.0845921" a2="0.125" a4="0"/>
@@ -479149,7 +479092,6 @@
 			<coincidentGamma id="571" intensity="0.0266789"/>
 			<coincidentGamma id="572" intensity="0.0288496"/>
 			<coincidentGamma id="579" intensity="0.0265932"/>
-			<coincidentGamma id="294" intensity="1.30563e-06"/>
 		</gamma>
 		<gamma energy="223.4" intensity="0.00020115"/>
 		<gamma energy="225.45" id="669" intensity="5.811E-05" iccTotal="0.26" iccK="0.200746" iccL1="0.026156" iccL2="0.012064" iccL3="0.0075608" mult="3" fl="89" tl="71">
@@ -479283,7 +479225,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="235.55" id="26" intensity="0.00039336" iccTotal="0.23" iccK="0.17871" iccL1="0.023345" iccL2="0.01012" iccL3="0.0061893" mult="3" fl="89" tl="70">
 			<coincidentGamma id="520" intensity="0.555995" a2="0.05" a4="0"/>
@@ -479452,7 +479393,6 @@
 			<coincidentGamma id="534" intensity="0.012356"/>
 			<coincidentGamma id="542" intensity="0.024496"/>
 			<coincidentGamma id="556" intensity="0.0133861"/>
-			<coincidentGamma id="294" intensity="6.85607e-05"/>
 		</gamma>
 		<gamma energy="251.75" id="680" intensity="4.6935E-04" iccTotal="0.19" iccK="0.148941" iccL1="0.019513" iccL2="0.0077159" iccL3="0.004541" mult="3" fl="91" tl="70">
 			<coincidentGamma id="0" intensity="0.094084"/>
@@ -479555,7 +479495,6 @@
 			<coincidentGamma id="568" intensity="0.00152379"/>
 			<coincidentGamma id="569" intensity="0.000497805"/>
 			<coincidentGamma id="575" intensity="0.00428259"/>
-			<coincidentGamma id="294" intensity="0.00317194"/>
 		</gamma>
 		<gamma energy="275.4" intensity="4.47E-05"/>
 		<gamma energy="279.4" id="37" intensity="0.00021009" iccTotal="0.14" iccK="0.111034" iccL1="0.014616" iccL2="0.0050302" iccL3="0.0027832" mult="3" fl="123" tl="104">
@@ -479602,7 +479541,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="283.05" id="38" intensity="1.9892E-03" iccTotal="0.184" iccK="0.154266" iccL1="0.0212152" iccL2="0.00172445" iccL3="0.000225032" mult="3" fl="126" tl="110">
 			<coincidentGamma id="295" intensity="0.151273" a2="0.05" a4="0"/>
@@ -479639,7 +479577,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="286.6" id="39" intensity="0.0045147" iccTotal="0.0223" iccK="0.0187476" iccL1="0.00221082" iccL2="0.000280088" iccL3="0.000280311" mult="2" fl="18" tl="6">
 			<coincidentGamma id="247" intensity="0.567287" a2="-0.0535714" a4="0"/>
@@ -479736,7 +479673,6 @@
 			<coincidentGamma id="556" intensity="0.000122319"/>
 			<coincidentGamma id="562" intensity="0.00155202"/>
 			<coincidentGamma id="571" intensity="0.00305347"/>
-			<coincidentGamma id="294" intensity="0.000821973"/>
 		</gamma>
 		<gamma energy="295.15" intensity="4.47E-05" iccTotal="0.0771" iccK="0.0548027" iccL1="0.00646869" iccL2="0.00656507" iccL3="0.00412562" mult="4" fl="3" tl="2"/>
 		<gamma energy="296.7" id="43" intensity="7.599E-05" iccTotal="0.0205" iccK="0.0172405" iccL1="0.00203954" iccL2="0.00025215" iccL3="0.00025133" mult="2" fl="116" tl="90">
@@ -479871,7 +479807,6 @@
 			<coincidentGamma id="575" intensity="0.000428246"/>
 			<coincidentGamma id="577" intensity="0.00106607"/>
 			<coincidentGamma id="582" intensity="0.0004975"/>
-			<coincidentGamma id="294" intensity="4.70575e-05"/>
 		</gamma>
 		<gamma energy="297.7" intensity="3.7995E-05"/>
 		<gamma energy="301.85" intensity="5.811E-05" iccTotal="0.1548" iccK="0.129815" iccL1="0.0178484" iccL2="0.00143515" iccL3="0.000186844" mult="3" fl="177" tl="138">
@@ -480032,7 +479967,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="329.30" intensity="1.1175E-04" iccTotal="0.1226" iccK="0.102861" iccL1="0.0141113" iccL2="0.0011186" iccL3="0.000145526" mult="3" fl="163" tl="126">
 			<coincidentGamma id="0" intensity="0.0868208"/>
@@ -480183,7 +480117,6 @@
 			<coincidentGamma id="589" intensity="0.0087504"/>
 			<coincidentGamma id="598" intensity="0.00508088"/>
 			<coincidentGamma id="607" intensity="0.00404994" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.000678051"/>
 		</gamma>
 		<gamma energy="329.3" intensity="0.00011175">
 			<coincidentGamma id="50" intensity="2.5372051550371E-05"/>
@@ -480346,7 +480279,6 @@
 			<coincidentGamma id="538" intensity="0.00122845"/>
 			<coincidentGamma id="543" intensity="0.000421212"/>
 			<coincidentGamma id="568" intensity="0.00614227"/>
-			<coincidentGamma id="294" intensity="0.00197064"/>
 		</gamma>
 		<gamma energy="340.9" intensity="0.00015198" iccTotal="0.01461" iccK="0.012306" iccL1="0.00146977" iccL2="0.000165093" iccL3="0.000162025" mult="2" fl="159" tl="124">
 			<coincidentGamma id="396" intensity="0.0313841" a2="-0.025" a4="0"/>
@@ -480531,7 +480463,6 @@
 			<coincidentGamma id="582" intensity="0.00328668"/>
 			<coincidentGamma id="589" intensity="0.0087504"/>
 			<coincidentGamma id="598" intensity="0.00508088"/>
-			<coincidentGamma id="294" intensity="0.000678051"/>
 		</gamma>
 		<gamma energy="366.35" id="59" intensity="0.00024138" iccTotal="0.09234" iccK="0.0775102" iccL1="0.0106191" iccL2="0.000825704" iccL3="0.000107391" mult="3" fl="89" tl="58">
 			<coincidentGamma id="487" intensity="0.810421" a2="0.05" a4="0"/>
@@ -480671,7 +480602,6 @@
 			<coincidentGamma id="582" intensity="0.000263819"/>
 			<coincidentGamma id="597" intensity="0.000978805"/>
 			<coincidentGamma id="609" intensity="0.00166003"/>
-			<coincidentGamma id="294" intensity="0.00222062"/>
 		</gamma>
 		<gamma energy="368.3" id="62" intensity="8.94E-05" iccTotal="0.07" iccK="0.056798" iccL1="0.007539" iccL2="0.001841" iccL3="0.0008617" mult="3" fl="122" tl="96">
 			<coincidentGamma id="315" intensity="0.0518161" a2="0.5" a4="0"/>
@@ -480872,7 +480802,6 @@
 			<coincidentGamma id="589" intensity="0.00024258"/>
 			<coincidentGamma id="598" intensity="0.000140853"/>
 			<coincidentGamma id="607" intensity="1.02244e-05"/>
-			<coincidentGamma id="294" intensity="5.79025e-06"/>
 		</gamma>
 		<gamma energy="382.35" id="65" intensity="0.0005811" iccTotal="0.0825" iccK="0.069267" iccL1="0.00947925" iccL2="0.000731363" iccL3="9.51225E-05" mult="3" fl="105" tl="70">
 			<coincidentGamma id="520" intensity="0.555995" a2="0.05" a4="0"/>
@@ -480955,7 +480884,6 @@
 			<coincidentGamma id="575" intensity="0.000436513"/>
 			<coincidentGamma id="576" intensity="0.00128042"/>
 			<coincidentGamma id="580" intensity="0.00167012"/>
-			<coincidentGamma id="294" intensity="0.00179393"/>
 		</gamma>
 		<gamma energy="386.45" intensity="8.94E-05" iccTotal="0.01087" iccK="0.00916667" iccL1="0.00110548" iccL2="0.000113591" iccL3="0.000110004" mult="2" fl="168" tl="124">
 			<coincidentGamma id="396" intensity="0.0313841" a2="-0.025" a4="0"/>
@@ -481115,7 +481043,6 @@
 			<coincidentGamma id="575" intensity="0.000428246"/>
 			<coincidentGamma id="577" intensity="0.00106607"/>
 			<coincidentGamma id="582" intensity="0.0004975"/>
-			<coincidentGamma id="294" intensity="4.70575e-05"/>
 		</gamma>
 		<gamma energy="404" id="682" intensity="0.00014304" iccTotal="0.0714" iccK="0.0599617" iccL1="0.00820386" iccL2="0.000625678" iccL3="8.14674E-05" mult="3" fl="150" tl="116">
 			<coincidentGamma id="43" intensity="0.0188558" a2="0.125" a4="0"/>
@@ -481370,7 +481297,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="416.5" id="79" intensity="6.0345E-05" iccTotal="0.047" iccK="0.0384131" iccL1="0.0051136" iccL2="0.00108382" iccL3="0.00047047" mult="3" fl="122" tl="89">
 			<coincidentGamma id="231" intensity="0.604849" a2="0" a4="0"/>
@@ -481524,7 +481450,6 @@
 			<coincidentGamma id="575" intensity="0.000428246"/>
 			<coincidentGamma id="577" intensity="0.00106607"/>
 			<coincidentGamma id="582" intensity="0.0004975"/>
-			<coincidentGamma id="294" intensity="4.70575e-05"/>
 		</gamma>
 		<gamma energy="443.4" id="82" intensity="0.00040677" iccTotal="0.04" iccK="0.032796" iccL1="0.004372" iccL2="0.0008644" iccL3="0.00036152" mult="3" fl="135" tl="104">
 			<coincidentGamma id="572" intensity="0.332369" a2="-0.025" a4="0"/>
@@ -481570,7 +481495,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="447.65" intensity="0.00070179" iccTotal="0.0546" iccK="0.0458804" iccL1="0.00626808" iccL2="0.000467704" iccL3="6.10974E-05" mult="3" fl="173" tl="121">
 			<coincidentGamma id="303" intensity="0.0238016" a2="-0.25" a4="0"/>
@@ -481645,7 +481569,6 @@
 			<coincidentGamma id="542" intensity="0.0012981"/>
 			<coincidentGamma id="543" intensity="0.000561284"/>
 			<coincidentGamma id="556" intensity="0.000709362"/>
-			<coincidentGamma id="294" intensity="0.000609636"/>
 		</gamma>
 		<gamma energy="449.25" intensity="7.152E-05" iccTotal="0.00769" iccK="0.00649497" iccL1="0.000789763" iccL2="7.28012E-05" iccL3="6.96714E-05" mult="2" fl="178" tl="126">
 			<coincidentGamma id="50" intensity="0.0566991" a2="0" a4="0"/>
@@ -481796,7 +481719,6 @@
 			<coincidentGamma id="582" intensity="0.00328668"/>
 			<coincidentGamma id="589" intensity="0.0087504"/>
 			<coincidentGamma id="598" intensity="0.00508088"/>
-			<coincidentGamma id="294" intensity="0.000678051"/>
 		</gamma>
 		<gamma energy="455.5" id="85" intensity="0.0012963" iccTotal="0.0521" iccK="0.0437796" iccL1="0.00597587" iccL2="0.000444517" iccL3="5.80915E-05" mult="3" fl="126" tl="90">
 			<coincidentGamma id="222" intensity="0.00948511" a2="-0.0714286" a4="0"/>
@@ -481928,7 +481850,6 @@
 			<coincidentGamma id="542" intensity="0.0012981"/>
 			<coincidentGamma id="543" intensity="0.000561284"/>
 			<coincidentGamma id="556" intensity="0.000709362"/>
-			<coincidentGamma id="294" intensity="0.000609636"/>
 		</gamma>
 		<gamma energy="467.35" id="89" intensity="0.00021903" iccTotal="0.00704" iccK="0.0059488" iccL1="0.00072512" iccL2="6.49158E-05" iccL3="6.1945E-05" mult="2" fl="140" tl="105">
 			<coincidentGamma id="18" intensity="0.0339773" a2="0" a4="0"/>
@@ -481977,7 +481898,6 @@
 			<coincidentGamma id="534" intensity="0.012356"/>
 			<coincidentGamma id="542" intensity="0.024496"/>
 			<coincidentGamma id="556" intensity="0.0133861"/>
-			<coincidentGamma id="294" intensity="6.85607e-05"/>
 		</gamma>
 		<gamma energy="472.5" id="90" intensity="0.00011175" iccTotal="0.0474" iccK="0.0398397" iccL1="0.00543678" iccL2="0.000401004" iccL3="5.25192E-05" mult="3" fl="121" tl="85">
 			<coincidentGamma id="286" intensity="0.0449621" a2="-0.25" a4="0"/>
@@ -482002,7 +481922,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="478.8" intensity="0.00055875" iccTotal="0.0458" iccK="0.0384995" iccL1="0.00525326" iccL2="0.000386186" iccL3="5.0609E-05" mult="3" fl="162" tl="117">
 			<coincidentGamma id="362" intensity="0.0451979" a2="-0.025" a4="0"/>
@@ -482086,7 +482005,6 @@
 			<coincidentGamma id="568" intensity="0.00152379"/>
 			<coincidentGamma id="569" intensity="0.000497805"/>
 			<coincidentGamma id="575" intensity="0.00428259"/>
-			<coincidentGamma id="294" intensity="0.00317194"/>
 		</gamma>
 		<gamma energy="479.5" intensity="0.00029949" iccTotal="0.033" iccK="0.0271557" iccL1="0.0036201" iccL2="0.00065802" iccL3="0.000262977" mult="304" fl="161" tl="116">
 			<coincidentGamma id="43" intensity="0.0188558" a2="0.125" a4="0"/>
@@ -482416,7 +482334,6 @@
 			<coincidentGamma id="568" intensity="0.00152379"/>
 			<coincidentGamma id="569" intensity="0.000497805"/>
 			<coincidentGamma id="575" intensity="0.00428259"/>
-			<coincidentGamma id="294" intensity="0.00317194"/>
 		</gamma>
 		<gamma energy="539.05" id="105" intensity="0.00024138" fl="143" tl="100">
 			<coincidentGamma id="568" intensity="0.199835"/>
@@ -482540,7 +482457,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="547.25" id="110" intensity="0.00038442" iccTotal="0.023" iccK="0.0190256" iccL1="0.0025392" iccL2="0.00040227" iccL3="0.000149362" mult="304" fl="121" tl="78">
 			<coincidentGamma id="248" intensity="0.290379" a2="-0.025" a4="0"/>
@@ -482650,7 +482566,6 @@
 			<coincidentGamma id="542" intensity="0.0012981"/>
 			<coincidentGamma id="543" intensity="0.000561284"/>
 			<coincidentGamma id="556" intensity="0.000709362"/>
-			<coincidentGamma id="294" intensity="0.000609636"/>
 		</gamma>
 		<gamma energy="572.20" id="664" intensity="1.2516E-02" iccTotal="0.00453" iccK="0.00383555" iccL1="0.000471573" iccL2="3.63442E-05" iccL3="3.43012E-05" mult="2" fl="40" tl="7">
 			<coincidentGamma id="0" intensity="0.0762082"/>
@@ -482708,7 +482623,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="575.95" id="119" intensity="1.9445E-04" iccTotal="0.0285" iccK="0.0239828" iccL1="0.0032604" iccL2="0.000229425" iccL3="3.05235E-05" mult="3" fl="135" tl="90">
 			<coincidentGamma id="222" intensity="0.00948511" a2="0.0357143" a4="0"/>
@@ -482803,7 +482717,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="590.85" intensity="0.00036207" iccTotal="0.02669" iccK="0.0224623" iccL1="0.00305334" iccL2="0.000213413" iccL3="2.84782E-05" mult="3" fl="177" tl="117">
 			<coincidentGamma id="362" intensity="0.0451979" a2="-0.025" a4="0"/>
@@ -482887,7 +482800,6 @@
 			<coincidentGamma id="568" intensity="0.00152379"/>
 			<coincidentGamma id="569" intensity="0.000497805"/>
 			<coincidentGamma id="575" intensity="0.00428259"/>
-			<coincidentGamma id="294" intensity="0.00317194"/>
 		</gamma>
 		<gamma energy="590.85" intensity="0.00036207" fl="187" tl="123">
 			<coincidentGamma id="164" intensity="0.00682394"/>
@@ -482995,7 +482907,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="598.15" intensity="0.00032184" iccTotal="0.01147" iccK="0.00920697" iccL1="0.00117567" iccL2="0.000393421" iccL3="0.000185011" mult="4" fl="187" tl="122">
 			<coincidentGamma id="25" intensity="0.00473612" a2="0" a4="0"/>
@@ -483079,7 +482990,6 @@
 			<coincidentGamma id="575" intensity="0.000428246"/>
 			<coincidentGamma id="577" intensity="0.00106607"/>
 			<coincidentGamma id="582" intensity="0.0004975"/>
-			<coincidentGamma id="294" intensity="4.70575e-05"/>
 		</gamma>
 		<gamma energy="612.15" intensity="0.00041571" iccTotal="0.01086" iccK="0.00873687" iccL1="0.00111749" iccL2="0.000360661" iccL3="0.000168221" mult="4" fl="163" tl="110">
 			<coincidentGamma id="295" intensity="0.151273" a2="-0.025" a4="0"/>
@@ -483116,7 +483026,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="614" id="665" intensity="8.94E-05" iccTotal="0.0242" iccK="0.0203716" iccL1="0.00276606" iccL2="0.000191495" iccL3="2.56762E-05" mult="3" fl="71" tl="24">
 			<coincidentGamma id="359" intensity="0.422385" a2="-0.25" a4="0"/>
@@ -483236,7 +483145,6 @@
 			<coincidentGamma id="556" intensity="0.00293685"/>
 			<coincidentGamma id="572" intensity="0.332369" a2="-0.025" a4="0"/>
 			<coincidentGamma id="579" intensity="0.306373" a2="-0.25" a4="0"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="621.4" id="134" intensity="0.00043359" iccTotal="0.0235" iccK="0.0197823" iccL1="0.00268605" iccL2="0.000185415" iccL3="2.48865E-05" mult="3" fl="58" tl="15">
 			<coincidentGamma id="320" intensity="0.360652" a2="-0.25" a4="0"/>
@@ -483370,7 +483278,6 @@
 			<coincidentGamma id="542" intensity="0.0012981"/>
 			<coincidentGamma id="543" intensity="0.000561284"/>
 			<coincidentGamma id="556" intensity="0.000709362"/>
-			<coincidentGamma id="294" intensity="0.000609636"/>
 		</gamma>
 		<gamma energy="645.8" id="666" intensity="0.0001341" iccTotal="0.003516" iccK="0.00298016" iccL1="0.000368125" iccL2="2.58813E-05" iccL3="2.43588E-05" mult="2" fl="71" tl="22">
 			<coincidentGamma id="328" intensity="0.993592" a2="0" a4="0"/>
@@ -483473,7 +483380,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="655.1" intensity="1.0058E-04"/>
 		<gamma energy="656.65" id="144" intensity="0.00012516" iccTotal="0.003397" iccK="0.00287964" iccL1="0.000356006" iccL2="2.47064E-05" iccL3="2.32559E-05" mult="2" fl="124" tl="71">
@@ -483554,7 +483460,6 @@
 			<coincidentGamma id="365" intensity="0.0394148"/>
 			<coincidentGamma id="499" intensity="0.00617941"/>
 			<coincidentGamma id="521" intensity="0.011778"/>
-			<coincidentGamma id="294" intensity="0.00801281"/>
 		</gamma>
 		<gamma energy="659.7" id="147" intensity="0.00010728" iccTotal="0.0202" iccK="0.0170104" iccL1="0.00230684" iccL2="0.000156691" iccL3="2.12302E-05" mult="3" fl="123" tl="70">
 			<coincidentGamma id="520" intensity="0.555995" a2="-0.025" a4="0"/>
@@ -483654,7 +483559,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="675.45" id="151" intensity="0.00010728" iccTotal="0.003207" iccK="0.00271922" iccL1="0.000336414" iccL2="2.28531E-05" iccL3="2.15126E-05" mult="2" fl="62" tl="15">
 			<coincidentGamma id="320" intensity="0.360652" a2="-0.25" a4="0"/>
@@ -483739,7 +483643,6 @@
 			<coincidentGamma id="534" intensity="0.012356"/>
 			<coincidentGamma id="542" intensity="0.024496"/>
 			<coincidentGamma id="556" intensity="0.0133861"/>
-			<coincidentGamma id="294" intensity="6.85607e-05"/>
 		</gamma>
 		<gamma energy="688" id="154" intensity="0.0019668" iccTotal="0.0181" iccK="0.0152456" iccL1="0.00206702" iccL2="0.000138773" iccL3="1.89326E-05" mult="3" fl="65" tl="15">
 			<coincidentGamma id="320" intensity="0.360652" a2="0.5" a4="0"/>
@@ -483937,7 +483840,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="707.1" intensity="0.001341"/>
 		<gamma energy="709.9" intensity="0" fl="162" tl="100">
@@ -484199,7 +484101,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="801.25" id="176" intensity="0.0003576" fl="100" tl="33">
 			<coincidentGamma id="368" intensity="0.824347"/>
@@ -484340,7 +484241,6 @@
 			<coincidentGamma id="534" intensity="0.00519007"/>
 			<coincidentGamma id="542" intensity="0.0053743"/>
 			<coincidentGamma id="556" intensity="0.00293685"/>
-			<coincidentGamma id="294" intensity="1.50419e-05"/>
 		</gamma>
 		<gamma energy="809.25" intensity="0.00027714" iccTotal="0.01209" iccK="0.0101931" iccL1="0.00137826" iccL2="8.8257E-05" iccL3="1.24527E-05" mult="3" fl="166" tl="89">
 			<coincidentGamma id="231" intensity="0.604849" a2="0" a4="0"/>
@@ -484688,7 +484588,6 @@
 			<coincidentGamma id="309" intensity="0.00496945"/>
 			<coincidentGamma id="317" intensity="0.0137128"/>
 			<coincidentGamma id="320" intensity="0.00501763"/>
-			<coincidentGamma id="294" intensity="0.00148918"/>
 		</gamma>
 		<gamma energy="873.85" intensity="0.0001341" iccTotal="0.009986" iccK="0.00842219" iccL1="0.0011384" iccL2="7.11802E-05" iccL3="1.02357E-05" mult="3" fl="179" tl="96">
 			<coincidentGamma id="315" intensity="0.0518161" a2="-0.25" a4="0"/>
@@ -485156,7 +485055,6 @@
 		</gamma>
 		<gamma energy="1046.6" id="244" intensity="0.00087165" iccTotal="0.001377" iccK="0.00117183" iccL1="0.000146375" iccL2="7.07227E-06" iccL3="6.82166E-06" mult="2" fl="85" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1046.6" intensity="0.00087165" fl="184" tl="84">
@@ -485432,7 +485330,6 @@
 		</gamma>
 		<gamma energy="1135.2" intensity="0" iccTotal="0.001188" iccK="0.00101134" iccL1="0.000126641" iccL2="5.73804E-06" iccL3="5.59786E-06" mult="2" fl="90" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1137.1" id="269" intensity="0.0015645" iccTotal="0.004" iccK="0.0033532" iccL1="0.0004608" iccL2="3.4168E-05" iccL3="8.46E-06" mult="205" delta="0.57" fl="85" tl="6">
@@ -485597,7 +485494,7 @@
 			<coincidentGamma id="270" intensity="0.429596" a2="-0.25" a4="0"/>
 			<coincidentGamma id="0" intensity="0.0781835"/>
 		</gamma>
-		<gamma energy="1228.9" id="294" intensity="0.000894"/>
+		<gamma energy="1228.9" id="294" intensity="0.000894" iccTotal="1.505E+11" iccK="1.31116E+11" iccL1="1.88125E+10" iccL2="5.69040E+08" iccL3="0" mult="1" e0Verified="1" fl="9" tl="0"/>
 		<gamma energy="1230.2" id="295" intensity="0.0011175" iccTotal="0.001029" iccK="0.000876605" iccL1="0.000109794" iccL2="4.67166E-06" iccL3="4.61918E-06" mult="2" fl="110" tl="12">
 			<coincidentGamma id="292" intensity="0.328184" a2="0.0535714" a4="0"/>
 			<coincidentGamma id="309" intensity="0.252449" a2="-0.25" a4="0"/>
@@ -485693,7 +485590,6 @@
 		</gamma>
 		<gamma energy="1307.97" id="311" intensity="0.0011622" iccTotal="0.0009241" iccK="0.000787426" iccL1="9.86939E-05" iccL2="4.0032E-06" iccL3="4.00597E-06" mult="2" fl="110" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1312.9" id="312" intensity="0.003129" iccTotal="0.0009181" iccK="0.000782405" iccL1="9.80531E-05" iccL2="3.96619E-06" iccL3="3.9717E-06" mult="2" fl="16" tl="1">
@@ -485865,7 +485761,6 @@
 		</gamma>
 		<gamma energy="1438.1" id="339" intensity="0.0004917" iccTotal="0.00303" iccK="0.00256217" iccL1="0.000343602" iccL2="1.81043E-05" iccL3="3.21483E-06" mult="3" fl="117" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1445.1" intensity="0.0003576"/>
@@ -485983,7 +485878,6 @@
 		</gamma>
 		<gamma energy="1518.9" id="361" intensity="0.0005811" iccTotal="0.000715" iccK="0.000609824" iccL1="7.65765E-05" iccL2="2.76276E-06" iccL3="2.86501E-06" mult="2" fl="121" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1521.7" id="362" intensity="0.0003576" iccTotal="0.0022" iccK="0.00185834" iccL1="0.00024552" iccL2="1.60446E-05" iccL3="4.7124E-06" mult="3" fl="117" tl="7">
@@ -486381,7 +486275,6 @@
 		</gamma>
 		<gamma energy="1700.9" id="418" intensity="0.001341" iccTotal="0.0005915" iccK="0.000504786" iccL1="6.34088E-05" iccL2="2.09687E-06" iccL3="2.2477E-06" mult="2" fl="133" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1700.9" id="686" intensity="0.001341" iccTotal="0.0005915" iccK="0.000504786" iccL1="6.34088E-05" iccL2="2.09687E-06" iccL3="2.2477E-06" mult="2" fl="150" tl="15">
@@ -486435,7 +486328,6 @@
 		</gamma>
 		<gamma energy="1719.1" id="428" intensity="1.4528E-03" iccTotal="0.000935" iccK="0.000797929" iccL1="0.000100232" iccL2="3.28839E-06" iccL3="3.53617E-06" mult="2" fl="137" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1723.8" intensity="0.0002682"/>
@@ -486470,7 +486362,6 @@
 		</gamma>
 		<gamma energy="1736.6" id="433" intensity="0.00038889" iccTotal="0.001895" iccK="0.00160393" iccL1="0.000214514" iccL2="1.04888E-05" iccL3="2.10535E-06" mult="3" fl="140" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1736.6" id="434" intensity="0.00038889" iccTotal="0.001895" iccK="0.00160393" iccL1="0.000214514" iccL2="1.04888E-05" iccL3="2.10535E-06" mult="3" fl="148" tl="12">
@@ -486506,7 +486397,6 @@
 		</gamma>
 		<gamma energy="1746.3" id="437" intensity="0.00030396" iccTotal="0.0005663" iccK="0.000483337" iccL1="6.0764E-05" iccL2="1.96789E-06" iccL3="2.12702E-06" mult="2" fl="143" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1747.8" intensity="0.00011175" iccTotal="0.00208" iccK="0.00176051" iccL1="0.000235456" iccL2="1.14774E-05" iccL3="2.31712E-06" mult="3" fl="184" tl="29">
@@ -486588,7 +486478,6 @@
 		</gamma>
 		<gamma energy="1778.8" intensity="0.00024138" iccTotal="0.0005493" iccK="0.000468882" iccL1="5.89399E-05" iccL2="1.8819E-06" iccL3="2.04669E-06" mult="2" fl="146" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1778.8" intensity="0.00024138" iccTotal="0.0005493" iccK="0.000468882" iccL1="5.89399E-05" iccL2="1.8819E-06" iccL3="2.04669E-06" mult="2" fl="180" tl="24">
@@ -486702,17 +486591,14 @@
 		</gamma>
 		<gamma energy="1836.7" id="688" intensity="0.0005811" iccTotal="0.00166" iccK="0.00140536" iccL1="0.000187912" iccL2="8.97396E-06" iccL3="1.87912E-06" mult="3" fl="150" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1838.2" intensity="0.00042018">
 			<coincidentGamma id="272" intensity="0.000424183673469"/>
-			<coincidentGamma id="294" intensity="2.280612244897959E-05"/>
 		</gamma>
 		<gamma energy="1838.2" id="466" intensity="0.00042018" iccTotal="0.0005205" iccK="0.000444351" iccL1="5.58497E-05" iccL2="1.74003E-06" iccL3="1.9144E-06" mult="2" fl="152" tl="9">
 			<coincidentGamma id="0" intensity="0.130373"/>
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 		</gamma>
 		<gamma energy="1838.2" intensity="0.00042018" iccTotal="0.0005205" iccK="0.000444351" iccL1="5.58497E-05" iccL2="1.74003E-06" iccL3="1.9144E-06" mult="2" fl="175" tl="15">
 			<coincidentGamma id="320" intensity="0.360652" a2="-0.25" a4="0"/>
@@ -486774,7 +486660,6 @@
 		</gamma>
 		<gamma energy="1887.1" id="479" intensity="0.00033525" iccTotal="0.0004986" iccK="0.000425705" iccL1="5.34998E-05" iccL2="1.63391E-06" iccL3="1.81391E-06" mult="2" fl="158" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1887.1" intensity="0.00033525" fl="187" tl="22">
@@ -486849,7 +486734,6 @@
 		</gamma>
 		<gamma energy="1917.7" intensity="0.0002235" iccTotal="0.0015" iccK="0.0012702" iccL1="0.00016965" iccL2="7.9545E-06" iccL3="1.722E-06" mult="3" fl="162" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1920.7" intensity="0.0009387" iccTotal="0.001302" iccK="0.00110227" iccL1="0.000142439" iccL2="9.45773E-06" iccL3="3.91511E-06" mult="4" fl="162" tl="8">
@@ -486872,12 +486756,10 @@
 		</gamma>
 		<gamma energy="1932.6" intensity="0" iccTotal="0.0004797" iccK="0.000409616" iccL1="5.15198E-05" iccL2="1.54415E-06" iccL3="1.72884E-06" mult="2" fl="166" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1936.9" intensity="2.1233E-03" iccTotal="0.000993" iccK="0.000847923" iccL1="0.000106648" iccL2="3.1915E-06" iccL3="3.57579E-06" mult="2" fl="167" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1954" intensity="0.0016092" iccTotal="0.0004711" iccK="0.000402272" iccL1="5.05961E-05" iccL2="1.50375E-06" iccL3="1.69078E-06" mult="2" fl="156" tl="7">
@@ -486904,7 +486786,6 @@
 		</gamma>
 		<gamma energy="1966.8" intensity="0.00029055" iccTotal="0.0004662" iccK="0.000398088" iccL1="5.00699E-05" iccL2="1.48112E-06" iccL3="1.66993E-06" mult="2" fl="173" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1974" intensity="0.0005364"/>
@@ -486921,7 +486802,6 @@
 		</gamma>
 		<gamma energy="1983.9" intensity="0.00025479" iccTotal="0.0004597" iccK="0.000392584" iccL1="4.93718E-05" iccL2="1.45081E-06" iccL3="1.64067E-06" mult="2" fl="176" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="1985.5" id="668" intensity="0.0007599" iccTotal="0.0004591" iccK="0.000392071" iccL1="4.93073E-05" iccL2="1.448E-06" iccL3="1.63761E-06" mult="2" fl="58" tl="0"/>
@@ -487017,12 +486897,10 @@
 		</gamma>
 		<gamma energy="2063.2" intensity="0.00070626" iccTotal="0.001656" iccK="0.00140263" iccL1="0.000187128" iccL2="8.5019E-06" iccL3="1.95408E-06" mult="3" fl="180" tl="9">
 			<coincidentGamma id="272" intensity="0.946437" a2="0" a4="0"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="2086.4" intensity="0.00020115" fl="184" tl="9">
 			<coincidentGamma id="272" intensity="0.946437"/>
-			<coincidentGamma id="294" intensity="0.0508849"/>
 			<coincidentGamma id="0" intensity="0.130373"/>
 		</gamma>
 		<gamma energy="2094.5" intensity="0.00027714"/>
@@ -487452,7 +487330,6 @@
 			<coincidentGamma id="538" intensity="0.00122845"/>
 			<coincidentGamma id="543" intensity="0.000421212"/>
 			<coincidentGamma id="568" intensity="0.00614227"/>
-			<coincidentGamma id="294" intensity="0.00197064"/>
 		</gamma>
 		<gamma energy="300.60" intensity="4.4700E-05" iccTotal="0.1565" iccK="0.131241" iccL1="0.0180288" iccL2="0.00145138" iccL3="0.000189052" mult="3" fl="187" tl="150">
 			<coincidentGamma id="0" intensity="0.110863"/>
@@ -487567,7 +487444,6 @@
 			<coincidentGamma id="588" intensity="0.00622848"/>
 			<coincidentGamma id="596" intensity="0.0183191"/>
 			<coincidentGamma id="690" intensity="0.0674424" a2="-0.025" a4="0"/>
-			<coincidentGamma id="294" intensity="0.00638471"/>
 		</gamma>
 		<gamma energy="371.90" id="670" intensity="3.0396E-04" iccTotal="0.0887" iccK="0.0744637" iccL1="0.0102005" iccL2="0.00079076" iccL3="0.000102892" mult="3" fl="105" tl="71">
 			<coincidentGamma id="0" intensity="0.0749897"/>
@@ -487647,7 +487523,6 @@
 			<coincidentGamma id="538" intensity="0.00122845"/>
 			<coincidentGamma id="543" intensity="0.000421212"/>
 			<coincidentGamma id="568" intensity="0.00614227"/>
-			<coincidentGamma id="294" intensity="0.00197064"/>
 		</gamma>
 		<gamma energy="500.50" id="677" intensity="9.8340E-05" iccTotal="0.006048" iccK="0.00511358" iccL1="0.000625363" iccL2="5.32345E-05" iccL3="5.05855E-05" mult="2" fl="133" tl="99">
 			<coincidentGamma id="0" intensity="0.0748587"/>
@@ -487845,7 +487720,7 @@
 		<xray energy="59.78" intensity="0.00187" assignment="Kb5"/>
 		<xray energy="60.962" intensity="0.031" assignment="Kb2"/>
 		<xray energy="61.141" intensity="0.0076" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 223.40(I=0.000201,neartol) 251.75(I=0.000469,edge-collision) 329.30(I=0.000112,edge-collision) 407.55(I=8.94e-05,edge-collision) 461.20(I=0.000121,neartol) 486.80(I=0.000188,absent) 525.05(I=0.000112,edge-collision) 525.05(I=0.000112,edge-collision) 558.90(I=0.000156,neartol) 563.00(I=0.000429,neartol) 572.20(I=0.0125,edge-collision) 584.35(I=0.000118,neartol) 585.80(I=0.000152,neartol) 655.10(I=0.000101,neartol) 707.10(I=0.00134,edge-collision) 785.75(I=0.000277,neartol) 787.60(I=0.000536,absent) 815.70(I=0.000232,neartol) 952.55(I=0.000416,neartol) 1124.70(I=0.00038,neartol) 1180.80(I=0.000112,edge-collision) 1181.50(I=0.000447,edge-collision) 1203.00(I=0.000201,neartol) 1228.90(I=0.000894,ensdf-conflict) 1257.20(I=0.0136,edge-collision) ...; 10 SD gammas below detectable threshold T=8.72e-05/decay: 275.4 297.7 2255.4 2330.6 2534.0 2546.1 2637.0 2677.3 2680.3 3157.0; 15 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 1838.20(rI=97) 1182.28(rI=149) 175.50(rI=93) 330.50(rI=100) 453.97(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 223.40(I=0.000201,neartol) 251.75(I=0.000469,edge-collision) 329.30(I=0.000112,edge-collision) 407.55(I=8.94e-05,edge-collision) 461.20(I=0.000121,neartol) 486.80(I=0.000188,absent) 525.05(I=0.000112,edge-collision) 525.05(I=0.000112,edge-collision) 558.90(I=0.000156,neartol) 563.00(I=0.000429,neartol) 572.20(I=0.0125,edge-collision) 584.35(I=0.000118,neartol) 585.80(I=0.000152,neartol) 655.10(I=0.000101,neartol) 707.10(I=0.00134,edge-collision) 785.75(I=0.000277,neartol) 787.60(I=0.000536,absent) 815.70(I=0.000232,neartol) 952.55(I=0.000416,neartol) 1124.70(I=0.00038,neartol) 1180.80(I=0.000112,edge-collision) 1181.50(I=0.000447,edge-collision) 1203.00(I=0.000201,neartol) 1257.20(I=0.0136,edge-collision) 1370.40(I=0.000232,neartol) ...; 10 SD gammas below detectable threshold T=8.72e-05/decay: 275.4 297.7 2255.4 2330.6 2534.0 2546.1 2637.0 2677.3 2680.3 3157.0; 15 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 1838.20(rI=97) 1182.28(rI=149) 175.50(rI=93) 330.50(rI=100) 453.97(rI=100); -->
 	</transition>
 	<transition branchRatio="1" child="Lu170" mode="it" parent="Lu170m">
 		<gamma energy="44.52" id="0" intensity="0.00845" iccTotal="114.6" iccK="0" iccL1="0.470777" iccL2="40.5111" iccL3="46.4245" mult="4" fl="7" tl="0"/>
@@ -545919,7 +545794,6 @@
 			<coincidentGamma id="4" intensity="0.150878" a2="0.25" a4="0"/>
 			<coincidentGamma id="5" intensity="0.0754389" a2="-0.139286" a4="0"/>
 			<coincidentGamma id="6" intensity="0.765474"/>
-			<coincidentGamma id="38" intensity="0.00284675"/>
 			<coincidentGamma id="7" intensity="0.271"/>
 			<coincidentGamma id="24" intensity="0.119564"/>
 		</gamma>
@@ -545945,7 +545819,6 @@
 			<coincidentGamma id="7" intensity="0.0710792"/>
 			<coincidentGamma id="57" intensity="0.563031" a2="0.25" a4="0"/>
 			<coincidentGamma id="20" intensity="0.0286471"/>
-			<coincidentGamma id="38" intensity="0.000103982"/>
 		</gamma>
 		<gamma energy="225" id="3" intensity="0.0036" iccTotal="0.0524" iccK="0.0431304" iccL1="0.00516035" iccL2="0.00104224" iccL3="0.000941628" mult="2" fl="9" tl="6">
 			<coincidentGamma id="6" intensity="0.48090926446516458"/>
@@ -545958,7 +545831,6 @@
 			<coincidentGamma id="9" intensity="0.244666" a2="0" a4="0"/>
 			<coincidentGamma id="24" intensity="0.708687" a2="0" a4="0"/>
 			<coincidentGamma id="7" intensity="0.175295"/>
-			<coincidentGamma id="38" intensity="0.0168735"/>
 			<coincidentGamma id="20" intensity="0.0706494"/>
 		</gamma>
 		<gamma energy="286.4" id="5" intensity="0.00486" iccTotal="0.118" iccK="0.0729476" iccL1="0.00961464" iccL2="0.0158592" iccL3="0.00860692" mult="403" delta="5" fl="7" tl="4">
@@ -546062,7 +545934,6 @@
 			<coincidentGamma id="9" intensity="0.244666" a2="0" a4="0"/>
 			<coincidentGamma id="24" intensity="0.708687" a2="0" a4="0"/>
 			<coincidentGamma id="7" intensity="0.175295"/>
-			<coincidentGamma id="38" intensity="0.0168735"/>
 			<coincidentGamma id="20" intensity="0.0706494"/>
 		</gamma>
 		<gamma energy="836.4" intensity="0.0018"/>
@@ -546075,7 +545946,7 @@
 			<coincidentGamma id="6" intensity="0.906865" a2="-0.0765306" a4="0.326531"/>
 		</gamma>
 		<gamma energy="912.2" intensity="0.00117"/>
-		<gamma energy="921.05" id="38" intensity="0.0009"/>
+		<gamma energy="921.05" id="38" intensity="0.0009" iccTotal="2.1E+20" iccK="1.806E+20" iccL1="2.835E+19" iccL2="1.06596E+18" iccL3="0" mult="1" e0Verified="1" fl="5" tl="0"/>
 		<gamma energy="977" intensity="0.0018"/>
 		<gamma energy="987.4" intensity="0.00846" iccTotal="0.0115" iccK="0.0095197" iccL1="0.0013731" iccL2="0.0001311" iccL3="2.06425E-05" mult="304" delta="1" fl="34" tl="11">
 			<coincidentGamma id="23" intensity="0.0272576"/>
@@ -546099,7 +545970,6 @@
 			<coincidentGamma id="7" intensity="0.0710792"/>
 			<coincidentGamma id="57" intensity="0.563031" a2="-0.158028" a4="-0.163506"/>
 			<coincidentGamma id="20" intensity="0.0286471"/>
-			<coincidentGamma id="38" intensity="0.000103982"/>
 		</gamma>
 		<gamma energy="1003.1" intensity="0.00243" iccTotal="0.01298" iccK="0.0107799" iccL1="0.00156149" iccL2="0.000121298" iccL3="1.17703E-05" mult="3" fl="15" tl="2"/>
 		<gamma energy="1005.4" intensity="0.00747" iccTotal="0.0104" iccK="0.0086008" iccL1="0.00123864" iccL2="0.00012532" iccL3="2.19544E-05" mult="304" delta="0.7" fl="16" tl="2">
@@ -546121,7 +545991,6 @@
 			<coincidentGamma id="4" intensity="0.1352423279545753" a2="0.25" a4="0"/>
 			<coincidentGamma id="5" intensity="0.067621163977287652" a2="-0.139286" a4="0"/>
 			<coincidentGamma id="6" intensity="0.57501849882808687"/>
-			<coincidentGamma id="38" intensity="0.0022996050474044546"/>
 			<coincidentGamma id="7" intensity="0.2132831571763267"/>
 			<coincidentGamma id="24" intensity="0.096583411990987092"/>
 		</gamma>
@@ -546147,7 +546016,6 @@
 			<coincidentGamma id="7" intensity="0.053354581504614654"/>
 			<coincidentGamma id="57" intensity="0.50631220124503573" a2="-0.25" a4="0"/>
 			<coincidentGamma id="20" intensity="0.021503513151859846"/>
-			<coincidentGamma id="38" intensity="7.8591471314324218E-05"/>
 		</gamma>
 		<gamma energy="1054.7" intensity="0.0045" iccTotal="0.0082" iccK="0.00676828" iccL1="0.00096842" iccL2="0.000111192" iccL3="2.33782E-05" mult="3" fl="35" tl="9">
 			<coincidentGamma id="3" intensity="0.046620589983566239" a2="0" a4="0"/>
@@ -546188,7 +546056,6 @@
 			<coincidentGamma id="4" intensity="0.1352423279545753" a2="-0.25" a4="0"/>
 			<coincidentGamma id="5" intensity="0.067621163977287652" a2="0.139286" a4="0"/>
 			<coincidentGamma id="6" intensity="0.57501849882808687"/>
-			<coincidentGamma id="38" intensity="0.0022996050474044546"/>
 			<coincidentGamma id="7" intensity="0.2132831571763267"/>
 			<coincidentGamma id="24" intensity="0.096583411990987092"/>
 		</gamma>
@@ -546225,7 +546092,6 @@
 			<coincidentGamma id="7" intensity="0.053354581504614654"/>
 			<coincidentGamma id="57" intensity="0.50631220124503573"/>
 			<coincidentGamma id="20" intensity="0.021503513151859846"/>
-			<coincidentGamma id="38" intensity="7.8591471314324218E-05"/>
 		</gamma>
 		<gamma energy="1441.3" intensity="0.0504" iccTotal="0.00125" iccK="0.00105338" iccL1="0.000139" iccL2="7.25E-06" iccL3="5.7225E-06" mult="2" fl="22" tl="1">
 			<coincidentGamma id="6" intensity="0.906865" a2="-0.25" a4="0"/>
@@ -546235,7 +546101,6 @@
 			<coincidentGamma id="9" intensity="0.244666" a2="0" a4="0"/>
 			<coincidentGamma id="24" intensity="0.708687" a2="0" a4="0"/>
 			<coincidentGamma id="7" intensity="0.175295"/>
-			<coincidentGamma id="38" intensity="0.0168735"/>
 			<coincidentGamma id="20" intensity="0.0706494"/>
 		</gamma>
 		<gamma energy="1475" intensity="0.00036"/>
@@ -546263,7 +546128,6 @@
 			<coincidentGamma id="4" intensity="0.1352423279545753"/>
 			<coincidentGamma id="5" intensity="0.067621163977287652"/>
 			<coincidentGamma id="6" intensity="0.57501849882808687"/>
-			<coincidentGamma id="38" intensity="0.0022996050474044546"/>
 			<coincidentGamma id="7" intensity="0.2132831571763267"/>
 			<coincidentGamma id="24" intensity="0.096583411990987092"/>
 		</gamma>
@@ -546289,7 +546153,6 @@
 			<coincidentGamma id="7" intensity="0.0710792"/>
 			<coincidentGamma id="57" intensity="0.563031" a2="-0.25" a4="0"/>
 			<coincidentGamma id="20" intensity="0.0286471"/>
-			<coincidentGamma id="38" intensity="0.000103982"/>
 		</gamma>
 		<gamma energy="1738.9" intensity="0.0108"/>
 		<gamma energy="1760.7" intensity="1.0080E-02" iccTotal="0.0032" iccK="0.00266464" iccL1="0.00038144" iccL2="2.71488E-05" iccL3="4.2944E-06" mult="304" delta="0.8" fl="33" tl="2">
@@ -546313,7 +546176,6 @@
 			<coincidentGamma id="9" intensity="0.22013575881892525" a2="0" a4="0"/>
 			<coincidentGamma id="24" intensity="0.63763461175136971" a2="0" a4="0"/>
 			<coincidentGamma id="7" intensity="0.14192509987264554"/>
-			<coincidentGamma id="38" intensity="0.015181776470270709"/>
 			<coincidentGamma id="20" intensity="0.057200116009278351"/>
 		</gamma>
 		<gamma energy="1810.7" intensity="0.00189" iccTotal="0.0007594" iccK="0.000640782" iccL1="8.4825E-05" iccL2="3.74004E-06" iccL3="3.10974E-06" mult="2" fl="35" tl="2">
@@ -546335,7 +546197,6 @@
 			<coincidentGamma id="4" intensity="0.1352423279545753" a2="0.25" a4="0"/>
 			<coincidentGamma id="5" intensity="0.067621163977287652" a2="-0.139286" a4="0"/>
 			<coincidentGamma id="6" intensity="0.57501849882808687"/>
-			<coincidentGamma id="38" intensity="0.0022996050474044546"/>
 			<coincidentGamma id="7" intensity="0.2132831571763267"/>
 			<coincidentGamma id="24" intensity="0.096583411990987092"/>
 		</gamma>
@@ -546357,7 +546218,6 @@
 			<coincidentGamma id="4" intensity="0.150878" a2="-0.25" a4="0"/>
 			<coincidentGamma id="5" intensity="0.0754389" a2="0.139286" a4="0"/>
 			<coincidentGamma id="6" intensity="0.765474"/>
-			<coincidentGamma id="38" intensity="0.00284675"/>
 			<coincidentGamma id="7" intensity="0.271"/>
 			<coincidentGamma id="24" intensity="0.119564"/>
 		</gamma>
@@ -546600,7 +546460,7 @@
 		<xray energy="76.233" intensity="0.0014" assignment="Kb5"/>
 		<xray energy="77.831" intensity="0.0194" assignment="Kb2"/>
 		<xray energy="78.073" intensity="0.00254" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 383.20(I=0.0027,neartol) 398.00(I=0.00108,neartol) 586.70(I=0.00135,neartol) 634.00(I=0.00198,absent) 675.30(I=0.00288,absent) 779.00(I=0.00369,absent) 836.40(I=0.0018,absent) 869.20(I=0.00369,absent) 912.20(I=0.00117,absent) 977.00(I=0.0018,absent) 1154.20(I=0.00405,absent) 1161.00(I=0.00918,absent) 1345.80(I=0.00783,absent) 1500.90(I=0.00513,absent) 1528.10(I=0.00306,absent) 1622.90(I=0.00243,absent) 1636.50(I=0.00324,absent) 1638.70(I=0.00153,absent) 1664.10(I=0.00612,absent) 1672.40(I=0.00756,edge-collision) 1738.90(I=0.0108,absent) 1760.70(I=0.0101,edge-collision) 1772.80(I=0.00198,absent) 1836.00(I=0.011,absent) 1844.20(I=0.00423,absent) ...; 5 SD gammas below detectable threshold T=0.0009/decay: 921.0 1475.0 1821.1 2288.9 3142.0; 1 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 391.14(rI=27.9) 832.38(rI=7.1) 863.65(rI=16) 1600.67(rI=8) 795.90(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 383.20(I=0.0027,neartol) 398.00(I=0.00108,neartol) 586.70(I=0.00135,neartol) 634.00(I=0.00198,absent) 675.30(I=0.00288,absent) 779.00(I=0.00369,absent) 836.40(I=0.0018,absent) 869.20(I=0.00369,absent) 912.20(I=0.00117,absent) 977.00(I=0.0018,absent) 1154.20(I=0.00405,absent) 1161.00(I=0.00918,absent) 1345.80(I=0.00783,absent) 1500.90(I=0.00513,absent) 1528.10(I=0.00306,absent) 1622.90(I=0.00243,absent) 1636.50(I=0.00324,absent) 1638.70(I=0.00153,absent) 1664.10(I=0.00612,absent) 1672.40(I=0.00756,edge-collision) 1738.90(I=0.0108,absent) 1760.70(I=0.0101,edge-collision) 1772.80(I=0.00198,absent) 1836.00(I=0.011,absent) 1844.20(I=0.00423,absent) ...; 4 SD gammas below detectable threshold T=0.0009/decay: 1475.0 1821.1 2288.9 3142.0; 1 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 391.14(rI=27.9) 832.38(rI=7.1) 863.65(rI=16) 1600.67(rI=8) 795.90(rI=100); -->
 	</transition>
 	<transition branchRatio="0.100817895479022" child="Pt191m" mode="ec" parent="Au191">
 		<gamma energy="24.39" id="0" intensity="0.00320379629494655" iccTotal="170" iccK="0" iccL1="52.581" iccL2="37.859" iccL3="38.879" mult="304" delta="0.154" fl="7" tl="4"/>
@@ -570762,7 +570622,6 @@
 		<gamma energy="1136.5" intensity="2.5650E-03" fl="30" tl="5">
 			<coincidentGamma id="19" intensity="0.833432"/>
 			<coincidentGamma id="3" intensity="0.807195"/>
-			<coincidentGamma id="31" intensity="0.160275"/>
 		</gamma>
 		<gamma energy="1190" intensity="0"/>
 		<gamma energy="1262.1" intensity="7.8850E-03" iccTotal="0.008446" iccK="0.00699075" iccL1="0.00103041" iccL2="8.06593E-05" iccL3="7.55495E-06" mult="3" fl="34" tl="6">
@@ -570775,7 +570634,7 @@
 			<coincidentGamma id="2" intensity="0.228483" a2="0.175" a4="0"/>
 		</gamma>
 		<gamma energy="1289.1" intensity="1.1400E-02"/>
-		<gamma energy="1319.2" id="31" intensity="4.7500E-04"/>
+		<gamma energy="1319.2" id="31" intensity="4.7500E-04" iccTotal="6.794E+11" iccK="5.83333E+11" iccL1="9.17869E+10" iccL2="4.30604E+09" iccL3="0" mult="1" e0Verified="1" fl="5" tl="0"/>
 		<gamma energy="1350" intensity="1.1400E-02" iccTotal="0.007136" iccK="0.00590932" iccL1="0.000869878" iccL2="6.69714E-05" iccL3="6.46878E-06" mult="3" fl="11" tl="1">
 			<coincidentGamma id="3" intensity="0.961261" a2="0.25" a4="0"/>
 		</gamma>
@@ -570890,7 +570749,7 @@
 		<xray energy="80.762" intensity="0.00223" assignment="Kb5"/>
 		<xray energy="82.473" intensity="0.0293" assignment="Kb2"/>
 		<xray energy="82.733" intensity="0.00497" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 344.90(I=0.0199,absent) 705.00(I=0.0133,absent) 1289.10(I=0.0114,absent) 1510.60(I=0.0285,absent) 1621.40(I=0.0485,absent) 1696.70(I=0.0295,absent) 2049.20(I=0.0114,absent) 2067.40(I=0.0104,neartol) 2149.00(I=0.0095,absent) 2212.00(I=0.0333,absent) 2392.70(I=0.0171,absent) 957.20(I=0.00228,neartol); 1 SD gammas below detectable threshold T=0.000826/decay: 1319.2; 2 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 951.16(rI=46) 2069.92(rI=73) 368.20(rI=100) 546.60(rI=40) 461.00(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 344.90(I=0.0199,absent) 705.00(I=0.0133,absent) 1289.10(I=0.0114,absent) 1510.60(I=0.0285,absent) 1621.40(I=0.0485,absent) 1696.70(I=0.0295,absent) 2049.20(I=0.0114,absent) 2067.40(I=0.0104,neartol) 2149.00(I=0.0095,absent) 2212.00(I=0.0333,absent) 2392.70(I=0.0171,absent) 957.20(I=0.00228,neartol); 2 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 951.16(rI=46) 2069.92(rI=73) 368.20(rI=100) 546.60(rI=40) 461.00(rI=100); -->
 	</transition>
 	<transition branchRatio="0.038" child="Tl196" mode="it" parent="Tl196m">
 		<gamma energy="33.7" id="1" intensity="4.1565E-03" iccTotal="1020" iccK="0" iccL1="8.17734" iccL2="363.426" iccL3="391.68" mult="4" fl="4" tl="2">
@@ -594512,7 +594371,7 @@
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.99979" child="Po214" mode="b-" parent="Bi214">
-		<!-- data fix 2026-11-21: double counts removed, per ENSDF 214Bi B- decay (S. Zhu and E. A. McCutchan, NDS 175, 1 (2021), NR 0.4545). 230 keV: a second record at 8.0E-05 (an older evaluation value of the same line) removed. 280.95 and 965 keV were each listed at full intensity on both of their placements; ENSDF puts the intensity on one (the 2728.6 and 2508.1 keV levels), so the copies from the 3000.0 and 2694.6 keV levels are removed. 304.2 keV: the doublet total 8.4E-04 plus half again (4.2E-04) replaced by the 2021 values of its two lines, 304.43 keV at 3.409E-04 (1847.4 keV level) and 304.00 keV at 2.591E-04 (2508.1 keV level); their energies are left at 304.2. Other lines still predate the 2021 evaluation (tools/ensdf_audit compare --nuclide Bi214 lists them), among them the kept 230 keV record at 4.0E-05 (2021: 2.9E-05). -->
+		<!-- data fix 2026-11-21: double counts removed, per ENSDF 214Bi B- decay (S. Zhu and E. A. McCutchan, NDS 175, 1 (2021), NR 0.4545). 230 keV: a second record at 8.0E-05 (an older evaluation value of the same line) removed. 280.95 and 965 keV were each listed at full intensity on both of their placements; ENSDF puts the intensity on one (the 2728.6 and 2508.1 keV levels), so the copies from the 3000.0 and 2694.6 keV levels are removed. 304.2 keV: the doublet total 8.4E-04 plus half again (4.2E-04) replaced by the 2021 values of its two lines, 304.43 keV at 3.409E-04 (1847.4 keV level) and 304.00 keV at 2.591E-04 (2508.1 keV level); their energies are left at 304.2. Other lines still predate the 2021 evaluation (the ensdf_audit "compare" command lists them for Bi214), among them the kept 230 keV record at 4.0E-05 (2021: 2.9E-05). -->
 		<gamma energy="36.8" intensity="0" fl="44" tl="43">
 			<coincidentGamma id="93" intensity="0.0010119855671726409"/>
 			<coincidentGamma id="71" intensity="0.0025859807693924142"/>
@@ -624221,11 +624080,7 @@
 		<gamma energy="140.86" id="1" intensity="0.0534" iccTotal="2.26" iccK="0.282952" iccL1="0.0699244" iccL2="0.848178" iccL3="0.53449" mult="4" fl="2" tl="1">
 			<coincidentGamma id="0" intensity="0.0120627" a2="0.102041" a4="0.00907029"/>
 		</gamma>
-		<gamma energy="167.1" id="2" intensity="0.000267">
-			<coincidentGamma id="53" intensity="0.407225"/>
-			<coincidentGamma id="47" intensity="0.56836"/>
-			<coincidentGamma id="0" intensity="0.00708907"/>
-		</gamma>
+		<gamma energy="167.1" id="2" intensity="0.000267" iccTotal="7.4E+20" iccK="6.20638E+20" iccL1="1.16476E+20" iccL2="2.8971E+18" iccL3="0" mult="1" e0Verified="1" fl="16" tl="11"/>
 		<gamma energy="171.4" id="3" intensity="0.0009612" iccTotal="16" iccK="10.608" iccL1="1.7808" iccL2="1.48384" iccL3="0.75568" mult="103" fl="20" tl="13">
 			<coincidentGamma id="40" intensity="0.168667" a2="-0.0625" a4="0"/>
 			<coincidentGamma id="0" intensity="0.0120627"/>
@@ -624331,7 +624186,6 @@
 			<coincidentGamma id="71" intensity="0.024321" a2="0.25" a4="0"/>
 			<coincidentGamma id="0" intensity="0.0117365"/>
 			<coincidentGamma id="47" intensity="0.00345577"/>
-			<coincidentGamma id="2" intensity="0.00608024"/>
 		</gamma>
 		<gamma energy="498.8" id="25" intensity="0.0008544" iccTotal="0.0394" iccK="0.0256691" iccL1="0.00420004" iccL2="0.00458222" iccL3="0.00144953" mult="4" fl="27" tl="8">
 			<coincidentGamma id="38" intensity="0.674403" a2="0" a4="0"/>
@@ -624389,7 +624243,6 @@
 			<coincidentGamma id="0" intensity="0.00837793"/>
 			<coincidentGamma id="64" intensity="0.186239"/>
 			<coincidentGamma id="24" intensity="0.165932" a2="0.175" a4="0"/>
-			<coincidentGamma id="2" intensity="0.00119384"/>
 			<coincidentGamma id="76" intensity="0.546194" a2="-0.175" a4="0"/>
 			<coincidentGamma id="47" intensity="0.000678532"/>
 			<coincidentGamma id="53" intensity="0.000486163"/>
@@ -624487,7 +624340,6 @@
 			<coincidentGamma id="71" intensity="0.024321" a2="-0.25" a4="0"/>
 			<coincidentGamma id="0" intensity="0.0117365"/>
 			<coincidentGamma id="47" intensity="0.00345577"/>
-			<coincidentGamma id="2" intensity="0.00608024"/>
 		</gamma>
 		<gamma energy="904.4" id="58" intensity="0.010146" iccTotal="0.01093" iccK="0.00833412" iccL1="0.00130286" iccL2="0.00053087" iccL3="0.000121979" mult="4" fl="22" tl="2">
 			<coincidentGamma id="0" intensity="0.0120627"/>
@@ -624569,7 +624421,6 @@
 			<coincidentGamma id="71" intensity="0.024321" a2="0.25" a4="0"/>
 			<coincidentGamma id="0" intensity="0.0117365"/>
 			<coincidentGamma id="47" intensity="0.00345577"/>
-			<coincidentGamma id="2" intensity="0.00608024"/>
 		</gamma>
 		<gamma energy="1033" id="76" intensity="0.0042186" iccTotal="0.003014" iccK="0.00248715" iccL1="0.000348418" iccL2="3.40883E-05" iccL3="1.87109E-05" mult="2" fl="35" tl="4">
 			<coincidentGamma id="17" intensity="0.444152" a2="0.005" a4="0"/>
@@ -624603,7 +624454,6 @@
 			<coincidentGamma id="71" intensity="0.024321"/>
 			<coincidentGamma id="0" intensity="0.0117365"/>
 			<coincidentGamma id="47" intensity="0.00345577"/>
-			<coincidentGamma id="2" intensity="0.00608024"/>
 		</gamma>
 		<gamma energy="1105.6" intensity="0.0061944" iccTotal="0.02188" iccK="0.0177337" iccL1="0.00283784" iccL2="0.000294942" iccL3="1.57317E-05" mult="3" fl="37" tl="4">
 			<coincidentGamma id="17" intensity="0.444152" a2="-0.025" a4="0"/>
@@ -624891,7 +624741,7 @@
 		<xray energy="100.739" intensity="0.00028" assignment="Kb5"/>
 		<xray energy="102.948" intensity="0.0032" assignment="Kb2"/>
 		<xray energy="103.296" intensity="0.00109" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 167.10(I=0.000267,ensdf-conflict) 365.64(I=0.00278,absent) 377.50(I=0.000481,neartol) 405.91(I=0.00171,neartol) 595.80(I=0.00107,absent) 751.50(I=0.00155,absent) 767.10(I=0.00128,neartol) 790.50(I=0.00101,absent) 852.50(I=0.00155,absent) 919.50(I=0.00331,neartol) 925.80(I=0.0106,absent) 983.60(I=0.00358,absent) 1005.00(I=0.00529,neartol) 1048.80(I=0.00288,absent) 1083.20(I=0.00278,absent) 1137.30(I=0.0023,absent) 1180.30(I=0.0016,absent) 1206.00(I=0.00182,absent) 1224.60(I=0.00459,absent) 1234.90(I=0.00187,absent) 1246.60(I=0.00395,absent) 1259.50(I=0.00342,absent) 1310.90(I=0.00283,absent) 1332.60(I=0.00304,absent) 1342.70(I=0.0016,neartol) ...; G4-listed-not-in-SD[keV]: 347.81(rI=100) 1407.93(rI=48); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 365.64(I=0.00278,absent) 377.50(I=0.000481,neartol) 405.91(I=0.00171,neartol) 595.80(I=0.00107,absent) 751.50(I=0.00155,absent) 767.10(I=0.00128,neartol) 790.50(I=0.00101,absent) 852.50(I=0.00155,absent) 919.50(I=0.00331,neartol) 925.80(I=0.0106,absent) 983.60(I=0.00358,absent) 1005.00(I=0.00529,neartol) 1048.80(I=0.00288,absent) 1083.20(I=0.00278,absent) 1137.30(I=0.0023,absent) 1180.30(I=0.0016,absent) 1206.00(I=0.00182,absent) 1224.60(I=0.00459,absent) 1234.90(I=0.00187,absent) 1246.60(I=0.00395,absent) 1259.50(I=0.00342,absent) 1310.90(I=0.00283,absent) 1332.60(I=0.00304,absent) 1342.70(I=0.0016,neartol) 1359.20(I=0.00123,absent) ...; G4-listed-not-in-SD[keV]: 347.81(rI=100) 1407.93(rI=48); -->
 		<levelFeed lvl="0" probability="0.1230098401" q="4444" forbiddenness="1u"/>
 		<levelFeed lvl="1" probability="0.2255297068" q="4380.177"/>
 		<levelFeed lvl="2" probability="0.07995889605" q="4239.298" forbiddenness="1u"/>
@@ -643310,7 +643160,6 @@
 			<coincidentGamma id="202" intensity="0.000482382"/>
 			<coincidentGamma id="205" intensity="0.000561555"/>
 			<coincidentGamma id="207" intensity="0.000404003"/>
-			<coincidentGamma id="23" intensity="0.00112311"/>
 		</gamma>
 		<gamma energy="42.44" id="1" intensity="1.52E-05" iccTotal="46.3" iccK="0" iccL1="31.1599" iccL2="3.60399" iccL3="0.215573" mult="3" fl="80" tl="73">
 			<coincidentGamma id="124" intensity="8.25983e-05"/>
@@ -643422,7 +643271,6 @@
 			<coincidentGamma id="223" intensity="2.06478e-05"/>
 			<coincidentGamma id="275" intensity="0.00011058"/>
 			<coincidentGamma id="227" intensity="3.59893e-05"/>
-			<coincidentGamma id="23" intensity="6.22892e-05"/>
 		</gamma>
 		<gamma energy="56.86" intensity="0.001007" iccTotal="0.524" iccK="0" iccL1="0.143104" iccL2="0.122878" iccL3="0.129009" mult="2" fl="64" tl="60">
 			<coincidentGamma id="58" intensity="0.00304199" a2="0" a4="0"/>
@@ -643511,7 +643359,6 @@
 			<coincidentGamma id="203" intensity="1.41854e-05"/>
 			<coincidentGamma id="205" intensity="0.00041425"/>
 			<coincidentGamma id="207" intensity="0.000606195"/>
-			<coincidentGamma id="23" intensity="0.000828499"/>
 		</gamma>
 		<gamma energy="57.76" id="3" intensity="0.005225" iccTotal="153" iccK="0" iccL1="1.95534" iccL2="59.6853" iccL3="50.337" mult="4" fl="1" tl="0"/>
 		<gamma energy="68.08" id="4" intensity="3.8E-05" iccTotal="69.5" iccK="0" iccL1="0.952845" iccL2="27.668" iccL3="22.2191" mult="4" fl="5" tl="3">
@@ -643615,7 +643462,6 @@
 			<coincidentGamma id="202" intensity="0.000482382"/>
 			<coincidentGamma id="205" intensity="0.000561555"/>
 			<coincidentGamma id="207" intensity="0.000404003"/>
-			<coincidentGamma id="23" intensity="0.00112311"/>
 		</gamma>
 		<gamma energy="100.42" id="7" intensity="0.000475" iccTotal="3.1" iccK="0" iccL1="1.63556" iccL2="0.203112" iccL3="0.43245" mult="205" delta="0.23" fl="26" tl="20">
 			<coincidentGamma id="151" intensity="0.2549"/>
@@ -643710,7 +643556,6 @@
 			<coincidentGamma id="203" intensity="1.41854e-05"/>
 			<coincidentGamma id="205" intensity="0.00041425"/>
 			<coincidentGamma id="207" intensity="0.000606195"/>
-			<coincidentGamma id="23" intensity="0.000828499"/>
 		</gamma>
 		<gamma energy="116.26" intensity="0.000152" iccTotal="9" iccK="0.37674" iccL1="0.21312" iccL2="3.6684" iccL3="2.4237" mult="4" fl="97" tl="80">
 			<coincidentGamma id="260" intensity="0.626987" a2="0.0714286" a4="0"/>
@@ -643822,7 +643667,6 @@
 			<coincidentGamma id="223" intensity="3.69715e-06"/>
 			<coincidentGamma id="275" intensity="1.98003e-05"/>
 			<coincidentGamma id="227" intensity="6.44418e-06"/>
-			<coincidentGamma id="23" intensity="1.11534e-05"/>
 		</gamma>
 		<gamma energy="121.18" intensity="0.0001805" iccTotal="0.311" iccK="0.239999" iccL1="0.0284441" iccL2="0.0135752" iccL3="0.0116252" mult="2" fl="97" tl="79">
 			<coincidentGamma id="151" intensity="0.00466435"/>
@@ -643998,7 +643842,6 @@
 			<coincidentGamma id="200" intensity="6.31171e-05"/>
 			<coincidentGamma id="205" intensity="0.000101439"/>
 			<coincidentGamma id="207" intensity="7.29791e-05"/>
-			<coincidentGamma id="23" intensity="0.000202879"/>
 		</gamma>
 		<gamma energy="141" id="14" intensity="0.001976" iccTotal="0.217" iccK="0.169065" iccL1="0.0203503" iccL2="0.00872123" iccL3="0.00716751" mult="2" fl="6" tl="4">
 			<coincidentGamma id="11" intensity="0.21097"/>
@@ -644119,7 +643962,6 @@
 			<coincidentGamma id="202" intensity="0.000482382"/>
 			<coincidentGamma id="205" intensity="0.000561555"/>
 			<coincidentGamma id="207" intensity="0.000404003"/>
-			<coincidentGamma id="23" intensity="0.00112311"/>
 		</gamma>
 		<gamma energy="158.74" intensity="0.0011875" iccTotal="4.2" iccK="3.1122" iccL1="0.53088" iccL2="0.200844" iccL3="0.082866" mult="304" delta="0.55" fl="97" tl="73">
 			<coincidentGamma id="124" intensity="8.25983e-05"/>
@@ -644231,7 +644073,6 @@
 			<coincidentGamma id="223" intensity="2.06478e-05"/>
 			<coincidentGamma id="275" intensity="0.00011058"/>
 			<coincidentGamma id="227" intensity="3.59893e-05"/>
-			<coincidentGamma id="23" intensity="6.22892e-05"/>
 		</gamma>
 		<gamma energy="168.42" id="281" intensity="8.55E-05" iccTotal="0.1414" iccK="0.111126" iccL1="0.0136706" iccL2="0.00517383" iccL3="0.0040497" mult="2" fl="43" tl="32">
 			<coincidentGamma id="11" intensity="0.0538116"/>
@@ -644257,12 +644098,7 @@
 			<coincidentGamma id="3" intensity="0.00533399"/>
 			<coincidentGamma id="96" intensity="0.465919" a2="-0.0114587" a4="0"/>
 		</gamma>
-		<gamma energy="178.14" id="23" intensity="0.00019">
-			<coincidentGamma id="151" intensity="0.2549"/>
-			<coincidentGamma id="11" intensity="0.0556047"/>
-			<coincidentGamma id="3" intensity="0.00648929"/>
-			<coincidentGamma id="175" intensity="0.728284"/>
-		</gamma>
+		<gamma energy="178.14" id="23" intensity="0.00019" iccTotal="1.2E+20" iccK="1.00284E+20" iccL1="1.9164E+19" iccL2="5.436E+17" iccL3="0" mult="1" e0Verified="1" fl="34" tl="20"/>
 		<gamma energy="184.61" id="24" intensity="0.0001995" iccTotal="63" iccK="50.3559" iccL1="8.4861" iccL2="1.02123" iccL3="0.0504189" mult="103" fl="28" tl="17">
 			<coincidentGamma id="11" intensity="0.00185677"/>
 			<coincidentGamma id="3" intensity="0.00407118"/>
@@ -644403,7 +644239,6 @@
 			<coincidentGamma id="205" intensity="0.000170408"/>
 			<coincidentGamma id="274" intensity="0.00810117"/>
 			<coincidentGamma id="275" intensity="0.000477518"/>
-			<coincidentGamma id="23" intensity="0.000340817"/>
 		</gamma>
 		<gamma energy="223.8" id="33" intensity="0.012635" iccTotal="1.85" iccK="1.47279" iccL1="0.247345" iccL2="0.034077" iccL3="0.00348725" mult="304" delta="-0.18" fl="51" tl="35">
 			<coincidentGamma id="124" intensity="0.000194205"/>
@@ -644454,7 +644289,6 @@
 			<coincidentGamma id="183" intensity="0.327338"/>
 			<coincidentGamma id="272" intensity="0.0818345"/>
 			<coincidentGamma id="205" intensity="0.0861415" a2="0.05" a4="0"/>
-			<coincidentGamma id="23" intensity="0.172283"/>
 		</gamma>
 		<gamma energy="257.49" id="35" intensity="0.00133" iccTotal="1.285" iccK="1.02826" iccL1="0.17219" iccL2="0.0208556" iccL3="0.00098084" mult="3" fl="49" tl="31">
 			<coincidentGamma id="11" intensity="0.21097"/>
@@ -644700,7 +644534,6 @@
 			<coincidentGamma id="223" intensity="1.58546e-05"/>
 			<coincidentGamma id="275" intensity="8.491e-05"/>
 			<coincidentGamma id="227" intensity="2.76347e-05"/>
-			<coincidentGamma id="23" intensity="4.78292e-05"/>
 		</gamma>
 		<gamma energy="306.61" intensity="0.0019" iccTotal="0.793" iccK="0.635034" iccL1="0.106024" iccL2="0.0128387" iccL3="0.000589516" mult="3" fl="119" tl="70">
 			<coincidentGamma id="7" intensity="0.00051573"/>
@@ -644918,7 +644751,6 @@
 			<coincidentGamma id="200" intensity="6.31171e-05"/>
 			<coincidentGamma id="205" intensity="0.000101439"/>
 			<coincidentGamma id="207" intensity="7.29791e-05"/>
-			<coincidentGamma id="23" intensity="0.000202879"/>
 		</gamma>
 		<gamma energy="356.96" id="52" intensity="2.28E-05" iccTotal="0.1015" iccK="0.0288565" iccL1="0.0195286" iccL2="0.00680152" iccL3="0.0243702" mult="11" fl="60" tl="31">
 			<coincidentGamma id="11" intensity="0.0018762993762993763"/>
@@ -645045,7 +644877,6 @@
 			<coincidentGamma id="200" intensity="6.31171e-05"/>
 			<coincidentGamma id="205" intensity="0.000101439"/>
 			<coincidentGamma id="207" intensity="7.29791e-05"/>
-			<coincidentGamma id="23" intensity="0.000202879"/>
 		</gamma>
 		<gamma energy="371.83" intensity="0.000798" iccTotal="0.28" iccK="0.224392" iccL1="0.037324" iccL2="0.004508" iccL3="0.000202188" mult="3" fl="129" tl="70">
 			<coincidentGamma id="7" intensity="0.00051573"/>
@@ -645173,7 +645004,6 @@
 			<coincidentGamma id="202" intensity="0.000482382"/>
 			<coincidentGamma id="205" intensity="0.000561555"/>
 			<coincidentGamma id="207" intensity="0.000404003"/>
-			<coincidentGamma id="23" intensity="0.00112311"/>
 		</gamma>
 		<gamma energy="378.01" id="58" intensity="3.42E-05" iccTotal="0.27" iccK="0.143856" iccL1="0.0255879" iccL2="0.049869" iccL3="0.017658" mult="4" fl="60" tl="28">
 			<coincidentGamma id="39" intensity="0.0948589" a2="0.25" a4="0"/>
@@ -645714,7 +645544,6 @@
 			<coincidentGamma id="202" intensity="0.000482382"/>
 			<coincidentGamma id="205" intensity="0.000561555"/>
 			<coincidentGamma id="207" intensity="0.000404003"/>
-			<coincidentGamma id="23" intensity="0.00112311"/>
 		</gamma>
 		<gamma energy="515.2" id="86" intensity="0.000589" iccTotal="0.1938" iccK="0.155563" iccL1="0.0257173" iccL2="0.00306592" iccL3="0.000133761" mult="3" fl="79" tl="30">
 			<coincidentGamma id="145" intensity="0.25875"/>
@@ -646263,7 +646092,6 @@
 			<coincidentGamma id="34" intensity="0.0954822"/>
 			<coincidentGamma id="151" intensity="0.0492058"/>
 			<coincidentGamma id="177" intensity="0.0739329"/>
-			<coincidentGamma id="23" intensity="0.19304"/>
 			<coincidentGamma id="141" intensity="0.00173668"/>
 			<coincidentGamma id="175" intensity="0.140588"/>
 			<coincidentGamma id="3" intensity="0.00593803"/>
@@ -646398,7 +646226,6 @@
 			<coincidentGamma id="34" intensity="0.0843796"/>
 			<coincidentGamma id="151" intensity="0.0434842"/>
 			<coincidentGamma id="177" intensity="0.065336"/>
-			<coincidentGamma id="23" intensity="0.170594"/>
 			<coincidentGamma id="141" intensity="0.00153474"/>
 			<coincidentGamma id="175" intensity="0.124241"/>
 			<coincidentGamma id="3" intensity="0.00553912"/>
@@ -647556,7 +647383,7 @@
 		<xray energy="108.9546" intensity="0.0010231" assignment="Kb4"/>
 		<xray energy="109.4535" intensity="0.0089202" assignment="KO23"/>
 		<xray energy="109.6305" intensity="0.0014641" assignment="KP23"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 482.03(I=0.00175,ensdf-conflict) 601.70(I=0.000285,edge-collision) 1024.40(I=0.000409,absent) 1058.50(I=0.000627,absent) 1077.50(I=0.000342,neartol) 1432.00(I=0.00123,edge-collision) 1486.30(I=0.000257,neartol) 1919.40(I=0.000247,neartol); 2 SD gammas below detectable threshold T=0.000235/decay: 141.9 178.1; G4-listed-not-in-SD[keV]: 548.11(rI=15) 572.29(rI=100) 910.61(rI=98) 781.61(rI=13) 910.68(rI=46) 497.18(rI=36) 829.55(rI=28) 835.70(rI=33.1) 678.71(rI=90) 696.61(rI=16) 887.96(rI=26) 623.95(rI=47) 747.07(rI=30) 764.97(rI=17) 956.32(rI=100) 214.88(rI=100) 224.18(rI=6.8) 779.32(rI=6) 847.39(rI=5) 988.57(rI=100) 1117.64(rI=44) 231.62(rI=36) 326.06(rI=100) 1013.76(rI=11) 170.52(rI=36) ...; -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 482.03(I=0.00175,ensdf-conflict) 601.70(I=0.000285,edge-collision) 1024.40(I=0.000409,absent) 1058.50(I=0.000627,absent) 1077.50(I=0.000342,neartol) 1432.00(I=0.00123,edge-collision) 1486.30(I=0.000257,neartol) 1919.40(I=0.000247,neartol); 1 SD gammas below detectable threshold T=0.000235/decay: 141.9; G4-listed-not-in-SD[keV]: 548.11(rI=15) 572.29(rI=100) 910.61(rI=98) 781.61(rI=13) 910.68(rI=46) 497.18(rI=36) 829.55(rI=28) 835.70(rI=33.1) 678.71(rI=90) 696.61(rI=16) 887.96(rI=26) 623.95(rI=47) 747.07(rI=30) 764.97(rI=17) 956.32(rI=100) 214.88(rI=100) 224.18(rI=6.8) 779.32(rI=6) 847.39(rI=5) 988.57(rI=100) 1117.64(rI=44) 231.62(rI=36) 326.06(rI=100) 1013.76(rI=11) 170.52(rI=36) ...; -->
 	</transition>
 	<transition branchRatio="0.02" child="Ac224" mode="a" parent="Pa228">
 		<gamma energy="22" intensity="0">
@@ -659729,7 +659556,7 @@
 		<gamma energy="817" intensity="7.77E-09" iccTotal="0.036" iccK="0.028476" iccL1="0.004662" iccL2="0.0008946" iccL3="0.000122616" mult="304" fl="10" tl="1">
 			<coincidentGamma id="0" intensity="0.00636943" a2="0.25" a4="0"/>
 		</gamma>
-		<gamma energy="831" intensity="7.77E-09"/>
+		<gamma energy="831" intensity="7.77E-09" iccTotal="4E+18" iccK="3.3676E+18" iccL1="5.968E+17" iccL2="3.5356E+16" iccL3="0" mult="1" e0Verified="1" fl="9" tl="0"/>
 		<alpha energy="4460.94" hindrance="27" intensity="3.9E-08"/>
 		<alpha energy="4502.8" hindrance="10.6" intensity="2.1E-07"/>
 		<alpha energy="4810.04" hindrance="680" intensity="5.6E-07"/>
@@ -659771,7 +659598,7 @@
 		<xray energy="108.9546" intensity="2.0259E-07" assignment="Kb4"/>
 		<xray energy="109.4535" intensity="1.7663E-06" assignment="KO23"/>
 		<xray energy="109.6305" intensity="2.899E-07" assignment="KP23"/>
-		<!-- cascade-match: 1 SD gammas below detectable threshold T=1e-05/decay: 831.0; G4-listed-not-in-SD[keV]: 687.70(rI=25) 874.53(rI=23); -->
+		<!-- cascade-match: G4-listed-not-in-SD[keV]: 687.70(rI=25) 874.53(rI=23); -->
 		<levelFeed lvl="0" probability="0.6814578228" q="5413.63"/>
 		<levelFeed lvl="1" probability="0.3154789921" q="5355.857"/>
 		<levelFeed lvl="2" probability="0.002999790416" q="5226.792"/>
@@ -666187,7 +666014,7 @@
 		<gamma energy="857.48" id="28" intensity="0.0049" iccTotal="0.04" iccK="0.031244" iccL1="0.005356" iccL2="0.0011036" iccL3="0.0001202" mult="3" fl="32" tl="3">
 			<coincidentGamma id="0" intensity="0.00110375" a2="0.25" a4="0"/>
 		</gamma>
-		<gamma energy="860" intensity="5E-05"/>
+		<gamma energy="860" intensity="5E-05" iccTotal="1.5E+21" iccK="1.254E+21" iccL1="2.2965E+20" iccL2="1.632E+19" iccL3="0" mult="1" e0Verified="1" fl="26" tl="0"/>
 		<gamma energy="867.2" intensity="9E-05" iccTotal="0.005193" iccK="0.00421983" iccL1="0.000612774" iccL2="8.48017E-05" iccL3="3.86151E-05" mult="2" fl="65" tl="8"/>
 		<gamma energy="890.6" intensity="0.00017" iccTotal="0.01544" iccK="0.0112326" iccL1="0.00192382" iccL2="0.00102429" iccL3="0.000188059" mult="4" fl="106" tl="15">
 			<coincidentGamma id="1" intensity="0.0290056"/>
@@ -666434,7 +666261,7 @@
 		<xray energy="117.919" intensity="0.00012" assignment="Kb5"/>
 		<xray energy="120.539" intensity="0.0012" assignment="Kb2"/>
 		<xray energy="120.969" intensity="0.00044" assignment="Kb4"/>
-		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 1428.30(I=0.00028,absent) 1604.80(I=0.00037,neartol); 13 SD gammas below detectable threshold T=0.000209/decay: 860.0 985.7 1028.3 1072.2 1182.1 1328.9 1455.1 1737.2 1844.5 1861.1 1978.0 2041.7 2086.7; G4-listed-not-in-SD[keV]: 419.20(rI=9.8) 193.21(rI=22.1) 271.19(rI=22.5) 566.41(rI=100) 524.90(rI=42) 535.30(rI=100); -->
+		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 1428.30(I=0.00028,absent) 1604.80(I=0.00037,neartol); 12 SD gammas below detectable threshold T=0.000209/decay: 985.7 1028.3 1072.2 1182.1 1328.9 1455.1 1737.2 1844.5 1861.1 1978.0 2041.7 2086.7; G4-listed-not-in-SD[keV]: 419.20(rI=9.8) 193.21(rI=22.1) 271.19(rI=22.5) 566.41(rI=100) 524.90(rI=42) 535.30(rI=100); -->
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Pu241" mode="b-" parent="Np241">

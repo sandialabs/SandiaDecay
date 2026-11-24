@@ -12,7 +12,8 @@ GEANT4 edges consistent with each placement (tools/ensdf_audit/ensdfaudit/placem
           them, otherwise takes the first;
   reject  ENSDF places the gamma, but no GEANT4 edge the matcher could accept is consistent with the
           placement: the gamma gets no topology rather than a wrong one;
-  e0      a select row for a line the decay dataset lists as a pure E0 transition (no photon intensity),
+  e0      a select row for a line the decay dataset lists as a pure E0 transition with no photon (RI blank,
+          an upper limit, or between two J = 0 levels; placement.ensdf_pure_e0),
           on GEANT4's photon-free E0 edge: the enricher also marks it e0Verified, so SandiaDecay keeps
           its intensity as level flux but emits no photon (Pa-230's 634.9 keV E0 was a 0.29/decay
           "photon").

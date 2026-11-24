@@ -83,11 +83,24 @@ def g4_edges(g4levels):
   return out
 
 
+def _j_zero(lv):
+  """A firm J = 0 ENSDF level ('0+' or '0-')."""
+  return lv is not None and re.match(r'^0[+-]$', (lv.J or '').strip()) is not None
+
+
 def ensdf_pure_e0(p):
-  """True for an ENSDF line that is a pure E0 transition (multipolarity E0, no photon intensity): it emits
-  no photon, only conversion electrons (and pairs)."""
+  """True for an ENSDF line that is a pure E0 transition: it emits no photon, only conversion electrons (and
+  pairs).  Its RI is normally blank, but some datasets fill it: with an upper limit, i.e. no photon seen
+  (Pa-228 EC 178.14 keV, RI <= 0.2 and "no gamma seen"; U-232 alpha 831 keV), or between two J = 0 levels,
+  which no single photon can connect, with the transition intensity (I-118 B+ 957 keV, RI = TI).  An RI
+  measured on any other E0 line is left as a photon."""
   mult = re.sub(r'[\[\]()\s]', '', (p.g.mult or '').upper())
-  return mult == 'E0' and not (p.g.ri.val and p.g.ri.val > 0)
+  if mult != 'E0':
+    return False
+  ri = p.g.ri
+  if not (ri.val and ri.val > 0) or ri.qual in ('LT', 'LE'):
+    return True
+  return _j_zero(p.lvl_i) and _j_zero(p.lvl_f)
 
 
 def _ensdf_jpi(lv):

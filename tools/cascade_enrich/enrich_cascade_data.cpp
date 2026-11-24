@@ -546,8 +546,9 @@ const char* const kHeaderDoc =
 "                   2026) and Th-230 634.9 keV [E0] following U-234 alpha\n"
 "                   decay (NDS 197, 2024). It is also set where the ENSDF decay\n"
 "                   dataset (NNDC distribution of 5-Nov-2026) lists the line as a\n"
-"                   pure E0 transition with no photon intensity and it sits on\n"
-"                   GEANT4's photon-free E0 edge; its intensity is then the\n"
+"                   pure E0 transition with no photon (RI blank, an upper limit,\n"
+"                   or between two J = 0 levels) and it sits on GEANT4's\n"
+"                   photon-free E0 edge; its intensity is then the\n"
 "                   transition intensity, and no photon is emitted.\n"
 "   fl, tl          \"from level\" and \"to level\": indices of the nuclear levels\n"
 "                   (in the GEANT4 progeny level scheme) that this gamma\n"
@@ -648,6 +649,21 @@ const char* const kHeaderDoc =
 // with the glossary. Idempotency is provided by strip_cascade_detail(), which is
 // called first to remove any prior glossary/cascade-match comments and cascade
 // attributes, so re-running the tool on its own output is a fixed point.
+// XML forbids "--" inside a comment. rapidxml (and so SandiaDecay) reads one anyway,
+// but strict parsers then reject the whole file, so fail rather than write one.
+void check_comments_well_formed(const xml_node<char>* node) {
+  for (const xml_node<char>* c = node->first_node(); c; c = c->next_sibling()) {
+    if (c->type() == rapidxml::node_comment) {
+      const std::string text(c->value(), c->value_size());
+      if (text.find("--") != std::string::npos || (!text.empty() && text.back() == '-'))
+        throw std::runtime_error("XML comment contains '--' (or ends in '-'): " +
+                                 text.substr(0, 120));
+    } else if (c->type() == rapidxml::node_element) {
+      check_comments_well_formed(c);
+    }
+  }
+}
+
 void insert_header_doc(rapidxml::xml_document<char>& doc, xml_node<char>* root) {
   if (std::string(kHeaderDoc).find("--") != std::string::npos)
     throw std::runtime_error("Generated XML comment contains forbidden '--'");
@@ -2469,6 +2485,8 @@ int main(int argc, char** argv) {
         (n_u238_parent_branch != 1 || n_u238_alpha_feed_fixed != 1))
       throw std::runtime_error(
           "Reviewed U238->Th234 alpha/feed correction did not match exactly once");
+
+    check_comments_well_formed(&doc);
 
     std::ofstream out(out_path, std::ios::out | std::ios::binary);
     if (!out) { std::cerr << "Cannot open output.\n"; return 1; }

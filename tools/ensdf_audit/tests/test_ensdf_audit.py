@@ -91,6 +91,28 @@ class ToyScheme(unittest.TestCase):
       self.assertAlmostEqual(W(i) * self.eng.following(i, j), W(j) * self.eng.preceding(j, i, P))
 
 
+class PureE0(unittest.TestCase):
+  """Which ENSDF E0 lines are photon-free (ensdf_pure_e0), from the RI field and the level spins."""
+
+  @staticmethod
+  def p(mult, ri, ri_unc, j_i, j_f):
+    from types import SimpleNamespace as NS
+    return NS(g=NS(mult=mult, ri=ensdf.parse_value(ri, ri_unc)), lvl_i=NS(J=j_i), lvl_f=NS(J=j_f))
+
+  def test_photon_free(self):
+    self.assertTrue(placement.ensdf_pure_e0(self.p('E0', '', '', '2+', '2+')))         # RI blank
+    self.assertTrue(placement.ensdf_pure_e0(self.p('[E0]', '', '', '0+', '0+')))
+    self.assertTrue(placement.ensdf_pure_e0(self.p('E0', '0.2', 'LE', '3(+)', '3(+)')))  # Pa-228 178.14 keV
+    self.assertTrue(placement.ensdf_pure_e0(self.p('E0', '0.0003', 'LT', '0+', '0+')))   # U-232 831 keV
+    self.assertTrue(placement.ensdf_pure_e0(self.p('E0', '0.023', '3', '0+', '0+')))     # I-118 957 keV
+
+  def test_photon_kept(self):
+    self.assertFalse(placement.ensdf_pure_e0(self.p('E0', '0.5', '1', '2+', '2+')))     # measured RI, J != 0
+    self.assertFalse(placement.ensdf_pure_e0(self.p('E0', '0.5', '1', '(0+)', '0+')))   # tentative J = 0
+    self.assertFalse(placement.ensdf_pure_e0(self.p('E0+M1+E2', '', '', '2+', '2+')))
+    self.assertFalse(placement.ensdf_pure_e0(self.p('E2', '', '', '2+', '0+')))
+
+
 class LibGamma:
   """A library gamma as placement.place sees it."""
   def __init__(self, energy, intensity):
