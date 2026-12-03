@@ -86,6 +86,38 @@ int main(int argc, char** argv) {
       check(near(i909, 9.56E-05, 0.01), "Sr89 chain: 909 keV yield 9.56E-05 per Sr-89 decay (+-1 %), got "
                                             + std::to_string(i909));
     }
+
+    // --- Hf-181 (2026-12-02): ENSDF NDS 106, 367 (2005), NuDat3, Laraweb: 133.02 keV 43.3 %, 482.18 keV 80.5 % and
+    //     Ta K x-rays 31 % per decay.  A second branch, Hf181 -> Ta181m (br 0.993), duplicated Hf181 -> Ta181 (which
+    //     already lists the 615.2 keV, 18 us level's de-excitation), so with Ta181m's IT the lines came out 2.2x. ---
+    const SandiaDecay::Nuclide* hf181 = db.nuclide("Hf181");
+    check(hf181 != nullptr, "Hf181 exists");
+    if (hf181) {
+      double br_sum = 0.0;
+      bool feeds_ta181m = false;
+      for (const SandiaDecay::Transition* tr : hf181->decaysToChildren) {
+        br_sum += tr->branchRatio;
+        feeds_ta181m = feeds_ta181m || (tr->child && tr->child->symbol == "Ta181m");
+      }
+      check(!feeds_ta181m, "Hf181 has no branch to Ta181m");
+      check(near(br_sum, 1.0, 1e-9), "Hf181 branch ratios sum to 1, got " + std::to_string(br_sum));
+
+      // Per Hf-181 decay at an age where any short-lived daughter would be in equilibrium.
+      SandiaDecay::NuclideMixture mix;
+      mix.addNuclideByActivity(hf181, 1.0);
+      const double age = 3600.0;
+      const double act = mix.activity(age, hf181);
+      double i133 = 0.0, i482 = 0.0, ta_k = 0.0;
+      for (const SandiaDecay::EnergyRatePair& g : mix.gammas(age, SandiaDecay::NuclideMixture::OrderByEnergy, false)) {
+        if (std::fabs(g.energy - 133.02) < 0.3) i133 += g.numPerSecond / act;
+        if (std::fabs(g.energy - 482.18) < 0.3) i482 += g.numPerSecond / act;
+      }
+      for (const SandiaDecay::EnergyRatePair& x : mix.xrays(age, SandiaDecay::NuclideMixture::OrderByEnergy))
+        if (x.energy > 55.0 && x.energy < 68.0) ta_k += x.numPerSecond / act;
+      check(near(i133, 0.433, 0.02), "Hf181: 133.02 keV 0.433 per decay (+-2 %), got " + std::to_string(i133));
+      check(near(i482, 0.805, 0.02), "Hf181: 482.18 keV 0.805 per decay (+-2 %), got " + std::to_string(i482));
+      check(near(ta_k, 0.31, 0.05), "Hf181: Ta K x-rays 0.31 per decay (+-5 %), got " + std::to_string(ta_k));
+    }
   } catch (const std::exception& e) {
     std::cerr << "exception: " << e.what() << "\n";
     return 1;

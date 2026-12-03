@@ -2131,61 +2131,12 @@ vector<EnergyRatePair> NuclideMixture::decayParticle( double time,
           if( type == GammaParticle && particle.e0_verified )
             continue;
 
-  //Comment from Greg T. in his code to read tori.db3:
-  // The ToRI x-ray database will return x-rays for GS->isomeric state transitions,
-  // even if the x-rays originate from the isomeric de-excitation
-  // so, we don't want to repeat different isomeric states of the same child
-  //
-  //wcjohns: and example is Br83, which decays to Kr83 and Kr83m, which the
-  //         database has the same xrays (energies and intensities) listed
-  //         for both
-          if( type == XrayParticle )
-          {
-            bool duplicate = false;
-            
-            for( size_t prevDecay = 0; prevDecay < decayIndex; ++prevDecay )
-            {
-              //I'm not totally happy with this next test - it seems like results
-              //  could depend on the order of transistions in the vector...
-              const Transition *prevTrans = nuclide->decaysToChildren[prevDecay];
-              if( transition->parent && prevTrans->parent
-                  && transition->child && prevTrans->child
-                 && transition->parent->atomicNumber == prevTrans->parent->atomicNumber
-                 && transition->parent->massNumber == prevTrans->parent->massNumber
-                 && transition->parent->isomerNumber == prevTrans->parent->isomerNumber
-                 && transition->child->atomicNumber == prevTrans->child->atomicNumber
-                 )
-              {
-                duplicate = true;
-                break;
-              }
-            }
-            
-            if( duplicate )
-              continue;
-            
-            /*
-             //20181220: below is how wcjohnson had been detecting duplicates,
-             //          but on further review (and greater understanding of
-             //          the issue), it probably isnt correct, so for the
-             //          current time, will use the above solution reproducing
-             //          Greg solution
-            //XXX: Note below neglects situations where you add a nuclide to
-            //  the NuclideMixture that is a iso>0 state, and its a decendant of
-            //  another nuclide that you added
-            if( transition->parent->isomerNumber
-//               && !transition->child->isomerNumber
-               && transition->parent && transition->child
-               && transition->parent->atomicNumber == transition->child->atomicNumber
-               && transition->parent->massNumber == transition->child->massNumber
-               && !includesNuclide( m_originalNuclides, transition->parent )
-               )
-            {
-              continue;
-            }
-             */
-          }//if( type == XrayParticle )
-          
+          // X-rays are treated like every other product: each transition's intensities are
+          //  conditional on that transition, so its contribution is weighted by its branch ratio.
+          //  (Before 2026-12, x-rays from all but the first transition of a parent to a given
+          //  daughter element were skipped, a work-around for the 2019 import repeating a
+          //  parent's x-rays on each of its branches; the data now satisfies
+          //  sum_i(br_i * I_i) = per-parent-decay yield, so no such skip is needed.)
           energies.push_back( particle.energy );
           branchratios.push_back( activity * particle.intensity * transition->branchRatio );
         }//if( particle.type == type )

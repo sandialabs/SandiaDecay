@@ -69,3 +69,14 @@ add_test( NAME sandia_decay_annihilation_min COMMAND annihilation_tests
   "${CMAKE_CURRENT_SOURCE_DIR}/../sandia.decay.min.xml" )
 add_test( NAME sandia_decay_annihilation_nocoinc COMMAND annihilation_tests
   "${CMAKE_CURRENT_SOURCE_DIR}/../sandia.decay.nocoinc.min.xml" )
+
+# Decay x-ray yields: NuclideMixture emits sum(br * I) for every parent (no transition skipped), one x-ray list per
+# parent and daughter element, and the evaluated K x-rays of I-123, In-111, Se-75, Cs-131, Br-83/Kr-83m, ...
+add_executable( xray_yield_tests xray_yield_tests.cpp )
+target_link_libraries( xray_yield_tests SandiaDecay )
+add_test( NAME sandia_decay_xray_yield_full COMMAND xray_yield_tests
+  "${CMAKE_CURRENT_SOURCE_DIR}/../sandia.decay.xml" )
+add_test( NAME sandia_decay_xray_yield_min COMMAND xray_yield_tests
+  "${CMAKE_CURRENT_SOURCE_DIR}/../sandia.decay.min.xml" )
+add_test( NAME sandia_decay_xray_yield_nocoinc COMMAND xray_yield_tests
+  "${CMAKE_CURRENT_SOURCE_DIR}/../sandia.decay.nocoinc.min.xml" )

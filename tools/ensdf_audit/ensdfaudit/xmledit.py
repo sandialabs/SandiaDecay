@@ -23,6 +23,8 @@ Plan format:
                                                      # an id that no product uses or references
      {"op": "drop_dangling_coinc", "tr": [...]}
      {"op": "remove_transition", "tr": [...], "tr_occurrence": 1, "covered_by": 0}   # or "products": [...]
+     {"op": "set_xrays", "tr": [...], "shell": "K", "old": [["Ka1", "27.472", "0.466"], ...],
+      "new": [["Ka1", "27.472", "0.4661"], ...]}    # one shell's x-rays, replaced or added (xray_plan.py)
    Any op may carry "tr_occurrence" to pick one of several transitions with the same key.
    ]}
 
@@ -59,6 +61,11 @@ def _set_attr_text(line, attr, value):
 
 class EditError(Exception):
   pass
+
+
+def shell_of(assignment):
+  """'K' or 'L' (the first letter of an x-ray assignment such as Ka1 or Lb2)."""
+  return (assignment or '?')[:1]
 
 
 class Editor:
@@ -410,6 +417,41 @@ class Editor:
       self.deletes.add(x.line)
     self.inserts.setdefault(first, []).extend(
       '%s<xray energy="%s" intensity="%s" assignment="%s"/>' % (indent, e, i, a) for a, e, i in op['new'])
+
+  def op_set_xrays(self, op):
+    """Replace a transition's x-rays of one shell (`shell`: 'K' or 'L', by assignment) with `new`
+    ([[assignment, energy, intensity], ...] or [..., {extra attributes}], strings; empty to remove them).
+    `old` must list the current ones exactly, in file order, as [assignment, energy, intensity] attribute
+    text (empty when the shell has none).  New lines go where the first old one was; with none, before the
+    transition's first x-ray of higher energy, else after its last product.  Used by xray_plan.py."""
+    tr = self._tr(op['tr'], op.get('tr_occurrence'))
+    xs = [x for x in tr.xrays if shell_of(x.a.get('assignment')) == op['shell']]
+    have = [[x.a.get('assignment'), x.a.get('energy'), x.a.get('intensity')] for x in xs]
+    self._check(have == [list(o) for o in op['old']],
+                'set_xrays %s %s: current %s, expected %s' % (tr, op['shell'], have, op['old']))
+    for x in xs:
+      self._check(x.line not in self.deletes, 'set_xrays %s %s: x-ray removed by an earlier op' % (tr, op['shell']))
+      self._check(x.end_line == x.line, 'set_xrays %s %s: x-ray has children' % (tr, op['shell']))
+    key = (tr.line, op['shell'])
+    self._check(key not in self.once, 'set_xrays %s %s: applied twice' % (tr, op['shell']))
+    self.once.add(key)
+    if xs:
+      at = xs[0].line
+      indent = re.match(r'^(\s*)', self.lines[at]).group(1)
+    else:
+      self._check(tr.products, 'set_xrays %s: transition has no products' % tr)
+      emin = min((float(n[1]) for n in op['new']), default=0.0)
+      later = [x for x in tr.xrays if x.energy > emin]
+      at = later[0].line if later else tr.products[-1].end_line + 1
+      indent = re.match(r'^(\s*)', self.lines[tr.products[-1].line]).group(1)
+    new_lines = []
+    for n in op['new']:
+      extra = n[3] if len(n) > 3 else {}
+      attrs = [('energy', n[1]), ('intensity', n[2]), ('assignment', n[0])] + list(extra.items())
+      new_lines.append('%s<xray %s/>' % (indent, ' '.join('%s="%s"' % kv for kv in attrs)))
+    for x in xs:
+      self.deletes.add(x.line)
+    self.inserts.setdefault(at, []).extend(new_lines)
 
   def op_set_element_k_xrays(self, op):
     """Replace the fluorescence K x-rays (energy >= `kmin` keV) of the `symbol` element block with `new`

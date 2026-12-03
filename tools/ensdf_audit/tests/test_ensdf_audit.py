@@ -12,7 +12,7 @@ import collections
 import tempfile
 import xml.etree.ElementTree as ET
 
-from ensdfaudit import ensdf, scheme, coinc, fetch, g4, placement, sdxml, xmledit, zipindex  # noqa: E402
+from ensdfaudit import ensdf, scheme, coinc, fetch, g4, placement, sdxml, xmledit, xrays, zipindex  # noqa: E402
 import coinc_plan  # noqa: E402
 
 SNAP = os.path.join(os.path.dirname(HERE), 'snapshots')
@@ -372,6 +372,101 @@ class XmleditChildren(unittest.TestCase):
       with self.assertRaises(xmledit.EditError):     # a link to an id that names no gamma
         xmledit.Editor(path).apply({'ops': [{'op': 'replace_coinc_list', 'tr': tr, 'energy': '300.0',
                                              'links': [['42', '0.5']]}]})
+
+
+class SetXrays(unittest.TestCase):
+  XML = """<?xml version="1.0"?>
+<document xmlns="sandia.decay.xsd">
+	<transition branchRatio="0.9" child="B" mode="ec" parent="A">
+		<electronCapture energy="0" intensity="1"/>
+		<gamma energy="100" intensity="0.5"/>
+		<xray energy="11.0" intensity="0.02" assignment="La1"/>
+		<xray energy="60.0" intensity="0.2" assignment="Ka2"/>
+		<xray energy="61.0" intensity="0.3" assignment="Ka1"/>
+	</transition>
+	<transition branchRatio="0.1" child="B" mode="b+" parent="A">
+		<positron energy="500" intensity="1"/>
+	</transition>
+	<transition branchRatio="0.001" child="C" mode="b-n" parent="A">
+	</transition>
+</document>"""
+
+  def _xml(self, tmp):
+    path = os.path.join(tmp, 'x.xml')
+    with open(path, 'w') as f:
+      f.write(self.XML)
+    return path
+
+  def test_replaces_one_shell_and_inserts_by_energy(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = self._xml(tmp)
+      ed = xmledit.Editor(path)
+      ed.apply({'ops': [
+        {'op': 'set_xrays', 'tr': ['A', 'B', 'ec'], 'shell': 'K',
+         'old': [['Ka2', '60.0', '0.2'], ['Ka1', '61.0', '0.3']],
+         'new': [['Ka2', '60.0', '0.25'], ['Ka1', '61.0', '0.35'], ['Kb1', '69.0', '0.1']]},
+        {'op': 'set_xrays', 'tr': ['A', 'B', 'b+'], 'shell': 'K', 'old': [],
+         'new': [['Ka2', '60.0', '0.25'], ['Ka1', '61.0', '0.35'], ['Kb1', '69.0', '0.1']]}]})
+      ed.write(path)
+      ET.parse(path)                                  # well formed
+      lib = sdxml.Library(path)
+      ec, bp = lib.transition('A', 'B', 'ec'), lib.transition('A', 'B', 'b+')
+      self.assertEqual([(x.a['assignment'], x.a['intensity']) for x in ec.xrays],
+                       [('La1', '0.02'), ('Ka2', '0.25'), ('Ka1', '0.35'), ('Kb1', '0.1')])   # L untouched
+      self.assertEqual([x.a['assignment'] for x in bp.xrays], ['Ka2', 'Ka1', 'Kb1'])
+      self.assertEqual(len(bp.products), 4)           # positron + 3 x-rays
+
+  def test_fail_closed(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = self._xml(tmp)
+      ok = {'op': 'set_xrays', 'tr': ['A', 'B', 'ec'], 'shell': 'K',
+            'old': [['Ka2', '60.0', '0.2'], ['Ka1', '61.0', '0.3']], 'new': []}
+      with self.assertRaises(xmledit.EditError):     # the current list is not what the plan expects
+        xmledit.Editor(path).apply({'ops': [dict(ok, old=[['Ka1', '61.0', '0.3']])]})
+      with self.assertRaises(xmledit.EditError):     # applied twice
+        xmledit.Editor(path).apply({'ops': [ok, ok]})
+      with self.assertRaises(xmledit.EditError):     # a transition with no products takes no lines
+        xmledit.Editor(path).apply({'ops': [{'op': 'set_xrays', 'tr': ['A', 'C', 'b-n'], 'shell': 'K', 'old': [],
+                                             'new': [['Ka1', '61.0', '0.3']]}]})
+      ed = xmledit.Editor(path)                       # removing a shell
+      ed.apply({'ops': [ok]})
+      ed.write(path)
+      self.assertEqual([x.a['assignment'] for x in sdxml.Library(path).transition('A', 'B', 'ec').xrays], ['La1'])
+
+
+class LevelMatching(unittest.TestCase):
+  @staticmethod
+  def rows(*levels):
+    return [{'p_energy': e, 'p_energy_shift': sh, 'half_life_sec': hl, 'tag': tag} for e, sh, hl, tag in levels]
+
+  def test_a_level_is_not_borrowed_from_a_sibling_state(self):
+    # IAEA lists only Ba-129's ground state (2.23 h); Ba-129m (2.16 h) is within 5 % of it but must not take it.
+    rs = self.rows(('0', '', '8028', 'gs'))
+    self.assertEqual(xrays.iaea_match(rs, 0, 8028.0, [(1, 7776.0)])[0]['tag'], 'gs')
+    self.assertIsNone(xrays.iaea_match(rs, 1, 7776.0, [(0, 8028.0)]))
+    # Without the sibling, the old 5 % fallback still applies.
+    self.assertEqual(xrays.iaea_match(rs, 1, 7776.0)[0]['tag'], 'gs')
+
+  def test_shifted_levels_are_of_either_kind(self):
+    # Tb-154: IAEA lists 0+X (9.97 h) and 0+Y (22.7 h) only; the 21.5 h ground state gets neither, since
+    # Tb-154m2 (22.7 h) matches 0+Y exactly and 0+X is 2x off.
+    rs = self.rows(('0', 'X', '35902.8', 'x'), ('0', 'Y', '81720', 'y'))
+    sib = {0: (0, 77400.0), 1: (1, 33840.0), 2: (2, 81720.0)}
+    get = lambda i: xrays.iaea_match(rs, sib[i][0], sib[i][1], [v for k, v in sib.items() if k != i])
+    self.assertIsNone(get(0))
+    self.assertEqual(get(1)[0]['tag'], 'x')
+    self.assertEqual(get(2)[0]['tag'], 'y')
+
+  def test_same_kind_preferred_over_half_life(self):
+    # In-128 (0.84 s) and In-128m (0.72 s): kinds decide, not the nearer half-life.
+    rs = self.rows(('0', '', '0.84', 'gs'), ('340', '', '0.72', 'm'))
+    self.assertEqual(xrays.iaea_match(rs, 0, 0.80, [(1, 0.75)])[0]['tag'], 'gs')
+    self.assertEqual(xrays.iaea_match(rs, 1, 0.75, [(0, 0.80)])[0]['tag'], 'm')
+
+  def test_endf_file_kept_by_the_state_it_matches(self):
+    endf = {(56, 129, 0): {'hl': 8028.0, 'tag': 'gs'}}
+    self.assertEqual(xrays.endf_match(endf, 56, 129, 0, 8028.0, [(1, 7776.0)])['tag'], 'gs')
+    self.assertIsNone(xrays.endf_match(endf, 56, 129, 1, 7776.0, [(0, 8028.0)]))
 
 
 class ZipIndex(unittest.TestCase):
