@@ -317,6 +317,160 @@ int main(int argc, char** argv) {
       {"Cf247", PT::AlphaParticle, PT::AlphaParticle, 0.00035, 0.002, "one alpha mode, 0.035 % (was 0.0007)"},
       {"Am241", PT::AlphaParticle, PT::AlphaParticle, 0.998, 0.002,
        "nine alpha records were listed twice (was 1.995); ENSDF 100 %"},
+      // Particle records listed twice in one transition (2026-12-05; scratch manual_plan.py PDUP): the second copy
+      // removed, so the kind sums to about one per decay of the branch again.
+      {"At216m", PT::AlphaParticle, PT::AlphaParticle, 1.0, 0.002, "one record listed twice (was 2); ENSDF 1"},
+      {"Ac225", PT::AlphaParticle, PT::AlphaParticle, 0.99805, 0.002,
+       "13 records listed twice (was 1.988); ENSDF 0.998"},
+      {"At216", PT::AlphaParticle, PT::AlphaParticle, 1.00445, 0.002,
+       "one record listed twice (was 1.979); ENSDF 1.013"},
+      {"At198", PT::AlphaParticle, PT::AlphaParticle, 0.973298, 0.002,
+       "one record listed twice (was 1.943) x branch 0.97; ENSDF 1.002"},
+      {"Po196", PT::AlphaParticle, PT::AlphaParticle, 0.94, 0.002,
+       "one record listed twice (was 1.88) x branch 0.94; ENSDF 1"},
+      {"Po194", PT::AlphaParticle, PT::AlphaParticle, 0.929535, 0.002,
+       "one record listed twice (was 1.857) x branch 0.93; ENSDF 0.9995"},
+      {"Ac214", PT::AlphaParticle, PT::AlphaParticle, 0.93, 0.002,
+       "two records listed twice (was 1.823) x branch 0.93; ENSDF 0.9841"},
+      {"Bi189m", PT::AlphaParticle, PT::AlphaParticle, 0.83, 0.002,
+       "one record listed twice (was 1.56) x branch 0.83; ENSDF 1"},
+      {"Pu238", PT::AlphaParticle, PT::AlphaParticle, 0.999981, 0.002, "one record listed twice (was 1.709); ENSDF 1"},
+      {"Er153", PT::AlphaParticle, PT::AlphaParticle, 0.53, 0.002,
+       "one record listed twice (was 1.06) x branch 0.53; ENSDF 1"},
+      {"Ac216m", PT::AlphaParticle, PT::AlphaParticle, 1.0, 0.002, "one record listed twice (was 1.462); ENSDF 1"},
+      {"Ra221", PT::AlphaParticle, PT::AlphaParticle, 1.0425, 0.002,
+       "two records listed twice (was 1.377); ENSDF 1.012"},
+      {"Pa233", PT::BetaParticle, PT::BetaParticle, 1.0176, 0.002, "six records listed twice (was 2.035); ENSDF 1.019"},
+      {"Pa235", PT::BetaParticle, PT::BetaParticle, 1.0004, 0.002, "two records listed twice (was 2); ENSDF 1"},
+      {"Th235", PT::BetaParticle, PT::BetaParticle, 0.997, 0.002, "one record listed twice (was 1.927); ENSDF 0.997"},
+      {"Es255", PT::BetaParticle, PT::BetaParticle, 0.92, 0.002,
+       "one record listed twice (was 1.84) x branch 0.92; ENSDF 1"},
+      {"Np242", PT::BetaParticle, PT::BetaParticle, 0.9977, 0.002,
+       "one record listed twice (was 1.828); ENSDF lists its 88 % twice"},
+      {"Dy165", PT::BetaParticle, PT::BetaParticle, 1.0033, 0.002, "one record listed twice (was 1.833); ENSDF 1.001"},
+      {"Ag120", PT::BetaParticle, PT::BetaParticle, 0.8, 0.002,
+       "three records listed twice (was 1.6); ENSDF 80 %, three levels"},
+      {"Rh108", PT::BetaParticle, PT::BetaParticle, 1.003, 0.002, "two records listed twice (was 1.793); ENSDF 1.003"},
+      {"Bi214", PT::BetaParticle, PT::BetaParticle, 0.998587, 0.002,
+       "12 records listed twice (was 1.765) x branch 0.9998; ENSDF 1"},
+      {"Au203", PT::BetaParticle, PT::BetaParticle, 0.997, 0.002, "one record listed twice (was 1.717); ENSDF 0.995"},
+      {"In122", PT::BetaParticle, PT::BetaParticle, 0.9965, 0.002, "one record listed twice (was 1.686); ENSDF 0.9965"},
+      {"Cl42", PT::BetaParticle, PT::BetaParticle, 0.62, 0.002,
+       "three records listed twice (was 1.24); ENSDF 62 %, three levels"},
+      {"Rb90", PT::BetaParticle, PT::BetaParticle, 1.00257, 0.002,
+       "three records listed twice (was 1.62); ENSDF 1.003"},
+      {"Pr146", PT::BetaParticle, PT::BetaParticle, 1.008, 0.002,
+       "seven records listed twice (was 1.612); ENSDF 1.049"},
+      {"Sr95", PT::BetaParticle, PT::BetaParticle, 0.99584, 0.002, "one record listed twice (was 1.553); ENSDF 0.9958"},
+      {"Eu157", PT::BetaParticle, PT::BetaParticle, 1.01, 0.002, "one record listed twice (was 1.49); ENSDF 1.02"},
+      {"Er175", PT::BetaParticle, PT::BetaParticle, 1.0, 0.002,
+       "one record listed twice (was 1.35); ENSDF gives no feedings"},
+      {"Tc103", PT::BetaParticle, PT::BetaParticle, 1.00945, 0.002, "one record listed twice (was 1.349); ENSDF 1.009"},
+      {"Sr99", PT::BetaParticle, PT::BetaParticle, 0.9943, 0.002,
+       "three records listed twice (was 1.311); ENSDF 0.9943"},
+      {"Se83m", PT::BetaParticle, PT::BetaParticle, 1.01309, 0.002, "one record listed twice (was 1.323); ENSDF 1.014"},
+      {"F23", PT::BetaParticle, PT::BetaParticle, 1.099, 0.002, "one record listed twice (was 1.399); ENSDF 1.114"},
+      {"Ba143", PT::BetaParticle, PT::BetaParticle, 1.0207, 0.002, "11 records listed twice (was 1.27); ENSDF 1.021"},
+      {"La144", PT::BetaParticle, PT::BetaParticle, 1.0089, 0.002,
+       "three records listed twice (was 1.238); ENSDF 1.009"},
+      {"Fr227", PT::BetaParticle, PT::BetaParticle, 1.0075, 0.002, "one record listed twice (was 1.208); ENSDF 0.9818"},
+      {"Pa237", PT::BetaParticle, PT::BetaParticle, 1.0005, 0.002, "one record listed twice (was 1.191); ENSDF 1"},
+      {"Y98", PT::BetaParticle, PT::BetaParticle, 1.009, 0.002, "one record listed twice (was 1.189); ENSDF 1.047"},
+      {"Sb130", PT::BetaParticle, PT::BetaParticle, 0.961, 0.002, "one record listed twice (was 1.141); ENSDF 0.961"},
+      {"Ho172", PT::BetaParticle, PT::BetaParticle, 0.8, 0.002, "one record listed twice (was 0.95); ENSDF 80 %"},
+      {"Pu245", PT::BetaParticle, PT::BetaParticle, 1.0037, 0.002, "one record listed twice (was 1.124); ENSDF 0.969"},
+      {"Zr103", PT::BetaParticle, PT::BetaParticle, 0.1, 0.002,
+       "one record listed twice (was 0.2); ENSDF 10 %, ground state only"},
+      {"Pb214", PT::BetaParticle, PT::BetaParticle, 1.01405, 0.002, "one record listed twice (was 1.077); ENSDF 1.001"},
+      {"Co60", PT::BetaParticle, PT::BetaParticle, 1.0, 2e-4, "one record listed twice (was 1.0012); ENSDF 1"},
+      {"Cs134", PT::BetaParticle, PT::BetaParticle, 1.00009, 2e-4, "one record listed twice (was 1.0008); ENSDF 1"},
+      // Records listed twice in an older evaluation (2026-12-05; manual_plan.py PFIX): rebuilt from the ENSDF data
+      // set, a sum over one brought to one (upper limits fill only the room the measured feedings leave below one, as
+      // Ba-146; measured feedings over 1.03 scaled, as V-54 and Pr-149); Hs-265 and Hs-265m only lose the copy.
+      {"Pa222", PT::AlphaParticle, PT::AlphaParticle, 1.01, 0.002, "rebuilt from ENSDF (was 1, copies); ENSDF 1.01"},
+      {"Db258", PT::AlphaParticle, PT::AlphaParticle, 0.67, 0.002,
+       "rebuilt from ENSDF (was 0.328: 9166 keV, 59 %, missing) x branch 0.67"},
+      {"Pb183m", PT::AlphaParticle, PT::AlphaParticle, 1.001, 0.002,
+       "rebuilt from ENSDF (was 1.226: copy, 6786 keV 20 %); ENSDF 1.001"},
+      {"Hs265", PT::AlphaParticle, PT::AlphaParticle, 0.9, 0.002, "one record listed twice (was 1.8); no ENSDF I"},
+      {"Hs265m", PT::AlphaParticle, PT::AlphaParticle, 0.63, 0.002, "one record listed twice (was 1.26); no ENSDF I"},
+      {"Cl41", PT::BetaParticle, PT::BetaParticle, 0.9, 0.002, "rebuilt from ENSDF (was 1.6); ENSDF 90 %"},
+      {"Ba146", PT::BetaParticle, PT::BetaParticle, 1.0, 0.002,
+       "rebuilt from ENSDF (was 1.192); ENSDF 1.099, its ten limits scaled to one"},
+      {"Pr149", PT::BetaParticle, PT::BetaParticle, 1.0, 0.002, "rebuilt from ENSDF (was 1.245); ENSDF 1.054 scaled"},
+      {"Se83", PT::BetaParticle, PT::BetaParticle, 1.0243, 0.002,
+       "rebuilt from ENSDF (was 1.192); ENSDF 1.025, its 0.0005 limit set to 0"},
+      {"Ce146", PT::BetaParticle, PT::BetaParticle, 1.02689, 0.002, "rebuilt from ENSDF (was 1.169); ENSDF 1.027"},
+      {"V54", PT::BetaParticle, PT::BetaParticle, 1.0, 0.002, "rebuilt from ENSDF (was 1.102); ENSDF 1.135 scaled"},
+      // More records listed twice (third pass, after review): PDUP rows not pinned before.
+      {"Cf251", PT::AlphaParticle, PT::AlphaParticle, 1.0187, 0.002,
+       "one record listed twice (was 1.045); ENSDF 1.019"},
+      {"Cf249", PT::AlphaParticle, PT::AlphaParticle, 0.997839, 0.002, "two records listed twice (was 1.036); ENSDF 1"},
+      {"Cm243", PT::AlphaParticle, PT::AlphaParticle, 1.00364, 0.002,
+       "one record listed twice (was 1.019) x branch 0.9971; ENSDF 1.007"},
+      {"At210", PT::AlphaParticle, PT::AlphaParticle, 0.00175018, 0.002,
+       "one record listed twice (was 0.002284) x branch 0.00175; ENSDF 1"},
+      {"Bk245", PT::AlphaParticle, PT::AlphaParticle, 0.00120036, 0.002,
+       "three records listed twice (was 0.001584) x branch 0.0012; ENSDF 1"},
+      {"Bk249", PT::AlphaParticle, PT::AlphaParticle, 1.4384e-05, 0.002,
+       "one record listed twice (was 1.508e-05) x branch 1.45e-05; ENSDF 1"},
+      {"U231", PT::AlphaParticle, PT::AlphaParticle, 4.096e-05, 0.002,
+       "one record listed twice (was 4.124e-05) x branch 4e-05; ENSDF 1.023"},
+      {"Np239", PT::BetaParticle, PT::BetaParticle, 0.976231, 0.002,
+       "one record listed twice (was 0.9962); ENSDF 0.9973"},
+      {"Pu246", PT::BetaParticle, PT::BetaParticle, 1.04, 0.002, "one record listed twice (was 1.06); ENSDF 1.01"},
+      {"Br82", PT::BetaParticle, PT::BetaParticle, 1.01689, 0.002,
+       "two records listed twice (was 1.033), the copy without 1u kept; ENSDF 1.03"},
+      {"Tc105", PT::BetaParticle, PT::BetaParticle, 1.0505, 0.002, "one record listed twice (was 1.141); ENSDF 1.061"},
+      {"Sb130m", PT::BetaParticle, PT::BetaParticle, 0.919, 0.002, "two records listed twice (was 1.009); ENSDF 0.919"},
+      {"Ac233", PT::BetaParticle, PT::BetaParticle, 1, 0.002, "one record listed twice (was 1.05); ENSDF 1"},
+      {"Er171", PT::BetaParticle, PT::BetaParticle, 1.00106, 0.002, "one record listed twice (was 1.024); ENSDF 0.997"},
+      {"Bk250", PT::BetaParticle, PT::BetaParticle, 1.00119, 0.002,
+       "two records listed twice (was 1.099); ENSDF 1.001"},
+      {"Ir186", PT::PositronParticle, PT::PositronParticle, 0.053158, 0.002,
+       "one record listed twice (was 0.06316); ENSDF 0.05208"},
+      {"Tb151", PT::PositronParticle, PT::PositronParticle, 0.0113839, 0.002,
+       "one record listed twice (was 0.01338); ENSDF 0.01138"},
+      // Older evaluations with groups listed twice (third pass): rebuilt from ENSDF (manual_plan.py PFIX3).
+      {"Ac232", PT::BetaParticle, PT::BetaParticle, 1.006, 0.002, "rebuilt from ENSDF (was 1.156); ENSDF 1.006"},
+      {"Au200", PT::BetaParticle, PT::BetaParticle, 1.00162, 0.002, "rebuilt from ENSDF (was 1.792); ENSDF 1.002"},
+      {"Au202", PT::BetaParticle, PT::BetaParticle, 1.00661, 0.002, "rebuilt from ENSDF (was 1.912); ENSDF 1.007"},
+      {"Ba147", PT::BetaParticle, PT::BetaParticle, 0.9979, 0.002, "rebuilt from ENSDF (was 1.358); ENSDF 0.9979"},
+      {"Bi218", PT::BetaParticle, PT::BetaParticle, 1, 0.002,
+       "rebuilt from ENSDF (was 1.92); ENSDF 1.032, its two limits scaled to one"},
+      {"Ca47", PT::BetaParticle, PT::BetaParticle, 1.00037, 0.002, "rebuilt from ENSDF (was 1.191); ENSDF 1"},
+      {"Fr228", PT::BetaParticle, PT::BetaParticle, 0.9893, 0.002, "rebuilt from ENSDF (was 1.114); ENSDF 0.9893"},
+      {"In122m", PT::BetaParticle, PT::BetaParticle, 0.9677, 0.002, "rebuilt from ENSDF (was 1.084); ENSDF 0.9677"},
+      {"La143", PT::BetaParticle, PT::BetaParticle, 0.9975, 0.002, "rebuilt from ENSDF (was 2.159); ENSDF 0.9975"},
+      {"La147", PT::BetaParticle, PT::BetaParticle, 1.004, 0.002, "rebuilt from ENSDF (was 1.582); ENSDF 1.004"},
+      {"Nd155", PT::BetaParticle, PT::BetaParticle, 0.99526, 0.002, "rebuilt from ENSDF (was 1.272); ENSDF 0.9953"},
+      {"Pa236", PT::BetaParticle, PT::BetaParticle, 1.0061, 0.002, "rebuilt from ENSDF (was 1.113); ENSDF 1.006"},
+      {"Rb90m", PT::BetaParticle, PT::BetaParticle, 0.969106, 0.002,
+       "rebuilt from ENSDF (was 1.154) x branch 0.974; ENSDF 0.995"},
+      {"Rn221", PT::BetaParticle, PT::BetaParticle, 0.788599, 0.002,
+       "rebuilt from ENSDF (was 0.8686) x branch 0.78; ENSDF 1.011"},
+      {"Ru108", PT::BetaParticle, PT::BetaParticle, 1, 0.002,
+       "rebuilt from ENSDF (was 1.74); ENSDF 1.1, its limit scaled to one"},
+      {"Ru112", PT::BetaParticle, PT::BetaParticle, 1, 0.002, "rebuilt from ENSDF (was 1.153); ENSDF 1"},
+      {"At212", PT::AlphaParticle, PT::AlphaParticle, 0.99993, 0.002, "rebuilt from ENSDF (was 1.982); ENSDF 0.9999"},
+      {"Bh261", PT::AlphaParticle, PT::AlphaParticle, 0.38, 0.002,
+       "rebuilt from ENSDF (was 0.684) x branch 0.38; ENSDF 1"},
+      {"Es255", PT::AlphaParticle, PT::AlphaParticle, 0.08, 0.002,
+       "rebuilt from ENSDF (was 0.1502) x branch 0.08; ENSDF 1"},
+      {"Po205", PT::AlphaParticle, PT::AlphaParticle, 0.0004, 0.002,
+       "rebuilt from ENSDF (was 0.0008) x branch 0.0004; ENSDF 1"},
+      {"U225", PT::AlphaParticle, PT::AlphaParticle, 1, 0.002, "rebuilt from ENSDF (was 1.73); ENSDF 1"},
+      {"U233", PT::AlphaParticle, PT::AlphaParticle, 1.00217, 0.002, "rebuilt from ENSDF (was 1.842); ENSDF 1.002"},
+      // U-chain parents, first held for their own reviews (added 2026-12-05 on request): Np-237's two identical alpha
+      // copies removed (4708.3 / 4712.3 keV kept, two ENSDF groups); Pa-234 rebuilt from ENSDF's 2026 evaluation.
+      {"Np237", PT::AlphaParticle, PT::AlphaParticle, 1.01895, 0.002,
+       "two records listed twice (was 1.048); ENSDF 1.019"},
+      {"Pa234", PT::BetaParticle, PT::BetaParticle, 1.0, 0.002,
+       "rebuilt from ENSDF (was 1.137); ENSDF 1.335: limits set to 0, measured 1.082 scaled"},
+      {"Xe122", PT::CaptureElectronParticle, PT::PositronParticle, 1.0022, 0.002,
+       "two EC records at an older Q removed (was 1.837); ENSDF 1.002"},
+      {"At214m2", PT::AlphaParticle, PT::AlphaParticle, 0.998148, 0.002,
+       "per-parent copy of 8782 keV removed (was 1.982) x branch 0.9918; ENSDF 1"},
     };
     for (const ParticlePin& pin : ppins) {
       const SandiaDecay::Nuclide* nuc = db.nuclide(pin.parent);
@@ -398,6 +552,51 @@ int main(int argc, char** argv) {
               + std::to_string(nalpha) + " with " + std::to_string(ndup) + " duplicates");
       check(near(a5486, 0.845, 0.001), "Am241 5485.56 keV alpha 0.845 per decay (was 1.69), got "
               + std::to_string(a5486));
+    }
+
+    // Single particle records corrected (2026-12-05, third pass): Am-242m's 4251.67 keV alpha is ENSDF's 5251.67 keV
+    // group (HF 6300); Br-82's 1272.07 keV and Sr-95's 5404.20 keV betas are not unique forbidden in ENSDF (Br-82's
+    // 998.589 keV is).
+    struct RecordPin {
+      const char* parent;
+      const char* child;
+      SandiaDecay::DecayMode mode;
+      SandiaDecay::ProductType type;
+      double energy, intensity;
+      int forbiddenness;  // SandiaDecay::ForbiddennessType, or -1 to not check it
+      const char* note;
+    };
+    const RecordPin recpins[] = {
+      {"Am242m", "Np238", SandiaDecay::AlphaDecay, PT::AlphaParticle, 5251.67, 0.0004, -1, "was 4251.67 keV"},
+      {"Am242m", "Np238", SandiaDecay::AlphaDecay, PT::AlphaParticle, 4251.67, 0.0, -1, "1000 keV low; gone"},
+      {"Br82", "Kr82", SandiaDecay::BetaDecay, PT::BetaParticle, 1272.07, 0.009, SandiaDecay::NoForbiddenness,
+       "the copy without 1u kept"},
+      {"Br82", "Kr82", SandiaDecay::BetaDecay, PT::BetaParticle, 998.589, 0.001, SandiaDecay::FirstUniqueForbidden,
+       "ENSDF 1U"},
+      {"Sr95", "Y95", SandiaDecay::BetaDecay, PT::BetaParticle, 5404.20, 0.089, SandiaDecay::NoForbiddenness,
+       "1u removed"},
+    };
+    for (const RecordPin& pin : recpins) {
+      const SandiaDecay::Transition* tr = find_transition(db, pin.parent, pin.child, pin.mode);
+      check(tr != nullptr, std::string(pin.parent) + " -> " + pin.child + " exists");
+      if (!tr) continue;
+      double y = 0.0;
+      int nrec = 0;
+      bool forb_ok = true;
+      for (const SandiaDecay::RadParticle& p : tr->products) {
+        if (p.type != pin.type || std::fabs(p.energy - pin.energy) > 0.005) continue;
+        ++nrec;
+        y += p.intensity;
+        if (pin.forbiddenness >= 0 && static_cast<int>(p.forbiddenness) != pin.forbiddenness) forb_ok = false;
+      }
+      const std::string what = std::string(pin.parent) + " " + std::to_string(pin.energy) + " keV (" + pin.note + ")";
+      if (pin.intensity == 0.0) {
+        check(nrec == 0, what + ": expected no record, got " + std::to_string(nrec));
+      } else {
+        check(nrec == 1 && near(y, pin.intensity, 1e-4) && forb_ok,
+              what + ": expected one record of " + std::to_string(pin.intensity) + ", got " + std::to_string(nrec)
+                + " summing to " + std::to_string(y) + (forb_ok ? "" : ", forbiddenness differs"));
+      }
     }
 
     const SandiaDecay::Transition* cf247 = find_transition(db, "Cf247", "Bk247", SandiaDecay::ElectronCaptureDecay);

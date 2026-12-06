@@ -5087,6 +5087,7 @@
 		<levelFeed lvl="23" probability="0.09329772011" q="3395"/>
 	</transition>
 	<transition branchRatio="1" child="Ne23" mode="b-" parent="F23">
+		<!-- data fix 2026-12-02: one beta record (8480.00 keV) was listed twice, the copy identical, so betas summed to 1.399 per decay; the copy was removed (1.099; ENSDF 1.114). -->
 		<gamma energy="492.90" intensity="3.6630E-02" iccTotal="3.138E-05" iccK="2.97326E-05" mult="3" fl="4" tl="3">
 			<coincidentGamma id="4" intensity="0.999997" a2="0.01" a4="0"/>
 		</gamma>
@@ -5133,7 +5134,6 @@
 		<beta energy="7463.10" intensity="3.0000E-02" logFT="6.400"/>
 		<beta energy="8480.00" intensity="3.0000E-01" logFT="5.720"/>
 		<beta energy="7463" intensity="0.032" logFT="6.4"/>
-		<beta energy="8480" intensity="0.3" logFT="5.72"/>
 		<gamma energy="614.00" intensity="1.6650E-03" iccTotal="1.998E-05" iccK="1.8931E-05" mult="3" fl="4" tl="2"/>
 		<gamma energy="1116.50" intensity="4.9950E-03" iccTotal="6.388E-06" iccK="6.05263E-06" mult="3" fl="7" tl="4"/>
 		<gamma energy="1298.20" intensity="4.3290E-03" iccTotal="6.444E-06" iccK="6.10569E-06" mult="4" fl="4" tl="1"/>
@@ -9543,6 +9543,7 @@
 		<levelFeed lvl="90" probability="0.001555301602" q="1004"/>
 	</transition>
 	<transition branchRatio="1" child="Ar41" mode="b-" parent="Cl41">
+		<!-- data fix 2026-12-02: the 19 beta records were an older evaluation than ENSDF's, one of them listed twice, and betas summed to 1.6 per decay; replaced by the 19 records of ENSDF 41CL B- DECAY (38.4 S) (16NDS 201603): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9 per decay, as ENSDF; ENSDF gives 90 % to the 1867.77 keV level and no intensity to the other 18). -->
 		<gamma energy="167" intensity="0" iccTotal="0.00251" iccK="0.00230042" mult="3" fl="1" tl="0"/>
 		<gamma energy="349" intensity="0" iccTotal="0.0004414" iccK="0.000404808" mult="3" fl="2" tl="1"/>
 		<gamma energy="515" intensity="0"/>
@@ -9609,25 +9610,25 @@
 		<gamma energy="4439" intensity="0"/>
 		<gamma energy="4553" intensity="0"/>
 		<gamma energy="4683" intensity="0" iccTotal="3.933E-06" iccK="3.6101E-06" mult="3" fl="49" tl="0"/>
-		<beta energy="3800.00" intensity="8.0000E-01" logFT="5.100"/>
-		<beta energy="1175" intensity="0"/>
-		<beta energy="1289" intensity="0"/>
-		<beta energy="1369" intensity="0"/>
-		<beta energy="1580" intensity="0"/>
-		<beta energy="1644" intensity="0"/>
-		<beta energy="1806" intensity="0"/>
-		<beta energy="2435" intensity="0"/>
-		<beta energy="2491" intensity="0"/>
-		<beta energy="2837" intensity="0"/>
-		<beta energy="2886" intensity="0"/>
-		<beta energy="3365" intensity="0"/>
-		<beta energy="3693" intensity="0"/>
-		<beta energy="3800" intensity="0.8" logFT="5.1"/>
-		<beta energy="4161" intensity="0"/>
-		<beta energy="4374" intensity="0"/>
-		<beta energy="4693.3" intensity="0"/>
-		<beta energy="5212" intensity="0"/>
-		<beta energy="5560.7" intensity="0"/>
+		<beta energy="1077.00" intensity="0"/>
+		<beta energy="1207.00" intensity="0"/>
+		<beta energy="1321.00" intensity="0"/>
+		<beta energy="1401.00" intensity="0"/>
+		<beta energy="1612.00" intensity="0"/>
+		<beta energy="1676.00" intensity="0"/>
+		<beta energy="1838.00" intensity="0"/>
+		<beta energy="2467.00" intensity="0"/>
+		<beta energy="2523.00" intensity="0"/>
+		<beta energy="2871.00" intensity="0"/>
+		<beta energy="2918.00" intensity="0"/>
+		<beta energy="3397.00" intensity="0"/>
+		<beta energy="3725.00" intensity="0"/>
+		<beta energy="3892.23" intensity="0.9" logFT="5.01"/>
+		<beta energy="4193.00" intensity="0"/>
+		<beta energy="4406.37" intensity="0"/>
+		<beta energy="4726.11" intensity="0"/>
+		<beta energy="5243.98" intensity="0"/>
+		<beta energy="5592.90" intensity="0"/>
 		<!-- cascade-match: 49 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 514.28(rI=100) 1352.22(rI=60); -->
 		<levelFeed lvl="1" probability="1.1111E-29" q="5592.89"/>
 		<levelFeed lvl="2" probability="1.1111E-29" q="5244.23"/>
@@ -9636,6 +9637,7 @@
 		<levelFeed lvl="8" probability="1" q="3892.01"/>
 	</transition>
 	<transition branchRatio="1" child="Ar42" mode="b-" parent="Cl42">
+		<!-- data fix 2026-12-02: three beta records (5013.50, 5384.90, 7016.60 keV) were listed twice, the copies with the energy up to 0.9 keV off (another Q or an older value), so betas summed to 1.24 per decay; the copies were removed (0.62; ENSDF gives feedings to three levels only). -->
 		<gamma energy="403.9" intensity="0.009" fl="17" tl="12">
 			<coincidentGamma id="23" intensity="0.79687499999999989"/>
 			<coincidentGamma id="13" intensity="0.203125"/>
@@ -9790,7 +9792,6 @@
 		<beta energy="4823" intensity="0"/>
 		<beta energy="4864" intensity="0"/>
 		<beta energy="4903" intensity="0"/>
-		<beta energy="5012.6" intensity="0.17" logFT="5.5"/>
 		<beta energy="5078" intensity="0"/>
 		<beta energy="5117" intensity="0"/>
 		<beta energy="5164" intensity="0"/>
@@ -9798,7 +9799,6 @@
 		<beta energy="5249" intensity="0"/>
 		<beta energy="5299" intensity="0"/>
 		<beta energy="5373" intensity="0"/>
-		<beta energy="5384.2" intensity="0.26" logFT="5.4"/>
 		<beta energy="5416.4" intensity="0"/>
 		<beta energy="5584" intensity="0"/>
 		<beta energy="5872.1" intensity="0"/>
@@ -9806,7 +9806,6 @@
 		<beta energy="6416.3" intensity="0"/>
 		<beta energy="6917.5" intensity="0"/>
 		<beta energy="6944.1" intensity="0"/>
-		<beta energy="7016" intensity="0.19" logFT="6.1"/>
 		<beta energy="8221.76" intensity="0"/>
 		<beta energy="9430" intensity="0"/>
 		<!-- cascade-match: 35 SD gammas with I=0 (not emitted, suppressed); -->
@@ -12762,6 +12761,7 @@
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="1" child="Sc47" mode="b-" parent="Ca47">
+		<!-- data fix 2026-12-02: the 5 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.191 per decay; replaced by the 4 records of ENSDF 47CA B- DECAY (25NDS 202507): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, as ENSDF). -->
 		<gamma energy="41.06" id="0" intensity="5.5610E-05" iccTotal="0.399" iccK="0.362811" mult="2" fl="2" tl="1">
 			<coincidentGamma id="4" intensity="0.999666" a2="0.0571429" a4="0"/>
 		</gamma>
@@ -12781,11 +12781,10 @@
 		<gamma energy="1146.97" id="6" intensity="1.1390E-04" iccTotal="7.98E-05" iccK="7.25941E-05" mult="4" fl="5" tl="0"/>
 		<gamma energy="1297.09" intensity="6.7000E-01" iccTotal="6.82E-05" iccK="6.20552E-05" mult="304" delta="-0.02" fl="6" tl="0"/>
 		<gamma energy="1878" intensity="2.5460E-04" iccTotal="0.000226" iccK="0.00020566" mult="304" delta="-0.14" fl="16" tl="0"/>
-		<beta energy="113.80" intensity="3.7000E-04" logFT="6.700"/>
-		<beta energy="695" intensity="7.3000E-01" logFT="6.080"/>
-		<beta energy="1225.17" forbiddenness="1u" intensity="8.7000E-04" logFT="10.670"/>
-		<beta energy="1990.60" forbiddenness="1u" intensity="2.7000E-01" logFT="8.300"/>
-		<beta energy="1990.6" intensity="0.19" logFT="8.5"/>
+		<beta energy="114.00" intensity="0.00041" logFT="6.684"/>
+		<beta energy="695.08" intensity="0.823" logFT="6.0391"/>
+		<beta energy="1225.37" forbiddenness="1u" intensity="0.00096" logFT="10.638"/>
+		<beta energy="1992.20" intensity="0.176" logFT="8.510"/>
 		<levelFeed lvl="0" probability="0.2695607224" q="1992.2"/>
 		<levelFeed lvl="1" probability="0.0008685823278" q="1225.37" forbiddenness="1u"/>
 		<levelFeed lvl="2" probability="0.0003993510703" q="1184.31"/>
@@ -14316,6 +14315,7 @@
 		<levelFeed lvl="4" probability="0.003984123506" q="1899.38"/>
 	</transition>
 	<transition branchRatio="1" child="Cr54" mode="b-" parent="V54">
+		<!-- data fix 2026-12-02: the 13 beta records were an older evaluation than ENSDF's, one of them listed twice, and betas summed to 1.102 per decay; replaced by the 13 records of ENSDF 54V B- DECAY (14NDS 201408): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.135: its upper limit (0.012) set to 0 (no room left below one) and its measured feedings (1.123) scaled to one; NB 1.0, the library's values were these feedings / 1.14). -->
 		<gamma energy="563.68" intensity="4.2336E-02" iccTotal="0.0007526" iccK="0.000680426" mult="4" fl="14" tl="7">
 			<coincidentGamma id="4" intensity="0.99976"/>
 			<coincidentGamma id="9" intensity="0.999927" a2="0.162338" a4="0.0436107"/>
@@ -14410,19 +14410,19 @@
 		<gamma energy="3382.96" intensity="0.039811" iccTotal="1.448E-05" iccK="1.31116E-05" mult="3" fl="27" tl="1">
 			<coincidentGamma id="4" intensity="0.99976" a2="0.25" a4="0"/>
 		</gamma>
-		<beta energy="2591.10" intensity="0.014032" logFT="6.230"/>
-		<beta energy="2823.95" intensity="0.06139" logFT="5.750"/>
-		<beta energy="2958.94" intensity="5.7794E-01" logFT="4.870"/>
-		<beta energy="3243.54" intensity="1.0173E-01" logFT="5.790"/>
-		<beta energy="3256.40" intensity="0.13155" logFT="5.690"/>
-		<beta energy="3386.90" intensity="0.042096" logFT="6.260"/>
-		<beta energy="3605.20" intensity="0.010524" logFT="7.000"/>
-		<beta energy="3882.50" intensity="6.6652E-02" logFT="6.320"/>
-		<beta energy="3968.13" intensity="5.2620E-03" logFT="7.500"/>
-		<beta energy="4422.55" intensity="2.1048E-02" logFT="7.100"/>
-		<beta energy="5218.17" intensity="3.5080E-02" logFT="7.200"/>
-		<beta energy="5218.08" intensity="0.03508" logFT="7.1"/>
-		<beta energy="6207.145" intensity="0"/>
+		<beta energy="2591.10" intensity="0.0142476" logFT="6.23"/>
+		<beta energy="2823.95" intensity="0.062333" logFT="5.75"/>
+		<beta energy="2958.94" intensity="0.586821" logFT="4.87"/>
+		<beta energy="3243.54" intensity="0.103295" logFT="5.79"/>
+		<beta energy="3256.40" intensity="0.133571" logFT="5.69"/>
+		<beta energy="3386.90" intensity="0.0427427" logFT="6.26"/>
+		<beta energy="3605.20" intensity="0"/>
+		<beta energy="3819.70" intensity="0"/>
+		<beta energy="3882.50" intensity="0"/>
+		<beta energy="3968.13" intensity="0"/>
+		<beta energy="4422.55" intensity="0.0213713" logFT="7.1"/>
+		<beta energy="5218.18" intensity="0.0356189" logFT="7.2"/>
+		<beta energy="6207.19" intensity="0"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 2353.00(I=0.112,absent) 2820.00(I=0.0388,absent) 3170.00(I=0.115,absent); G4-listed-not-in-SD[keV]: 1597.83(rI=27); -->
 		<levelFeed lvl="1" probability="8.810582379E-30" q="6202.145"/>
 		<levelFeed lvl="2" probability="0.03524192952" q="5213.07"/>
@@ -16781,6 +16781,7 @@
 		<gamma energy="24.89" intensity="3.9700E-04" iccTotal="2520" iccK="1840.86" mult="7" fl="1" tl="0"/>
 	</transition>
 	<transition branchRatio="1" child="Ni60" mode="b-" parent="Co60">
+		<!-- data fix 2026-12-02: one beta record (1492 keV) was listed twice, the copy identical, so betas summed to 1.001 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="347.14" intensity="7.5E-05" iccTotal="0.00557" iccK="0.0049935" mult="4" fl="4" tl="2">
 			<coincidentGamma id="4" intensity="0.13632387131002918" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="1" intensity="0.8633845182968517" a2="0.133661" a4="0.00115974"/>
@@ -16796,7 +16797,6 @@
 		<gamma energy="2158.57" id="4" intensity="1.2E-05" iccTotal="0.000439" iccK="0.000395056" mult="4" fl="2" tl="0"/>
 		<gamma energy="2505.692" intensity="2E-08" iccTotal="8.63E-05" iccK="7.7601E-05" mult="8" fl="4" tl="0"/>
 		<beta energy="317.88" intensity="0.9988" logFT="7.512"/>
-		<beta energy="1492" forbiddenness="2u" intensity="0.0012" logFT="14.7"/>
 		<beta energy="1492" forbiddenness="2u" intensity="0.0012" logFT="14.7"/>
 		<levelFeed lvl="1" probability="0.0012" q="1490.296" forbiddenness="2u"/>
 		<levelFeed lvl="2" probability="1E-29" q="664.178" forbiddenness="2u"/>
@@ -42025,6 +42025,7 @@
 		<gamma energy="1409.9" intensity="0" iccTotal="0.000253" iccK="0.000225651" mult="4" fl="10" tl="4"/>
 	</transition>
 	<transition branchRatio="1" child="Br83" mode="b-" parent="Se83">
+		<!-- data fix 2026-12-02: the 24 beta records were an older evaluation than ENSDF's, 4 of them listed twice, and betas summed to 1.192 per decay; replaced by the 19 records of ENSDF 83SE B- DECAY (22.25 M) (15NDS 201503): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.024 per decay, ENSDF's 1.025: its upper limit (0.0005) set to 0 (no room left below one)). -->
 		<gamma energy="190" intensity="0.00217" fl="5" tl="2">
 			<coincidentGamma id="9" intensity="2.7935940159219938E-05"/>
 			<coincidentGamma id="85" intensity="0.0092027961074299877"/>
@@ -42908,30 +42909,25 @@
 		<gamma energy="2421" intensity="0.0042" fl="37" tl="1">
 			<coincidentGamma id="7" intensity="0.7"/>
 		</gamma>
-		<beta energy="532.30" intensity="0.0252" logFT="4.91"/>
-		<beta energy="722.77" intensity="0.109" logFT="4.75"/>
-		<beta energy="891.4" intensity="0.0087" logFT="6.18"/>
-		<beta energy="931.14" intensity="0.124" logFT="5.1"/>
-		<beta energy="975.20" intensity="0.257" logFT="4.858"/>
-		<beta energy="1022.34" intensity="0.32" logFT="4.84"/>
-		<beta energy="1271.40" intensity="8.2000E-03" logFT="6.790"/>
-		<beta energy="1534.95" intensity="8.1000E-03" logFT="7.120"/>
-		<beta energy="1610.55" intensity="5.0000E-03" logFT="7.400"/>
-		<beta energy="1858.93" intensity="4.0000E-02" logFT="6.800"/>
-		<beta energy="1864.89" intensity="3.0000E-02" logFT="6.890"/>
-		<beta energy="1967.87" intensity="8.0000E-03" logFT="7.560"/>
-		<beta energy="2230.41" intensity="5.0000E-03" logFT="8.000"/>
-		<beta energy="2248.18" intensity="1.4000E-02" logFT="7.56"/>
-		<beta energy="2316.46" intensity="2.0000E-03" logFT="8.500"/>
-		<beta energy="2577.10" intensity="5.4000E-02" logFT="7.220"/>
-		<beta energy="2681.09" intensity="7.0000E-03" logFT="8.200"/>
-		<beta energy="2802.29" intensity="3.0000E-02" logFT="7.600"/>
-		<beta energy="2869.92" forbiddenness="1u" intensity="2.0000E-02" logFT="9.200"/>
-		<beta energy="3312.32" forbiddenness="1u" intensity="3.0000E-02" logFT="9.400"/>
-		<beta energy="2681.06" intensity="0.007" logFT="8.2"/>
-		<beta energy="2802.26" intensity="0.03" logFT="7.6"/>
-		<beta energy="2869.91" forbiddenness="1u" intensity="0.02" logFT="9.2"/>
-		<beta energy="3312.32" forbiddenness="1u" intensity="0.03" logFT="9.4"/>
+		<beta energy="535.18" intensity="0.0191" logFT="5.0"/>
+		<beta energy="726.22" intensity="0.103" logFT="4.8"/>
+		<beta energy="895.89" intensity="0.009" logFT="6.2"/>
+		<beta energy="934.62" intensity="0.164" logFT="5.0"/>
+		<beta energy="978.70" intensity="0.263" logFT="4.9"/>
+		<beta energy="1025.81" intensity="0.307" logFT="4.8"/>
+		<beta energy="1141.41" intensity="0"/>
+		<beta energy="1274.93" intensity="0.0094" logFT="6.7"/>
+		<beta energy="1538.50" intensity="0.006" logFT="7.3"/>
+		<beta energy="1614.21" intensity="0.0056" logFT="7.4"/>
+		<beta energy="1862.60" intensity="0.004" logFT="7.77"/>
+		<beta energy="1868.52" intensity="0.0298" logFT="6.9"/>
+		<beta energy="2234.03" intensity="0.006" logFT="7.9"/>
+		<beta energy="2251.92" intensity="0.0044" logFT="8.1"/>
+		<beta energy="2434.38" intensity="0.005" logFT="8.2"/>
+		<beta energy="2580.86" intensity="0.041" logFT="7.4"/>
+		<beta energy="2806.07" intensity="0.019" logFT="7.83"/>
+		<beta energy="2873.78" forbiddenness="1u" intensity="0.017" logFT="9.3"/>
+		<beta energy="3316.27" forbiddenness="1u" intensity="0.012" logFT="9.8"/>
 		<gamma energy="993.00" intensity="3.2200E-03" iccTotal="0.002095" iccK="0.00185596" mult="7" fl="32" tl="17"/>
 		<gamma energy="1245.20" intensity="6.7900E-03" iccTotal="0.0002791" iccK="0.000248455" mult="4" fl="41" tl="17"/>
 		<gamma energy="1317.05" id="97" intensity="3.9900E-02" iccTotal="0.0001193" iccK="0.000106344" mult="2" fl="34" tl="12">
@@ -42970,6 +42966,7 @@
 		<levelFeed lvl="48" probability="0.0009365651886" q="810.62"/>
 	</transition>
 	<transition branchRatio="1" child="Br83" mode="b-" parent="Se83m">
+		<!-- data fix 2026-12-02: one beta record (3897.50 keV) was listed twice, the copy identical, so betas summed to 1.323 per decay; the copy was removed (1.013; ENSDF 1.014). -->
 		<gamma energy="188.92" id="0" intensity="0.0018025" fl="5" tl="2">
 			<coincidentGamma id="6" intensity="0.0487484"/>
 			<coincidentGamma id="3" intensity="0.0485406"/>
@@ -43080,7 +43077,6 @@
 		<beta energy="3030.71" intensity="0.002" logFT="7.68"/>
 		<beta energy="3098.40" intensity="0.001" logFT="8"/>
 		<beta energy="3897.50" intensity="3.1000E-01" logFT="5.961"/>
-		<beta energy="3897.5" intensity="0.31" logFT="5.961"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 698.90(I=0.000875,absent) 1549.30(I=0.000525,absent) 1642.80(I=0.00175,absent) 2022.50(I=0.00091,absent) 2944.80(I=0.000262,absent); G4-listed-not-in-SD[keV]: 866.88(rI=17.8) 439.25(rI=25) 881.74(rI=100) 1238.44(rI=25.6) 485.90(rI=49.4) 553.59(rI=75.6) 996.08(rI=32.8) 1352.78(rI=100) 432.88(rI=17.3) 1042.32(rI=100) 208.42(rI=44.7) 415.20(rI=41) 888.00(rI=100) 1245.21(rI=18.7) 1507.82(rI=12.1) 1854.65(rI=48.9); -->
 		<levelFeed lvl="1" probability="0.01170992506" q="3316.297" forbiddenness="1u"/>
 		<levelFeed lvl="2" probability="0.01658889383" q="2873.81" forbiddenness="1u"/>
@@ -47415,6 +47411,7 @@
 		<xray energy="13.474" intensity="0.000179" assignment="Kb4"/>
 	</transition>
 	<transition branchRatio="1" child="Kr82" mode="b-" parent="Br82">
+		<!-- data fix 2026-12-02: two beta records (1272.07, 1617.703 keV) were listed twice, the copies identical or with another forbiddenness value, so betas summed to 1.033 per decay; the copies were removed (1.017; the 1272.07 keV record kept is the one without forbiddenness 1u: ENSDF gives the 1820.54 keV level's feeding no unique forbiddenness, its 1U being on the 2094.02 keV level's (998.59 keV); ENSDF 1.03). -->
 		<gamma energy="92.19" id="0" intensity="0.0075" iccTotal="0.1147" iccK="0.101727" mult="2" fl="14" tl="13">
 			<coincidentGamma id="14" intensity="0.0103419"/>
 			<coincidentGamma id="22" intensity="0.00309553"/>
@@ -47655,8 +47652,6 @@
 		<beta energy="920.93" intensity="0.00023" logFT="9.81"/>
 		<beta energy="998.589" forbiddenness="1u" intensity="0.001" logFT="10"/>
 		<beta energy="1135.824" intensity="0.0001" logFT="10"/>
-		<beta energy="1272.07" forbiddenness="1u" intensity="0.009" logFT="8.8"/>
-		<beta energy="1617.703" intensity="0.007" logFT="8.7"/>
 		<beta energy="1272.07" intensity="0.009" logFT="8.8"/>
 		<beta energy="1617.703" intensity="0.007" logFT="8.7"/>
 		<beta energy="2316.08" intensity="0"/>
@@ -74426,6 +74421,7 @@
 		<levelFeed lvl="56" probability="0.0007827525439" q="403.2"/>
 	</transition>
 	<transition branchRatio="1" child="Sr90" mode="b-" parent="Rb90">
+		<!-- data fix 2026-12-02: three beta records (4694.64, 5755.32, 6587.00 keV) were listed twice, the copies identical, so betas summed to 1.62 per decay; the copies were removed (1.003; ENSDF 1.003). -->
 		<gamma energy="196.8" intensity="0.0009576" fl="91" tl="86">
 			<coincidentGamma id="14" intensity="0.942709"/>
 			<coincidentGamma id="7" intensity="0.942327"/>
@@ -74828,9 +74824,6 @@
 		<beta energy="4694.64" intensity="2.7000E-02" logFT="7.770"/>
 		<beta energy="5755.32" intensity="2.6000E-01" logFT="7.190"/>
 		<beta energy="6587.00" intensity="3.3000E-01" logFT="7.350"/>
-		<beta energy="4694.64" intensity="0.027" logFT="7.77"/>
-		<beta energy="5755.32" intensity="0.26" logFT="7.19"/>
-		<beta energy="6587" intensity="0.33" logFT="7.35"/>
 		<gamma energy="543.60" intensity="6.3840E-04" fl="53" tl="38">
 			<coincidentGamma id="6" intensity="0.0577979"/>
 			<coincidentGamma id="7" intensity="0.432543"/>
@@ -74939,6 +74932,7 @@
 		<levelFeed lvl="91" probability="0.004534318772" q="961.7"/>
 	</transition>
 	<transition branchRatio="0.974" child="Sr90" mode="b-" parent="Rb90m">
+		<!-- data fix 2026-12-02: the 37 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.185 per decay; replaced by the 35 records of ENSDF 90RB B- DECAY (258 S) (20NDS 202005): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.995 per decay, as ENSDF). -->
 		<gamma energy="314.5" id="0" intensity="0.0085008" iccTotal="0.00374" iccK="0.00331214" mult="2" fl="4" tl="3">
 			<coincidentGamma id="49" intensity="0.057015" a2="-0.0714286" a4="0"/>
 			<coincidentGamma id="10" intensity="0.942112"/>
@@ -75545,43 +75539,41 @@
 		<gamma energy="4996.2" intensity="0.0006762" fl="94" tl="1">
 			<coincidentGamma id="10" intensity="0.999099"/>
 		</gamma>
-		<beta energy="866" intensity="1.2628E-02" logFT="5.32"/>
-		<beta energy="871.9" intensity="6.2629E-03" logFT="5.64"/>
-		<beta energy="908.80" intensity="3.4908E-03" logFT="5.96"/>
-		<beta energy="1136.10" intensity="5.8522E-03" logFT="6.1"/>
-		<beta energy="1262.8" intensity="9.6510E-03" logFT="6.06"/>
-		<beta energy="1408.03" intensity="1.6530E-02" logFT="6.01"/>
-		<beta energy="1454.7" intensity="4.4148E-03" logFT="6.64"/>
-		<beta energy="1604.46" intensity="1.4066E-02" logFT="6.31"/>
-		<beta energy="1652.48" intensity="3.1622E-02" logFT="6"/>
-		<beta energy="1667.1" intensity="5.2362E-03" logFT="6.8"/>
-		<beta energy="1669.38" intensity="1.1704E-02" logFT="6.45"/>
-		<beta energy="1746.5" intensity="5.0308E-03" logFT="6.9"/>
-		<beta energy="1839.6" intensity="3.4908E-03" logFT="7.15"/>
-		<beta energy="1885.40" intensity="6.9816E-03" logFT="6.89"/>
-		<beta energy="1888.80" intensity="4.5175E-03" logFT="7.08"/>
-		<beta energy="1889.9" intensity="4.9282E-03" logFT="7.05"/>
-		<beta energy="2008.40" intensity="2.3614E-03" logFT="7.47"/>
-		<beta energy="2263.00" intensity="9.4456E-03" logFT="7.09"/>
-		<beta energy="2289.30" intensity="1.6530E-02" logFT="6.86"/>
-		<beta energy="2358.55" intensity="0.092403" logFT="6.17"/>
-		<beta energy="2545.10" intensity="1.6119E-01" logFT="6.07"/>
-		<beta energy="2657.04" intensity="1.8173E-02" logFT="7.1"/>
-		<beta energy="2739.60" intensity="4.8255E-03" logFT="7.7"/>
-		<beta energy="3109.49" intensity="1.4682E-01" logFT="6.48"/>
-		<beta energy="3244.09" intensity="6.7146E-02" logFT="6.900"/>
-		<beta energy="3549.00" intensity="2.9774E-03" logFT="8.420"/>
-		<beta energy="3661.05" intensity="6.1602E-03" logFT="8.160"/>
-		<beta energy="3766.22" intensity="8.9323E-03" logFT="8.060"/>
-		<beta energy="4123.31" intensity="1.3552E-02" logFT="8.050"/>
-		<beta energy="4166.00" intensity="1.7865E-02" logFT="7.950"/>
-		<beta energy="4196.60" intensity="1.5298E-02" logFT="8.030"/>
-		<beta energy="4486.89" intensity="3.1828E-02" logFT="7.840"/>
-		<beta energy="4801.56" intensity="4.3121E-02" logFT="7.840"/>
-		<beta energy="5038.01" intensity="3.5935E-02" logFT="8.010"/>
-		<beta energy="5862.23" intensity="1.5401E-01" logFT="7.680"/>
-		<beta energy="5037.99" intensity="0.0359345" logFT="8.01"/>
-		<beta energy="5862.22" intensity="0.154005" logFT="7.68"/>
+		<beta energy="863.00" intensity="0.0126284" logFT="5.32"/>
+		<beta energy="868.90" intensity="0.00626287" logFT="5.63"/>
+		<beta energy="905.80" intensity="0.00349078" logFT="5.96"/>
+		<beta energy="1133.10" intensity="0.00585219" logFT="6.10"/>
+		<beta energy="1259.80" intensity="0.00965098" logFT="6.06"/>
+		<beta energy="1405.03" intensity="0.0165299" logFT="6.01"/>
+		<beta energy="1451.70" intensity="0.00441481" logFT="6.64"/>
+		<beta energy="1601.46" intensity="0.0140658" logFT="6.30"/>
+		<beta energy="1649.48" intensity="0.0316224" logFT="6.002"/>
+		<beta energy="1664.10" intensity="0.00523617" logFT="6.80"/>
+		<beta energy="1666.38" intensity="0.0117044" logFT="6.45"/>
+		<beta energy="1743.50" intensity="0.00503083" logFT="6.90"/>
+		<beta energy="1836.60" intensity="0.00349078" logFT="7.15"/>
+		<beta energy="1882.40" intensity="0.00698156" logFT="6.89"/>
+		<beta energy="1885.80" intensity="0.00451748" logFT="7.08"/>
+		<beta energy="1886.90" intensity="0.00492816" logFT="7.04"/>
+		<beta energy="2005.40" intensity="0.00236141" logFT="7.47"/>
+		<beta energy="2260.00" intensity="0.00944564" logFT="7.08"/>
+		<beta energy="2286.30" intensity="0.0165299" logFT="6.86"/>
+		<beta energy="2355.55" intensity="0.092403" logFT="6.169"/>
+		<beta energy="2542.10" intensity="0.161192" logFT="6.067"/>
+		<beta energy="2654.04" intensity="0.0181726" logFT="7.09"/>
+		<beta energy="2736.60" intensity="0.00482549" logFT="7.73"/>
+		<beta energy="3106.49" intensity="0.146818" logFT="6.48"/>
+		<beta energy="3241.09" intensity="0.0671462" logFT="6.897"/>
+		<beta energy="3546.00" intensity="0.00297743" logFT="8.42"/>
+		<beta energy="3658.05" intensity="0.0061602" logFT="8.16"/>
+		<beta energy="3763.22" intensity="0.00893229" logFT="8.06"/>
+		<beta energy="4120.31" intensity="0.0135524" logFT="8.05"/>
+		<beta energy="4163.00" intensity="0.0178646" logFT="7.95"/>
+		<beta energy="4193.60" intensity="0.0152978" logFT="8.03"/>
+		<beta energy="4483.89" intensity="0.0318277" logFT="7.84"/>
+		<beta energy="4798.56" intensity="0.0431214" logFT="7.84"/>
+		<beta energy="5035.01" intensity="0.0359345" logFT="8.01"/>
+		<beta energy="5859.23" intensity="0.154005" logFT="7.67"/>
 		<gamma energy="765.10" intensity="8.6940E-04" fl="44" tl="16">
 			<coincidentGamma id="0" intensity="0.000265833"/>
 			<coincidentGamma id="4" intensity="0.000274896"/>
@@ -86307,6 +86299,7 @@
 		<levelFeed lvl="18" probability="0.0007988593929" q="536.07"/>
 	</transition>
 	<transition branchRatio="1" child="Y95" mode="b-" parent="Sr95">
+		<!-- data fix 2026-12-02: one beta record (6090.00 keV) was listed twice, the copy with another logFT value, so betas summed to 1.553 per decay; the copy was removed (0.9958; 5404.20 keV's forbiddenness 1u removed too: ENSDF's 8.9 % feeding of the 685.8 keV level (logFT 6.72) has none, its 1U feedings being 5263.10 and 4200.20 keV; ENSDF 0.9958). -->
 		<gamma energy="260.6" id="0" intensity="0.004972" iccTotal="0.0694" iccK="0.0603988" mult="5" fl="3" tl="2">
 			<coincidentGamma id="12" intensity="0.997646" a2="0.102041" a4="0.00907029"/>
 		</gamma>
@@ -86661,9 +86654,8 @@
 		<beta energy="4200.20" forbiddenness="1u" intensity="0.0025" logFT="9.4"/>
 		<beta energy="5002.50" intensity="3.8500E-03" logFT="7.900"/>
 		<beta energy="5263.10" forbiddenness="1u" intensity="8.0000E-03" logFT="9.560"/>
-		<beta energy="5404.20" forbiddenness="1u" intensity="8.9000E-02" logFT="6.720"/>
+		<beta energy="5404.20" intensity="8.9000E-02" logFT="6.720"/>
 		<beta energy="6090.00" intensity="5.5700E-01" logFT="6.161"/>
-		<beta energy="6090" intensity="0.557" logFT="6.16"/>
 		<xray energy="14.666" intensity="1.61E-09" assignment="Ka3"/>
 		<xray energy="14.883" intensity="0.000126" assignment="Ka2"/>
 		<xray energy="14.958" intensity="0.00024" assignment="Ka1"/>
@@ -87766,6 +87758,7 @@
 		<!-- cascade-feed: omitted(unmapped-or-ambiguous-level-record). -->
 	</transition>
 	<transition branchRatio="1" child="Y99" mode="b-" parent="Sr99">
+		<!-- data fix 2026-12-02: three beta records (7746.28, 7904.88, 8030.00 keV) were listed twice, the copies identical or with the energy written differently, so betas summed to 1.311 per decay; the copies were removed (0.9943; ENSDF 0.9943). -->
 		<gamma energy="63.85" id="0" intensity="0.013685" fl="6" tl="5">
 			<coincidentGamma id="20" intensity="0.998979"/>
 		</gamma>
@@ -88141,9 +88134,6 @@
 		<beta energy="7746.28" forbiddenness="2u" intensity="5.0000E-03" logFT="11.300"/>
 		<beta energy="7904.88" intensity="1.2000E-02" logFT="6.500"/>
 		<beta energy="8030.00" intensity="3.0000E-01" logFT="5.110"/>
-		<beta energy="7746.27" forbiddenness="2u" intensity="0.005" logFT="11.3"/>
-		<beta energy="7904.878" intensity="0.012" logFT="6.5"/>
-		<beta energy="8030" intensity="0.3" logFT="5.11"/>
 		<xray energy="14.666" intensity="5.499E-08" assignment="Ka3"/>
 		<xray energy="14.883" intensity="0.004277" assignment="Ka2"/>
 		<xray energy="14.958" intensity="0.008202" assignment="Ka1"/>
@@ -95562,6 +95552,7 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 180.30(I=0.0483,absent); G4-listed-not-in-SD[keV]: 667.52(rI=100); -->
 	</transition>
 	<transition branchRatio="1" child="Zr98" mode="b-" parent="Y98">
+		<!-- data fix 2026-12-02: one beta record (8824.00 keV) was listed twice, the copy identical, so betas summed to 1.189 per decay; the copy was removed (1.009; ENSDF 1.047). -->
 		<gamma energy="152.7" id="0" intensity="0.0018" iccTotal="0.15" iccK="0.128595" mult="304" fl="5" tl="4">
 			<coincidentGamma id="6" intensity="0.017777777777777778" a2="0.175" a4="0"/>
 			<coincidentGamma id="7" intensity="0.00011214142619785284"/>
@@ -95739,7 +95730,6 @@
 		<beta energy="7437.00" forbiddenness="1u" intensity="3.7000E-02" logFT="6.090"/>
 		<beta energy="7969.93" intensity="4.0000E-02" logFT="6.200"/>
 		<beta energy="8824.00" intensity="1.8000E-01" logFT="5.760"/>
-		<beta energy="8824" intensity="0.18" logFT="5.76"/>
 		<xray energy="15.466" intensity="4.3E-07" assignment="Ka3"/>
 		<xray energy="15.691" intensity="0.029" assignment="Ka2"/>
 		<xray energy="15.775" intensity="0.055" assignment="Ka1"/>
@@ -99915,6 +99905,7 @@
 		<levelFeed lvl="28" probability="0.01685496798" q="3776.5"/>
 	</transition>
 	<transition branchRatio="1" child="Nb103" mode="b-" parent="Zr103">
+		<!-- data fix 2026-12-02: one beta record (6945.00 keV) was listed twice, the copy identical, so betas summed to 0.2 per decay; the copy was removed (0.1; ENSDF gives the ground-state feeding only). -->
 		<gamma energy="46.4" intensity="0.014" fl="10" tl="9">
 			<coincidentGamma id="13" intensity="0.0908129"/>
 			<coincidentGamma id="16" intensity="0.0206672"/>
@@ -100234,7 +100225,6 @@
 		<beta energy="6320" intensity="0"/>
 		<beta energy="6640" intensity="0"/>
 		<beta energy="6830" intensity="0"/>
-		<beta energy="6945" intensity="0.1"/>
 		<!-- cascade-match: G4-listed-not-in-SD[keV]: 285.42(rI=10) 377.28(rI=9); -->
 		<levelFeed lvl="0" probability="1" q="7220"/>
 		<levelFeed lvl="2" probability="1E-28" q="7056.03"/>
@@ -115778,6 +115768,7 @@
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Ru103" mode="b-" parent="Tc103">
+		<!-- data fix 2026-12-02: one beta record (2662.00 keV) was listed twice, the copy with the energy 2 keV off (another Q or an older value), so betas summed to 1.349 per decay; the copy was removed (1.009; ENSDF 1.009). -->
 		<gamma energy="2.8" intensity="0" iccTotal="306" iccK="0" mult="3" fl="1" tl="0"/>
 		<gamma energy="133.2" id="1" intensity="0.003675" iccTotal="0.1398" iccK="0.121976" mult="3" fl="2" tl="1"/>
 		<gamma energy="136.08" id="2" intensity="0.16625" iccTotal="0.168" iccK="0.144346" mult="304" delta="-0.34" fl="2" tl="0"/>
@@ -115974,7 +115965,6 @@
 		<beta energy="2487.68" intensity="0.009" logFT="6.7"/>
 		<beta energy="2525.92" intensity="0.101" logFT="5.66"/>
 		<beta energy="2662.00" intensity="3.4000E-01" logFT="5.230"/>
-		<beta energy="2660" intensity="0.34" logFT="5.23"/>
 		<xray energy="18.893" intensity="1.565E-07" assignment="Ka3"/>
 		<xray energy="19.15" intensity="0.005739" assignment="Ka2"/>
 		<xray energy="19.279" intensity="0.01089" assignment="Ka1"/>
@@ -116798,6 +116788,7 @@
 		<levelFeed lvl="66" probability="0.005899710619" q="1329.3"/>
 	</transition>
 	<transition branchRatio="1" child="Ru105" mode="b-" parent="Tc105">
+		<!-- data fix 2026-12-02: one beta record (3800.00 keV) was listed twice, the copy identical, so betas summed to 1.141 per decay; the copy was removed (1.05; ENSDF 1.061). -->
 		<gamma energy="20.55" id="0" intensity="0.0157" iccTotal="5.7" iccK="0" mult="304" delta="0.065" fl="1" tl="0"/>
 		<gamma energy="48.94" id="1" intensity="0.0003925" iccTotal="1.071" iccK="0.929735" mult="2" fl="12" tl="10">
 			<coincidentGamma id="20" intensity="0.002514123474197015"/>
@@ -117645,7 +117636,6 @@
 		<beta energy="3480.73" intensity="0.051" logFT="7.6"/>
 		<beta energy="3532.04" intensity="0.04" logFT="7.7"/>
 		<beta energy="3800.00" intensity="9.0000E-02" logFT="7.300"/>
-		<beta energy="3800" intensity="0.09" logFT="7.3"/>
 		<xray energy="18.893" intensity="6.3E-07" assignment="Ka3"/>
 		<xray energy="19.15" intensity="0.022" assignment="Ka2"/>
 		<xray energy="19.279" intensity="0.042" assignment="Ka1"/>
@@ -122715,6 +122705,7 @@
 		<!-- cascade-feed: omitted(invalid-level-endpoint). -->
 	</transition>
 	<transition branchRatio="1" child="Rh108" mode="b-" parent="Ru108">
+		<!-- data fix 2026-12-02: the 3 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.74 per decay; replaced by the 3 records of ENSDF 108RU B- DECAY (ENSDF 200810): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.1: its upper limit (0.64) scaled by 0.844 to fill to one). -->
 		<gamma energy="14.6" intensity="0" fl="2" tl="0"/>
 		<gamma energy="73.65" id="1" intensity="0.01148" iccTotal="2.2" iccK="0" fl="3" tl="0"/>
 		<gamma energy="91.33" intensity="0.0238" iccTotal="1" iccK="0" fl="5" tl="3">
@@ -122723,8 +122714,8 @@
 		<gamma energy="150.46" intensity="0.0784" iccTotal="0.18" iccK="0" fl="5" tl="2"/>
 		<gamma energy="164.95" intensity="0.28" iccTotal="0.16" iccK="0.139504" mult="3" fl="5" tl="0"/>
 		<beta energy="1185.05" intensity="0.46" logFT="4.43"/>
-		<beta energy="1350.00" intensity="6.4000E-01" logFT="4.500"/>
-		<beta energy="1361" intensity="0.64" logFT="4.5"/>
+		<beta energy="1335.40" intensity="0"/>
+		<beta energy="1350.00" intensity="0.54"/>
 		<xray energy="19.808" intensity="2.717E-07" assignment="Ka3"/>
 		<xray energy="20.074" intensity="0.008431" assignment="Ka2"/>
 		<xray energy="20.216" intensity="0.01596" assignment="Ka1"/>
@@ -125387,6 +125378,7 @@
 		<levelFeed lvl="48" probability="0.02049199795" q="3304.23"/>
 	</transition>
 	<transition branchRatio="1" child="Rh112" mode="b-" parent="Ru112">
+		<!-- data fix 2026-12-02: the 5 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.153 per decay; replaced by the 5 records of ENSDF 112RU B- DECAY (15NDS 201412): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, as ENSDF). -->
 		<gamma energy="82.3" id="0" intensity="0.1248" iccTotal="1" iccK="0.8128" mult="304" delta="0.45" fl="3" tl="0"/>
 		<gamma energy="128" intensity="0.0039" fl="9" tl="7">
 			<coincidentGamma id="0" intensity="0.5"/>
@@ -125402,11 +125394,11 @@
 		<gamma energy="588.1" intensity="0.03666" iccTotal="0.00347" iccK="0" fl="9" tl="3">
 			<coincidentGamma id="0" intensity="0.5"/>
 		</gamma>
-		<beta energy="4520.00" intensity="8.5000E-01" logFT="4.300"/>
-		<beta energy="4520.00" intensity="1.0000E-02" logFT="6.300"/>
-		<beta energy="4520.00" intensity="0.27" logFT="4.7"/>
-		<beta energy="4520.00" intensity="2.0000E-03" logFT="6.700"/>
-		<beta energy="4520" intensity="2.1000E-02" logFT="5.650"/>
+		<beta energy="3433.80" intensity="0.019" logFT="5.5"/>
+		<beta energy="3562.00" intensity="0.002" logFT="6.5"/>
+		<beta energy="3776.97" intensity="0.244" logFT="4.5"/>
+		<beta energy="4021.73" intensity="0.035" logFT="5.5"/>
+		<beta energy="4104.00" intensity="0.7" logFT="4.2"/>
 		<xray energy="19.808" intensity="3.64E-07" assignment="Ka3"/>
 		<xray energy="20.074" intensity="0.01137" assignment="Ka2"/>
 		<xray energy="20.216" intensity="0.02152" assignment="Ka1"/>
@@ -131386,6 +131378,7 @@
 		<levelFeed lvl="25" probability="0.002317788875" q="2443.01"/>
 	</transition>
 	<transition branchRatio="1" child="Pd108" mode="b-" parent="Rh108">
+		<!-- data fix 2026-12-02: two beta records (4075.90, 4510.00 keV) were listed twice, the copies identical or with the energy 0.16 keV off (another Q or an older value), so betas summed to 1.793 per decay; the copies were removed (1.003; ENSDF 1.003). -->
 		<gamma energy="434.1" id="0" intensity="0.43" iccTotal="0.0091" iccK="0.00785603" mult="4" fl="1" tl="0"/>
 		<gamma energy="497.3" intensity="0.0516" iccTotal="0.0061" iccK="0.00528626" mult="304" delta="-3.1" fl="2" tl="1">
 			<coincidentGamma id="0" intensity="0.990982" a2="0.168097" a4="0.295755"/>
@@ -131408,8 +131401,6 @@
 		<beta energy="3578.60" intensity="6.3000E-02" logFT="6.000"/>
 		<beta energy="4075.90" intensity="2.3000E-01" logFT="5.700"/>
 		<beta energy="4510.00" intensity="5.6000E-01" logFT="5.500"/>
-		<beta energy="4076.062" intensity="0.23" logFT="5.7"/>
-		<beta energy="4510" intensity="0.56" logFT="5.5"/>
 		<xray energy="20.746" intensity="6.009E-09" assignment="Ka3"/>
 		<xray energy="21.02" intensity="0.0001673" assignment="Ka2"/>
 		<xray energy="21.177" intensity="0.0003161" assignment="Ka1"/>
@@ -156803,6 +156794,7 @@
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="1" child="Cd120" mode="b-" parent="Ag120">
+		<!-- data fix 2026-12-02: three beta records (7001.93, 7121.30, 7819.06 keV) were listed twice, the copies identical, so betas summed to 1.6 per decay; the copies were removed (0.8; ENSDF gives feedings to three levels only). -->
 		<gamma energy="505.9" id="0" intensity="0.71" iccTotal="0.006437" iccK="0.00554612" mult="4" fl="1" tl="0"/>
 		<gamma energy="697.8" id="1" intensity="0.3" iccTotal="0.002693" iccK="0.0023351" mult="4" fl="3" tl="1">
 			<coincidentGamma id="0" intensity="0.993604" a2="0.102041" a4="0.00907029"/>
@@ -156855,9 +156847,6 @@
 		<beta energy="4901.1" intensity="0"/>
 		<beta energy="4996" intensity="0"/>
 		<beta energy="5875.2" intensity="0"/>
-		<beta energy="7001.93" intensity="0.2" logFT="5.7"/>
-		<beta energy="7121.3" intensity="0.3" logFT="5.6"/>
-		<beta energy="7819.06" intensity="0.3" logFT="5.8"/>
 		<!-- cascade-feed: omitted(invalid-level-endpoint). -->
 	</transition>
 	<transition branchRatio="1" child="Cd120" mode="b-" parent="Ag120m">
@@ -180714,6 +180703,7 @@
 		<xray energy="27.924" intensity="0.001898" assignment="Kb4"/>
 	</transition>
 	<transition branchRatio="1" child="Sn122" mode="b-" parent="In122">
+		<!-- data fix 2026-12-02: one beta record (6370.00 keV) was listed twice, the copy identical, so betas summed to 1.686 per decay; the copy was removed (0.9965; ENSDF 0.9965). -->
 		<gamma energy="400.27" intensity="0.00261"/>
 		<gamma energy="947.72" intensity="0.00493" iccTotal="0.001453" iccK="0.00126077" mult="4" fl="2" tl="1">
 			<coincidentGamma id="3" intensity="0.999034" a2="0.357143" a4="1.14286"/>
@@ -180782,7 +180772,6 @@
 		<beta energy="4281.96" intensity="4.9000E-03" logFT="6.490"/>
 		<beta energy="5340.00" intensity="1.6000E-01" logFT="5.360"/>
 		<beta energy="6370.00" intensity="6.9000E-01" logFT="5.110"/>
-		<beta energy="6370" intensity="0.69" logFT="5.11"/>
 		<xray energy="24.735" intensity="5.1E-09" assignment="Ka3"/>
 		<xray energy="25.044" intensity="8.2E-05" assignment="Ka2"/>
 		<xray energy="25.271" intensity="0.000153" assignment="Ka1"/>
@@ -180812,6 +180801,7 @@
 		<levelFeed lvl="76" probability="0.001204207707" q="2190.4"/>
 	</transition>
 	<transition branchRatio="1" child="Sn122" mode="b-" parent="In122m">
+		<!-- data fix 2026-12-02: the 20 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.084 per decay; replaced by the 19 records of ENSDF 122IN B- DECAY (10.3 S) (07NDS 200704): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9677 per decay, as ENSDF). -->
 		<gamma energy="103.74" id="0" intensity="5.9804E-02" iccTotal="0.1639" iccK="0.141577" mult="205" delta="0.03" fl="5" tl="3">
 			<coincidentGamma id="25" intensity="0.99872" a2="-0.0511684" a4="-5.30135E-05"/>
 			<coincidentGamma id="34" intensity="0.999034"/>
@@ -181136,26 +181126,25 @@
 		</gamma>
 		<gamma energy="2775.55" id="83" intensity="0.002451" iccTotal="0.0001791" iccK="0.000156605" mult="4" fl="20" tl="0"/>
 		<gamma energy="2957.76" intensity="0"/>
-		<beta energy="2461.40" intensity="0.003" logFT="6.520"/>
-		<beta energy="2527.85" intensity="0.0377" logFT="5.470"/>
-		<beta energy="2533.47" intensity="0.0127" logFT="5.950"/>
-		<beta energy="2569.25" intensity="0.0194" logFT="5.790"/>
-		<beta energy="2627.12" intensity="0.0042" logFT="6.490"/>
-		<beta energy="2739.64" intensity="0.0259" logFT="5.780"/>
-		<beta energy="2782.91" intensity="0.014" logFT="6.080"/>
-		<beta energy="3038.54" intensity="0.003" logFT="6.900"/>
-		<beta energy="3104.25" intensity="0.351" logFT="4.880"/>
-		<beta energy="3176.21" intensity="0.169" logFT="5.240"/>
-		<beta energy="3327.82" intensity="3.0000E-02" logFT="6.070"/>
-		<beta energy="3436.54" intensity="1.1900E-01" logFT="5.530"/>
-		<beta energy="3634.48" intensity="2.5000E-03" logFT="7.300"/>
-		<beta energy="3675.45" intensity="7.5000E-03" logFT="6.860"/>
-		<beta energy="3854.43" intensity="1.4700E-02" logFT="6.660"/>
-		<beta energy="3917.27" forbiddenness="1u" intensity="7.0000E-03" logFT="8.610"/>
-		<beta energy="3994.36" intensity="1.6100E-02" logFT="6.680"/>
-		<beta energy="4078.85" intensity="1.5000E-02" logFT="6.800"/>
-		<beta energy="4267.88" intensity="1.1600E-01" logFT="5.950"/>
-		<beta energy="4227.88" intensity="0.116" logFT="5.93"/>
+		<beta energy="2461.40" intensity="0.003" logFT="6.52"/>
+		<beta energy="2527.85" intensity="0.0377" logFT="5.47"/>
+		<beta energy="2533.47" intensity="0.0127" logFT="5.95"/>
+		<beta energy="2569.25" intensity="0.0194" logFT="5.79"/>
+		<beta energy="2627.12" intensity="0.0042" logFT="6.49"/>
+		<beta energy="2739.64" intensity="0.0259" logFT="5.78"/>
+		<beta energy="2782.91" intensity="0.014" logFT="6.08"/>
+		<beta energy="3038.54" intensity="0.003" logFT="6.90"/>
+		<beta energy="3104.25" intensity="0.351" logFT="4.88"/>
+		<beta energy="3176.21" intensity="0.169" logFT="5.24"/>
+		<beta energy="3327.82" intensity="0.03" logFT="6.07"/>
+		<beta energy="3436.54" intensity="0.119" logFT="5.53"/>
+		<beta energy="3634.48" intensity="0.0025" logFT="7.3"/>
+		<beta energy="3675.45" intensity="0.0075" logFT="6.86"/>
+		<beta energy="3854.43" intensity="0.0147" logFT="6.66"/>
+		<beta energy="3917.27" forbiddenness="1u" intensity="0.007" logFT="8.61"/>
+		<beta energy="3994.36" intensity="0.0161" logFT="6.68"/>
+		<beta energy="4078.85" intensity="0.015" logFT="6.8"/>
+		<beta energy="4267.88" intensity="0.116" logFT="5.95"/>
 		<gamma energy="457.81" intensity="3.6275E-03" iccTotal="0.009526" iccK="0.00813997" mult="4" fl="34" tl="20">
 			<coincidentGamma id="5" intensity="0.0498548"/>
 			<coincidentGamma id="26" intensity="0.0507682"/>
@@ -197127,6 +197116,7 @@
 		<!-- data fix 2026-12-05: exit added (no products: the de-excitation lines are in the parent decay); ENSDF Sn-129m decay: 699.64 and 732.48 keV from the 1861 keV level. -->
 	</transition>
 	<transition branchRatio="1" child="Te130" mode="b-" parent="Sb130">
+		<!-- data fix 2026-12-02: one beta record (2812.85 keV) was listed twice, the copy with the energy 0.26 keV off (another Q or an older value), so betas summed to 1.141 per decay; the copy was removed (0.961; ENSDF 0.961). -->
 		<gamma energy="182.33" id="0" intensity="0.65" iccTotal="0.207" iccK="0.164751" mult="4" fl="4" tl="3">
 			<coincidentGamma id="19" intensity="1" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="21" intensity="1"/>
@@ -197466,7 +197456,6 @@
 		<beta energy="2527.39" intensity="1.6000E-02" logFT="8.240"/>
 		<beta energy="2554.80" intensity="6.4000E-02" logFT="7.650"/>
 		<beta energy="2812.85" intensity="1.8000E-01" logFT="7.380"/>
-		<beta energy="2812.59" intensity="0.18" logFT="7.38"/>
 		<gamma energy="883.30" intensity="1.2000E-02" fl="45" tl="15">
 			<coincidentGamma id="0" intensity="0.336661"/>
 			<coincidentGamma id="1" intensity="0.38636"/>
@@ -197507,6 +197496,7 @@
 		<levelFeed lvl="68" probability="0.04266426025" q="606.7"/>
 	</transition>
 	<transition branchRatio="1" child="Te130" mode="b-" parent="Sb130m">
+		<!-- data fix 2026-12-02: two beta records (3148.62, 3330.95 keV) were listed twice, the copies with the energy up to 0.16 keV off (another Q or an older value), so betas summed to 1.009 per decay; the copies were removed (0.919; ENSDF 0.919). -->
 		<gamma energy="182.33" id="0" intensity="0.41" iccTotal="0.207" iccK="0.164751" mult="4" fl="4" tl="3">
 			<coincidentGamma id="13" intensity="1" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="15" intensity="1"/>
@@ -197640,8 +197630,6 @@
 		<beta energy="3148.62" intensity="4.0000E-02" logFT="7.300"/>
 		<beta energy="3330.95" intensity="5.0000E-02" logFT="7.400"/>
 		<beta energy="3078.1" intensity="0"/>
-		<beta energy="3148.464" intensity="0.04" logFT="7.3"/>
-		<beta energy="3330.803" intensity="0.05" logFT="7.4"/>
 		<xray energy="26.875" intensity="1.5E-06" assignment="Ka3"/>
 		<xray energy="27.202" intensity="0.0188" assignment="Ka2"/>
 		<xray energy="27.472" intensity="0.035" assignment="Ka1"/>
@@ -227841,6 +227829,7 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 72.60(I=0.00151,absent) 842.50(I=0.000882,edge-collision) 860.70(I=0.00151,absent) 899.30(I=0.000504,neartol) 1096.30(I=0.00126,neartol) 1128.10(I=0.00164,absent) 1273.30(I=0.00151,absent) 1306.80(I=0.00126,absent) 1358.40(I=0.00176,neartol) 1566.00(I=0.00164,absent) 1656.70(I=0.00189,neartol) 1695.50(I=0.000756,absent) 1710.20(I=0.00214,absent) 1740.40(I=0.00227,absent) 2265.70(I=0.00101,absent) 2302.70(I=0.000882,absent) 2365.80(I=0.000882,absent) 2434.20(I=0.00139,absent) 2495.70(I=0.000756,neartol) 2607.60(I=0.00063,neartol) 2689.60(I=0.000378,edge-collision) 2718.30(I=0.00139,absent) 2763.20(I=0.00063,absent) 2926.60(I=0.00063,absent) 2950.80(I=0.000504,neartol) ...; G4-listed-not-in-SD[keV]: 841.43(rI=23) 1654.92(rI=100) 2689.91(rI=15) 864.50(rI=100) 292.50(rI=100) 1105.30(rI=65); -->
 	</transition>
 	<transition branchRatio="1" child="I122" mode="ec" parent="Xe122">
+		<!-- data fix 2026-12-02: two EC records (836.886 and 890 keV) were the 671.89 and 725.00 keV records again, at a Q 165 keV higher (an older value) and without the fed level, so EC records summed to 1.837 per decay; the copies were removed (1.002; ENSDF 1.002). -->
 		<gamma energy="53.08" id="0" intensity="0.0002886" iccTotal="11" iccK="5.5638" mult="3" fl="1" tl="0"/>
 		<gamma energy="58.02" id="1" intensity="0.0009048" iccTotal="4.6" iccK="3.4178" mult="304" delta="0.52" fl="5" tl="3">
 			<coincidentGamma id="5" intensity="0.434783" a2="0.125" a4="0"/>
@@ -227924,8 +227913,6 @@
 		<electronCapture energy="663.37" intensity="9.8000E-03" logFT="7.040" ecK="0.847267" lvl="2"/>
 		<electronCapture energy="725.00" intensity="8.3000E-01" logFT="5.191" ecK="0.848274" lvl="0"/>
 		<electronCapture energy="671.89" intensity="4.8000E-03" logFT="7.400" ecK="0.847408" lvl="1"/>
-		<electronCapture energy="836.886" intensity="0.0047" logFT="7.6" ecK="0.846758"/>
-		<electronCapture energy="890" intensity="0.83" logFT="5.38" ecK="0.846758"/>
 		<electronCapture energy="308.32" intensity="2.4700E-02" logFT="5.920" ecK="0.832503" lvl="21"/>
 		<electronCapture energy="374.95" intensity="9.2500E-02" logFT="5.540" ecK="0.837628" lvl="16"/>
 		<xray energy="27.981" intensity="2.01E-05" assignment="Ka3"/>
@@ -246105,6 +246092,7 @@
 		<xray energy="34.496" intensity="0.00411" assignment="Kb4"/>
 	</transition>
 	<transition branchRatio="0.999997" child="Ba134" mode="b-" parent="Cs134">
+		<!-- data fix 2026-12-02: one beta record (1453.9777 keV) was listed twice, the copy identical, so betas summed to 1.001 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="232.6" id="0" intensity="1.1E-05" iccTotal="0.104" iccK="0.0823888" mult="4" fl="3" tl="2">
 			<coincidentGamma id="10" intensity="0.17564582930410957" a2="0.102041" a4="0.00907029"/>
 			<coincidentGamma id="4" intensity="0.81817593560763446" a2="-0.0479456" a4="0.00254504"/>
@@ -246160,7 +246148,6 @@
 		<beta energy="88.7789999999998" intensity="0.2727" logFT="6.49"/>
 		<beta energy="415.364" intensity="0.02499" logFT="9.6528"/>
 		<beta energy="658" intensity="0.7017" logFT="8.8849"/>
-		<beta energy="1453.9777" intensity="0.0007" logFT="13.1"/>
 		<beta energy="1453.9777" intensity="0.0007" logFT="13.1"/>
 		<xray energy="31.452" intensity="3.13E-07" assignment="Ka3"/>
 		<xray energy="31.817" intensity="0.00242" assignment="Ka2"/>
@@ -261913,6 +261900,7 @@
 		<levelFeed lvl="23" probability="0.002881301729" q="642.74"/>
 	</transition>
 	<transition branchRatio="1" child="La143" mode="b-" parent="Ba143">
+		<!-- data fix 2026-12-02: 11 beta records (3325.05 - 4250.00 keV) were listed twice, the copies identical or with the energy written differently, so betas summed to 1.27 per decay; the copies were removed (1.021; ENSDF 1.021). -->
 		<gamma energy="3.1" intensity="1.1703E-02" iccTotal="962.5" iccK="0" mult="3" fl="3" tl="2">
 			<coincidentGamma id="7" intensity="0.0054476628524037993" a2="0" a4="0"/>
 			<coincidentGamma id="1" intensity="1.8791571701475383E-06"/>
@@ -263792,17 +263780,6 @@
 		<beta energy="4038.52" intensity="8.8000E-03" logFT="7.200"/>
 		<beta energy="4041.65" intensity="1.2700E-02" logFT="7.100"/>
 		<beta energy="4250.00" intensity="8.5000E-02" logFT="6.300"/>
-		<beta energy="3325.055" intensity="0.1046" logFT="5.8"/>
-		<beta energy="3419.33" intensity="0.0176" logFT="6.6"/>
-		<beta energy="3550.67" intensity="0.003" logFT="7.4"/>
-		<beta energy="3583.02" intensity="0.003" logFT="7.5"/>
-		<beta energy="3607.1" intensity="0.003" logFT="7.5"/>
-		<beta energy="3784.097" intensity="0.0033" logFT="7.5"/>
-		<beta energy="3788.01" intensity="0.0033" logFT="7.5"/>
-		<beta energy="3825.07" intensity="0.0055" logFT="7.3"/>
-		<beta energy="4038.518" intensity="0.0088" logFT="7.2"/>
-		<beta energy="4041.653" intensity="0.0127" logFT="7.1"/>
-		<beta energy="4250" intensity="0.085" logFT="6.3"/>
 		<xray energy="32.658" intensity="1.702E-06" assignment="Ka3"/>
 		<xray energy="33.034" intensity="0.01192" assignment="Ka2"/>
 		<xray energy="33.442" intensity="0.0219" assignment="Ka1"/>
@@ -265376,6 +265353,7 @@
 		<!-- cascade-feed: omitted(unmapped-or-ambiguous-level-record). -->
 	</transition>
 	<transition branchRatio="1" child="La146" mode="b-" parent="Ba146">
+		<!-- data fix 2026-12-02: the 31 beta records were an older evaluation than ENSDF's, one of them listed twice, and betas summed to 1.192 per decay; replaced by the 45 records of ENSDF 146BA B- DECAY (16NDS 201609): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.099: its ten upper limits (0.124) scaled by 0.203 to fill to one). -->
 		<gamma energy="4" id="179" intensity="0.02414" iccTotal="450" iccK="0" mult="3" fl="5" tl="4">
 			<coincidentGamma id="10" intensity="0.681199" a2="0.0371144" a4="0"/>
 		</gamma>
@@ -268377,37 +268355,51 @@
 		<gamma energy="2044.6" intensity="0.001136" iccTotal="0.0002351" iccK="0.000203996" mult="2" fl="58" tl="2">
 			<coincidentGamma id="8" intensity="0.614628" a2="-0.0385547" a4="0"/>
 		</gamma>
-		<beta energy="1938.3" intensity="0.005" logFT="5.4"/>
-		<beta energy="2043.6" intensity="0.005" logFT="5.5"/>
-		<beta energy="2222" intensity="0.004" logFT="5.6"/>
-		<beta energy="2326.6" intensity="0.009" logFT="5.4"/>
-		<beta energy="2381.8" intensity="0.008" logFT="5.6"/>
-		<beta energy="2411.1" intensity="0.008" logFT="5.6"/>
-		<beta energy="2453.3" intensity="0.007" logFT="5.7"/>
-		<beta energy="2479.3" intensity="0.023" logFT="5.2"/>
-		<beta energy="2497.7" intensity="0.004" logFT="6"/>
-		<beta energy="2569.7" intensity="0.043" logFT="5"/>
-		<beta energy="2596.2" intensity="0.007" logFT="5.8"/>
-		<beta energy="2622.6" intensity="0.018" logFT="5.4"/>
-		<beta energy="2634.8" intensity="0.035" logFT="5.1"/>
-		<beta energy="2660.7" intensity="0.033" logFT="5.1"/>
-		<beta energy="2688.4" intensity="0.006" logFT="5.8"/>
-		<beta energy="2795.7" intensity="0.009" logFT="5.8"/>
-		<beta energy="2835.2" intensity="0.024" logFT="5.4"/>
-		<beta energy="2880" intensity="0.017" logFT="5.5"/>
-		<beta energy="2914" intensity="0.032" logFT="5.3"/>
-		<beta energy="2922.1" intensity="0.031" logFT="5.3"/>
-		<beta energy="3039.5" intensity="0.063" logFT="5"/>
-		<beta energy="3062.5" intensity="0.006" logFT="6.1"/>
-		<beta energy="3223.8" intensity="0.086" logFT="5"/>
-		<beta energy="3381.5" intensity="0.008" logFT="6.2"/>
-		<beta energy="3395.1" intensity="0.092" logFT="5.1"/>
-		<beta energy="3457.1" intensity="0.024" logFT="5.7"/>
-		<beta energy="3660.60" intensity="1.2000E-02" logFT="6.100"/>
-		<beta energy="3665.10" intensity="1.3000E-02" logFT="6.1"/>
-		<beta energy="3731.60" intensity="2.8000E-01" logFT="4.800"/>
-		<beta energy="3731.6" intensity="0.28" logFT="4.8"/>
-		<beta energy="3963.31" intensity="0"/>
+		<beta energy="1944.09" intensity="0.0053" logFT="5.31"/>
+		<beta energy="2049.49" intensity="0.0051" logFT="5.41"/>
+		<beta energy="2227.85" intensity="0.0041" logFT="5.66"/>
+		<beta energy="2332.32" intensity="0.0088" logFT="5.40"/>
+		<beta energy="2387.65" intensity="0.008" logFT="5.49"/>
+		<beta energy="2416.64" intensity="0.008" logFT="5.51"/>
+		<beta energy="2459.20" intensity="0.0067" logFT="5.62"/>
+		<beta energy="2485.57" intensity="0.0233" logFT="5.09"/>
+		<beta energy="2503.53" intensity="0.0036" logFT="5.92"/>
+		<beta energy="2575.57" intensity="0.043" logFT="4.89"/>
+		<beta energy="2602.27" intensity="0.007" logFT="5.70"/>
+		<beta energy="2628.50" intensity="0.0183" logFT="5.30"/>
+		<beta energy="2640.85" intensity="0.035" logFT="5.03"/>
+		<beta energy="2666.55" intensity="0.0331" logFT="5.07"/>
+		<beta energy="2694.29" intensity="0.0064" logFT="5.80"/>
+		<beta energy="2801.56" intensity="0.0087" logFT="5.74"/>
+		<beta energy="2841.04" intensity="0.0239" logFT="5.32"/>
+		<beta energy="2885.90" intensity="0.017" logFT="5.50"/>
+		<beta energy="2919.82" intensity="0.0321" logFT="5.24"/>
+		<beta energy="2928.09" intensity="0.0315" logFT="5.26"/>
+		<beta energy="3045.49" intensity="0.063" logFT="5.03"/>
+		<beta energy="3068.62" intensity="0.0062" logFT="6.05"/>
+		<beta energy="3104.50" intensity="0.003" logFT="6.38"/>
+		<beta energy="3229.76" intensity="0.086" logFT="5.00"/>
+		<beta energy="3352.12" forbiddenness="1u" intensity="0.0023" logFT="8.11"/>
+		<beta energy="3387.61" intensity="0.0082" logFT="6.11"/>
+		<beta energy="3401.16" intensity="0.091" logFT="5.07"/>
+		<beta energy="3423.10" forbiddenness="1u" intensity="0.0016" logFT="8.3"/>
+		<beta energy="3434.78" forbiddenness="1u" intensity="0.005" logFT="7.84"/>
+		<beta energy="3462.87" intensity="0.0237" logFT="5.69"/>
+		<beta energy="3535.50" intensity="0.000810331"/>
+		<beta energy="3609.89" intensity="0.000567232"/>
+		<beta energy="3621.86" intensity="0.005" logFT="6.44"/>
+		<beta energy="3643.46" intensity="0.0012155"/>
+		<beta energy="3666.41" intensity="0.012" logFT="6.09"/>
+		<beta energy="3670.96" intensity="0.014" logFT="6.02"/>
+		<beta energy="3680.79" intensity="0.00101291"/>
+		<beta energy="3692.45" intensity="0.000425424"/>
+		<beta energy="3717.39" intensity="0.00162066"/>
+		<beta energy="3737.47" intensity="0.282" logFT="4.75"/>
+		<beta energy="3815.03" intensity="0.0012155"/>
+		<beta energy="3912.97" intensity="0.043" logFT="5.65"/>
+		<beta energy="3969.15" intensity="0.00324132"/>
+		<beta energy="3988.82" forbiddenness="1u" intensity="0.00243099"/>
+		<beta energy="4110.00" forbiddenness="1u" intensity="0.0125601"/>
 		<xray energy="32.658" intensity="9.686E-06" assignment="Ka3"/>
 		<xray energy="33.034" intensity="0.06743" assignment="Ka2"/>
 		<xray energy="33.442" intensity="0.1239" assignment="Ka1"/>
@@ -268464,6 +268456,7 @@
 		<levelFeed lvl="58" probability="0.004823413023" q="2189.02"/>
 	</transition>
 	<transition branchRatio="1" child="La147" mode="b-" parent="Ba147">
+		<!-- data fix 2026-12-02: the 36 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.358 per decay; replaced by the 36 records of ENSDF 147BA B- DECAY (22NDS 202203): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9979 per decay, as ENSDF). -->
 		<gamma energy="46.6" id="0" intensity="1.5300E-03" iccTotal="22" iccK="7.634" mult="304" fl="3" tl="2">
 			<coincidentGamma id="3" intensity="0.192308" a2="0.107143" a4="0"/>
 		</gamma>
@@ -269368,42 +269361,42 @@
 			<coincidentGamma id="3" intensity="0.192308"/>
 		</gamma>
 		<gamma energy="1759.3" intensity="1.8819E-02"/>
-		<beta energy="4491.90" intensity="2.5000E-02" logFT="5.750"/>
-		<beta energy="4601.40" intensity="5.2000E-03" logFT="6.480"/>
-		<beta energy="4661.40" intensity="1.9300E-02" logFT="5.930"/>
-		<beta energy="4697.40" intensity="8.4000E-03" logFT="6.310"/>
-		<beta energy="4717.10" intensity="7.4000E-02" logFT="5.370"/>
-		<beta energy="5059.90" intensity="1.3200E-02" logFT="6.250"/>
-		<beta energy="5339.50" intensity="9.0000E-03" logFT="6.520"/>
-		<beta energy="5393.60" intensity="1.5500E-02" logFT="6.310"/>
-		<beta energy="5439.60" intensity="6.1000E-03" logFT="6.730"/>
-		<beta energy="5472.20" intensity="2.8000E-03" logFT="7.080"/>
-		<beta energy="5515.90" intensity="3.7000E-03" logFT="6.970"/>
-		<beta energy="5546.70" intensity="1.5900E-02" logFT="6.350"/>
-		<beta energy="5630.00" intensity="7.4000E-03" logFT="6.710"/>
-		<beta energy="5647.20" intensity="5.4000E-03" logFT="6.850"/>
-		<beta energy="5708.00" intensity="2.2100E-02" logFT="6.260"/>
-		<beta energy="5739.20" intensity="1.2100E-02" logFT="6.530"/>
-		<beta energy="5773.20" intensity="4.5000E-02" logFT="5.970"/>
-		<beta energy="5775.90" intensity="3.1000E-02" logFT="6.130"/>
-		<beta energy="5809.80" intensity="4.5000E-03" logFT="6.980"/>
-		<beta energy="5830.90" intensity="4.5000E-03" logFT="6.990"/>
-		<beta energy="5869.90" intensity="3.0000E-02" logFT="6.180"/>
-		<beta energy="5870.80" intensity="6.6000E-03" logFT="6.840"/>
-		<beta energy="5887.50" intensity="1.4600E-02" logFT="6.5"/>
-		<beta energy="5907.50" intensity="1.6300E-02" logFT="6.460"/>
-		<beta energy="5932.40" intensity="1.7000E-02" logFT="6.450"/>
-		<beta energy="5942.10" intensity="1.4800E-02" logFT="6.510"/>
-		<beta energy="5971.50" intensity="1.7000E-02" logFT="6.460"/>
-		<beta energy="5985.00" intensity="5.5000E-02" logFT="5.950"/>
-		<beta energy="5997.70" intensity="3.4000E-03" logFT="7.170"/>
-		<beta energy="6017.20" intensity="1.2200E-02" logFT="6.620"/>
-		<beta energy="6038.10" intensity="7.4000E-02" logFT="5.840"/>
-		<beta energy="6082.60" intensity="8.4000E-02" logFT="5.8"/>
-		<beta energy="6129.20" intensity="8.2000E-02" logFT="5.830"/>
-		<beta energy="6175.50" intensity="1.3100E-01" logFT="5.640"/>
-		<beta energy="6250.00" intensity="1.1000E-01" logFT="5.700"/>
-		<beta energy="5750" intensity="0.36" logFT="5.1"/>
+		<beta energy="4656.20" intensity="0.026" logFT="5.8"/>
+		<beta energy="4765.50" intensity="0.0054" logFT="6.5"/>
+		<beta energy="4825.30" intensity="0.02" logFT="6.0"/>
+		<beta energy="4861.40" intensity="0.0087" logFT="6.4"/>
+		<beta energy="4881.20" intensity="0.077" logFT="5.4"/>
+		<beta energy="5224.00" intensity="0.0137" logFT="6.3"/>
+		<beta energy="5503.20" intensity="0.0094" logFT="6.6"/>
+		<beta energy="5557.50" intensity="0.0161" logFT="6.3"/>
+		<beta energy="5603.70" intensity="0.0064" logFT="6.8"/>
+		<beta energy="5636.20" intensity="0.0029" logFT="7.1"/>
+		<beta energy="5679.60" intensity="0.0038" logFT="7.0"/>
+		<beta energy="5710.70" intensity="0.0165" logFT="6.4"/>
+		<beta energy="5793.90" intensity="0.0076" logFT="6.8"/>
+		<beta energy="5811.00" intensity="0.0057" logFT="6.9"/>
+		<beta energy="5871.90" intensity="0.023" logFT="6.3"/>
+		<beta energy="5903.40" intensity="0.0126" logFT="6.6"/>
+		<beta energy="5937.10" intensity="0.046" logFT="6.0"/>
+		<beta energy="5940.30" intensity="0.033" logFT="6.2"/>
+		<beta energy="5973.90" intensity="0.0046" logFT="7.0"/>
+		<beta energy="5994.40" intensity="0.0047" logFT="7.0"/>
+		<beta energy="6033.90" intensity="0.031" logFT="6.2"/>
+		<beta energy="6034.80" intensity="0.0068" logFT="6.9"/>
+		<beta energy="6051.50" intensity="0.0152" logFT="6.5"/>
+		<beta energy="6071.50" intensity="0.017" logFT="6.5"/>
+		<beta energy="6096.30" intensity="0.018" logFT="6.5"/>
+		<beta energy="6106.10" intensity="0.0153" logFT="6.5"/>
+		<beta energy="6135.30" intensity="0.017" logFT="6.5"/>
+		<beta energy="6149.00" intensity="0.054" logFT="6.0"/>
+		<beta energy="6161.70" intensity="0.0035" logFT="7.2"/>
+		<beta energy="6181.10" intensity="0.013" logFT="6.6"/>
+		<beta energy="6202.30" intensity="0.08" logFT="5.9"/>
+		<beta energy="6246.50" intensity="0.087" logFT="5.8"/>
+		<beta energy="6293.10" intensity="0.087" logFT="5.9"/>
+		<beta energy="6339.50" intensity="0.08" logFT="5.9"/>
+		<beta energy="6398.40" intensity="0"/>
+		<beta energy="6414.00" intensity="0.13" logFT="5.7"/>
 		<gamma energy="105.20" id="85" intensity="6.7320E-02" iccTotal="1.151" iccK="0.871767" mult="304" delta="0.65" fl="3" tl="1"/>
 		<gamma energy="127.80" id="88" intensity="1.8360E-03" iccTotal="0.5" iccK="0" fl="17" tl="8">
 			<coincidentGamma id="90" intensity="0.943396"/>
@@ -280644,6 +280637,7 @@
 		<levelFeed lvl="111" probability="0.0009060716581" q="463.4"/>
 	</transition>
 	<transition branchRatio="1" child="Ce143" mode="b-" parent="La143">
+		<!-- data fix 2026-12-02: the 31 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 2.159 per decay; replaced by the 31 records of ENSDF 143LA B- DECAY (12NDS 201203): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9975 per decay, as ENSDF; the ground-state feeding is an upper limit, 32 %). -->
 		<gamma energy="18.9" intensity="0" iccTotal="2596" iccK="0" mult="4" fl="1" tl="0"/>
 		<gamma energy="23.4" intensity="0" iccTotal="12.36" iccK="0" mult="3" fl="2" tl="1"/>
 		<gamma energy="42.28" intensity="0" iccTotal="14.18" iccK="12.0374" mult="3" fl="2" tl="0"/>
@@ -280846,37 +280840,37 @@
 		<gamma energy="2825.1" intensity="0.00102" fl="76" tl="0"/>
 		<gamma energy="2854.3" intensity="0.00033"/>
 		<gamma energy="2946.9" intensity="0.00045"/>
-		<beta energy="464.9" intensity="0.0018" logFT="6.1"/>
-		<beta energy="474.2" intensity="0.0008" logFT="6.5"/>
-		<beta energy="561.3" intensity="0.0018" logFT="6.4"/>
-		<beta energy="646.3" intensity="0.0065" logFT="6"/>
-		<beta energy="719.3" intensity="0.0031" logFT="6.5"/>
-		<beta energy="770.8" intensity="0.013" logFT="6"/>
-		<beta energy="772.7" intensity="0.0055" logFT="6.4"/>
-		<beta energy="808.7" intensity="0.0018" logFT="6.9"/>
-		<beta energy="886.2" intensity="0.0021" logFT="7"/>
-		<beta energy="982.8" intensity="0.0026" logFT="7.1"/>
-		<beta energy="1034.7" intensity="0.001" logFT="7.6"/>
-		<beta energy="1224.7" intensity="0.0023" logFT="7.5"/>
-		<beta energy="1233" intensity="0.0005" logFT="8.2"/>
-		<beta energy="1300.5" intensity="0.0005" logFT="8.3"/>
-		<beta energy="1309.8" intensity="0.0166" logFT="6.7"/>
-		<beta energy="1383.9" intensity="0.001" logFT="8.1"/>
-		<beta energy="1433" intensity="0.0026" logFT="7.7"/>
-		<beta energy="1563.3" intensity="0.0042" logFT="7.6"/>
-		<beta energy="1613.1" intensity="0.0044" logFT="7.7"/>
-		<beta energy="1691.3" intensity="0.007" logFT="7.6"/>
-		<beta energy="2070" intensity="0.0026" logFT="8.3"/>
-		<beta energy="2122.4" intensity="0.0117" logFT="7.7"/>
-		<beta energy="2125" intensity="0.016" logFT="7.6"/>
-		<beta energy="2173.2" intensity="0.0029" logFT="8.4"/>
-		<beta energy="2194.7" intensity="0.007" logFT="8"/>
-		<beta energy="2560" intensity="0.0101" logFT="8.1"/>
-		<beta energy="2640" intensity="0.026" logFT="7.7"/>
-		<beta energy="2649.7" intensity="0.0034" logFT="8.6"/>
-		<beta energy="3260" intensity="0.84" logFT="6.6"/>
-		<beta energy="3280" intensity="0.84" logFT="6.6"/>
-		<beta energy="3290" forbiddenness="1u" intensity="0.32" logFT="8.5"/>
+		<beta energy="608.90" intensity="0.0018" logFT="6.5"/>
+		<beta energy="618.20" intensity="0.0008" logFT="6.9"/>
+		<beta energy="705.30" intensity="0.0018" logFT="6.7"/>
+		<beta energy="790.30" intensity="0.0065" logFT="6.4"/>
+		<beta energy="863.30" intensity="0.0031" logFT="6.8"/>
+		<beta energy="914.80" intensity="0.013" logFT="6.3"/>
+		<beta energy="916.70" intensity="0.0055" logFT="6.7"/>
+		<beta energy="952.70" intensity="0.0018" logFT="7.2"/>
+		<beta energy="1030.20" intensity="0.0021" logFT="7.3"/>
+		<beta energy="1126.80" intensity="0.0026" logFT="7.3"/>
+		<beta energy="1178.70" intensity="0.001" logFT="7.8"/>
+		<beta energy="1368.70" intensity="0.0023" logFT="7.7"/>
+		<beta energy="1377.00" intensity="0.0005" logFT="8.4"/>
+		<beta energy="1444.50" intensity="0.0012" logFT="8.1"/>
+		<beta energy="1453.80" intensity="0.0166" logFT="6.9"/>
+		<beta energy="1527.90" intensity="0.001" logFT="8.2"/>
+		<beta energy="1577.00" intensity="0.0026" logFT="7.9"/>
+		<beta energy="1707.30" intensity="0.0042" logFT="7.8"/>
+		<beta energy="1757.10" intensity="0.0044" logFT="7.8"/>
+		<beta energy="1835.30" intensity="0.007" logFT="7.7"/>
+		<beta energy="2214.00" intensity="0.0026" logFT="8.4"/>
+		<beta energy="2266.40" intensity="0.0117" logFT="7.8"/>
+		<beta energy="2269.00" intensity="0.016" logFT="7.7"/>
+		<beta energy="2317.20" intensity="0.0009" logFT="9.0"/>
+		<beta energy="2338.70" intensity="0.007" logFT="8.1"/>
+		<beta energy="2617.00" intensity="0.0101" logFT="8.2"/>
+		<beta energy="2771.30" intensity="0.026" logFT="7.8"/>
+		<beta energy="2793.70" intensity="0.0034" logFT="8.7"/>
+		<beta energy="3391.72" intensity="0.52"/>
+		<beta energy="3415.10" intensity="0"/>
+		<beta energy="3434.00" forbiddenness="1u" intensity="0.32"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 942.90(I=0.00019,absent) 1093.60(I=0.0007,absent) 1259.40(I=0.00121,absent) 1346.60(I=0.00157,absent) 1602.30(I=0.00039,absent) 2478.50(I=0.00029,absent) 2560.96(I=0.001,absent) 2854.30(I=0.00033,absent) 2946.90(I=0.00045,absent); -->
 		<levelFeed lvl="0" probability="0.320801758" q="3435" forbiddenness="1u"/>
 		<levelFeed lvl="1" probability="1.002505494E-29" q="3416.1"/>
@@ -280911,6 +280905,7 @@
 		<levelFeed lvl="76" probability="0.001804509889" q="609.9"/>
 	</transition>
 	<transition branchRatio="1" child="Ce144" mode="b-" parent="La144">
+		<!-- data fix 2026-12-02: three beta records (4298.79, 4602.35, 5143.56 keV) were listed twice, the copies identical or with the energy written differently, so betas summed to 1.238 per decay; the copies were removed (1.009; ENSDF 1.009). -->
 		<gamma energy="303.6" id="0" intensity="1.4711E-02" iccTotal="0.0121" iccK="0.0103891" mult="205" delta="0.007" fl="3" tl="2">
 			<coincidentGamma id="4" intensity="0.97971"/>
 			<coincidentGamma id="9" intensity="0.99164" a2="-0.146191" a4="-9.07892E-06"/>
@@ -281718,9 +281713,6 @@
 		<beta energy="4602.35" intensity="9.6000E-02" logFT="6.890"/>
 		<beta energy="5143.56" intensity="1.0200E-01" logFT="7.070"/>
 		<beta energy="4194.9" intensity="0"/>
-		<beta energy="4298.79" intensity="0.031" logFT="7.25"/>
-		<beta energy="4602.35" intensity="0.096" logFT="6.89"/>
-		<beta energy="5143.559" intensity="0.102" logFT="7.07"/>
 		<gamma energy="2150.80" intensity="1.8860E-03"/>
 		<gamma energy="3632.40" intensity="9.4300E-04" iccTotal="0.0001055" iccK="9.15529E-05" mult="2" fl="59" tl="0"/>
 		<xray energy="33.894" intensity="9.5E-07" assignment="Ka3"/>
@@ -285227,6 +285219,7 @@
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Ce147" mode="b-" parent="La147">
+		<!-- data fix 2026-12-02: the 27 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.582 per decay; replaced by the 26 records of ENSDF 147LA B- DECAY (22NDS 202203): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.004 per decay, as ENSDF). -->
 		<gamma energy="58.7" id="0" intensity="5.2800E-03" iccTotal="5.51" iccK="4.69232" mult="3" fl="4" tl="3">
 			<coincidentGamma id="2" intensity="0.0230353828716" a2="0.0571429" a4="0"/>
 			<coincidentGamma id="18" intensity="0.133605220655" a2="-0.142857" a4="0"/>
@@ -285487,33 +285480,32 @@
 		<gamma energy="672.96" intensity="0.00456"/>
 		<gamma energy="706.7" intensity="0"/>
 		<gamma energy="709.8" intensity="3.5200E-03" fl="24" tl="0"/>
-		<beta energy="4255.68" intensity="1.1000E-03" logFT="7.680"/>
-		<beta energy="4258.89" intensity="1.9000E-03" logFT="7.450"/>
-		<beta energy="4272.70" intensity="1.1000E-03" logFT="7.690"/>
-		<beta energy="4348.56" intensity="1.4100E-02" logFT="6.610"/>
-		<beta energy="4393.99" intensity="3.6000E-02" logFT="6.230"/>
-		<beta energy="4410.25" intensity="5.8000E-03" logFT="7.030"/>
-		<beta energy="4469.54" intensity="1.9900E-02" logFT="6.520"/>
-		<beta energy="4503.06" intensity="4.8000E-03" logFT="7.150"/>
-		<beta energy="4554.66" intensity="1.8800E-02" logFT="6.580"/>
-		<beta energy="4571.46" intensity="6.5000E-03" logFT="7.040"/>
-		<beta energy="4582.18" intensity="2.4000E-02" logFT="6.480"/>
-		<beta energy="4662.98" intensity="6.1000E-02" logFT="6.110"/>
-		<beta energy="4674.59" intensity="2.3000E-02" logFT="6.540"/>
-		<beta energy="4684.92" intensity="1.8000E-02" logFT="6.650"/>
-		<beta energy="4741.82" intensity="7.1000E-02" logFT="6.070"/>
-		<beta energy="4747.17" intensity="1.1100E-02" logFT="6.880"/>
-		<beta energy="4777.56" intensity="2.9000E-02" logFT="6.480"/>
-		<beta energy="4778.89" intensity="4.0000E-02" logFT="6.340"/>
-		<beta energy="4826.78" intensity="5.9000E-02" logFT="6.190"/>
-		<beta energy="4847.32" intensity="3.9000E-02" logFT="6.380"/>
-		<beta energy="4906.28" intensity="2.7000E-02" logFT="6.560"/>
-		<beta energy="4964.65" intensity="6.0000E-03" logFT="7.200"/>
-		<beta energy="4993.66" intensity="8.0000E-02" logFT="6.120"/>
-		<beta energy="5062.29" intensity="1.0700E-01" logFT="6.020"/>
-		<beta energy="5180.00" intensity="2.9000E-01" logFT="5.630"/>
-		<beta energy="4827.365" intensity="0.077" logFT="6.07"/>
-		<beta energy="4945" intensity="0.51" logFT="5.29"/>
+		<beta energy="4411.68" intensity="0.0011" logFT="7.75"/>
+		<beta energy="4414.89" intensity="0.002" logFT="7.49"/>
+		<beta energy="4428.70" intensity="0.0011" logFT="7.76"/>
+		<beta energy="4504.56" intensity="0.0146" logFT="6.66"/>
+		<beta energy="4549.99" intensity="0.038" logFT="6.27"/>
+		<beta energy="4566.25" intensity="0.006" logFT="7.08"/>
+		<beta energy="4625.54" intensity="0.021" logFT="6.56"/>
+		<beta energy="4659.06" intensity="0.0049" logFT="7.20"/>
+		<beta energy="4710.66" intensity="0.02" logFT="6.61"/>
+		<beta energy="4727.46" intensity="0.0068" logFT="7.09"/>
+		<beta energy="4738.18" intensity="0.025" logFT="6.53"/>
+		<beta energy="4818.98" intensity="0.063" logFT="6.16"/>
+		<beta energy="4830.59" intensity="0.023" logFT="6.60"/>
+		<beta energy="4840.92" intensity="0.019" logFT="6.68"/>
+		<beta energy="4897.82" intensity="0.074" logFT="6.12"/>
+		<beta energy="4903.17" intensity="0.0115" logFT="6.93"/>
+		<beta energy="4933.56" intensity="0.03" logFT="6.52"/>
+		<beta energy="4934.89" intensity="0.042" logFT="6.38"/>
+		<beta energy="4976.80" intensity="0"/>
+		<beta energy="4982.78" intensity="0.061" logFT="6.23"/>
+		<beta energy="5003.32" intensity="0.041" logFT="6.41"/>
+		<beta energy="5062.28" intensity="0.028" logFT="6.60"/>
+		<beta energy="5120.65" intensity="0.006" logFT="7.3"/>
+		<beta energy="5149.66" intensity="0.083" logFT="6.16"/>
+		<beta energy="5218.29" intensity="0.112" logFT="6.06"/>
+		<beta energy="5336.00" intensity="0.27" logFT="5.72"/>
 		<gamma energy="156.70" intensity="1.7600E-03"/>
 		<gamma energy="184.40" intensity="7.0400E-03" fl="16" tl="5">
 			<coincidentGamma id="3" intensity="0.427158"/>
@@ -295128,6 +295120,7 @@
 		<!-- cascade-feed: omitted(unmapped-or-ambiguous-level-record). -->
 	</transition>
 	<transition branchRatio="1" child="Pr146" mode="b-" parent="Ce146">
+		<!-- data fix 2026-12-02: the 6 beta records were an older evaluation than ENSDF's, one of them listed twice, and betas summed to 1.169 per decay; replaced by the 7 records of ENSDF 146CE B- DECAY (16NDS 201609): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.027 per decay, as ENSDF). -->
 		<gamma energy="12.23" id="0" intensity="0.0017422" iccTotal="94.1" iccK="0" mult="3" fl="1" tl="0"/>
 		<gamma energy="22.88" id="1" intensity="0.0001124" iccTotal="14.6" iccK="0" mult="3" fl="2" tl="1">
 			<coincidentGamma id="0" intensity="0.0105152" a2="-0.025" a4="0"/>
@@ -295240,12 +295233,13 @@
 			<coincidentGamma id="9" intensity="0.0272998"/>
 			<coincidentGamma id="4" intensity="0.00876733"/>
 		</gamma>
-		<beta energy="523.05" intensity="3.0000E-02" logFT="4.800"/>
-		<beta energy="600.00" intensity="9.7000E-01" logFT="3.800"/>
-		<beta energy="925.12" intensity="3.2000E-02" logFT="3.8"/>
-		<beta energy="990.95" intensity="4.3000E-02"/>
-		<beta energy="1013.78" intensity="4.7000E-02"/>
-		<beta energy="1013.779" intensity="0.047"/>
+		<beta energy="171.40" intensity="0.00199" logFT="4.7"/>
+		<beta energy="547.05" intensity="0.0347" logFT="5.07"/>
+		<beta energy="698.22" intensity="0.943" logFT="4.00"/>
+		<beta energy="908.72" intensity="0.0076" logFT="6.50"/>
+		<beta energy="916.45" intensity="0.016" logFT="6.19"/>
+		<beta energy="949.12" intensity="0.0036" logFT="6.89"/>
+		<beta energy="962.78" intensity="0.02" logFT="6.17"/>
 		<xray energy="35.156" intensity="8E-06" assignment="Ka3"/>
 		<xray energy="35.55" intensity="0.045" assignment="Ka2"/>
 		<xray energy="36.026" intensity="0.082" assignment="Ka1"/>
@@ -300110,6 +300104,7 @@
 		<levelFeed lvl="27" probability="0.0001600696976" q="278.931"/>
 	</transition>
 	<transition branchRatio="1" child="Nd146" mode="b-" parent="Pr146">
+		<!-- data fix 2026-12-02: 7 beta records (2792.20 - 4150.00 keV) were listed twice, the copies identical or with the energy up to 1.1 keV off (another Q or an older value), so betas summed to 1.612 per decay; the copies were removed (1.008; ENSDF 1.049). -->
 		<gamma energy="146.4" id="0" intensity="0.0004464" iccTotal="0.0914" iccK="0.0777905" mult="2" fl="4" tl="3">
 			<coincidentGamma id="3" intensity="0.984882"/>
 			<coincidentGamma id="9" intensity="0.992408" a2="-0.140306" a4="0"/>
@@ -300590,13 +300585,6 @@
 		<beta energy="3253.50" forbiddenness="1u" intensity="1.0000E-03" logFT="11.200"/>
 		<beta energy="3700.00" intensity="1.3000E-01" logFT="7.930"/>
 		<beta energy="4150.00" forbiddenness="1u" intensity="4.4000E-01" logFT="9.260"/>
-		<beta energy="2792.19" intensity="0.025" logFT="8.13"/>
-		<beta energy="2865.9" intensity="0.002" logFT="9.3"/>
-		<beta energy="2979.38" intensity="0.005" logFT="8.94"/>
-		<beta energy="3126.78" forbiddenness="1u" intensity="0.001" logFT="11.1"/>
-		<beta energy="3253.6" forbiddenness="1u" intensity="0.001" logFT="11.2"/>
-		<beta energy="3700" intensity="0.13" logFT="7.93"/>
-		<beta energy="4150" forbiddenness="1u" intensity="0.44" logFT="9.26"/>
 		<gamma energy="839.50" intensity="2.8800E-04" iccTotal="0.00131" iccK="0.0011283" mult="2" fl="156" tl="73">
 			<coincidentGamma id="0" intensity="0.000143691"/>
 			<coincidentGamma id="3" intensity="0.672222"/>
@@ -301965,6 +301953,7 @@
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Nd149" mode="b-" parent="Pr149">
+		<!-- data fix 2026-12-02: the 47 beta records were an older evaluation than ENSDF's, one of them listed twice, and betas summed to 1.245 per decay; replaced by the 52 records of ENSDF 149PR B- DECAY (2.26 M) (22NDS 202210): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.054 scaled to one; ENSDF's feedings are mostly from TAGS). -->
 		<gamma energy="93.11" id="0" intensity="0.005" iccTotal="1.73" iccK="1.47033" mult="3" fl="6" tl="3">
 			<coincidentGamma id="15" intensity="0.743494" a2="0" a4="0"/>
 		</gamma>
@@ -302224,53 +302213,58 @@
 		</gamma>
 		<gamma energy="797.3" intensity="0.0088"/>
 		<gamma energy="874.1" intensity="0.008" iccTotal="0.003" iccK="0" fl="45" tl="2"/>
-		<beta energy="320" intensity="0.00085" logFT="5.1"/>
-		<beta energy="520" intensity="0.0057" logFT="5"/>
-		<beta energy="720" intensity="0.016" logFT="5.1"/>
-		<beta energy="920" intensity="0.041" logFT="5"/>
-		<beta energy="1020.00" intensity="0.036" logFT="5.2"/>
-		<beta energy="1120.00" intensity="0.034" logFT="5.4"/>
-		<beta energy="1220.00" intensity="0.127" logFT="5"/>
-		<beta energy="1320.00" intensity="0.118" logFT="5.1"/>
-		<beta energy="1420.00" intensity="0.0087" logFT="6.4"/>
-		<beta energy="1520.00" intensity="0.016" logFT="6.3"/>
-		<beta energy="1620.00" intensity="0.013" logFT="6.4"/>
-		<beta energy="1720.00" intensity="0.01" logFT="6.7"/>
-		<beta energy="1820.00" intensity="0.014" logFT="6.6"/>
-		<beta energy="1920.00" intensity="0.018" logFT="6.6"/>
-		<beta energy="2020.00" intensity="0.013" logFT="6.8"/>
-		<beta energy="2120.00" intensity="0.011" logFT="7"/>
-		<beta energy="2220.00" intensity="0.011" logFT="7.1"/>
-		<beta energy="2320.00" intensity="0.0087" logFT="7.2"/>
-		<beta energy="2399.32" intensity="0.052" logFT="6.5"/>
-		<beta energy="2438.62" intensity="0.036" logFT="6.7"/>
-		<beta energy="2505.76" intensity="0.008" logFT="7.4"/>
-		<beta energy="2578.50" intensity="0.0045" logFT="7.7"/>
-		<beta energy="2610.42" intensity="0.016" logFT="7.2"/>
-		<beta energy="2614.95" intensity="0.017" logFT="7.2"/>
-		<beta energy="2748.59" intensity="0.066" logFT="6.7"/>
-		<beta energy="2771.28" intensity="0.0078" logFT="7.6"/>
-		<beta energy="2802.56" intensity="0.021" logFT="7.2"/>
-		<beta energy="2837.16" intensity="0.0036" logFT="8"/>
-		<beta energy="2845.43" intensity="0.021" logFT="7.2"/>
-		<beta energy="2860.28" intensity="0.0097" logFT="7.6"/>
-		<beta energy="2916.25" forbiddenness="1u" intensity="0.013" logFT="8.8"/>
-		<beta energy="2954.13" intensity="0.023" logFT="7.3"/>
-		<beta energy="2987.04" intensity="0.014" logFT="7.5"/>
-		<beta energy="2998.84" intensity="0.016" logFT="7.4"/>
-		<beta energy="3003.69" intensity="0.011" logFT="7.6"/>
-		<beta energy="3034.51" forbiddenness="1u" intensity="0.025" logFT="8.7"/>
-		<beta energy="3061.65" intensity="4.5000E-02" logFT="7.000"/>
-		<beta energy="3099.31" forbiddenness="1u" intensity="2.7000E-02" logFT="8.700"/>
-		<beta energy="3154.89" forbiddenness="1u" intensity="2.0000E-02" logFT="7.400"/>
-		<beta energy="3181.53" intensity="5.6000E-03" logFT="8.000"/>
-		<beta energy="3211.46" intensity="8.7000E-03" logFT="7.800"/>
-		<beta energy="3320.00" intensity="1.1400E-01" logFT="6.800"/>
-		<beta energy="3320" intensity="0.114" logFT="6.8"/>
-		<beta energy="220.00" intensity="3.4000E-04" logFT="5.000"/>
-		<beta energy="420.00" intensity="1.8000E-03" logFT="5.200"/>
-		<beta energy="620.00" intensity="1.0000E-02" logFT="5.000"/>
-		<beta energy="820.00" intensity="3.2000E-02" logFT="5.000"/>
+		<beta energy="236.00" intensity="0.000322645" logFT="5.1"/>
+		<beta energy="336.00" intensity="0.000806612" logFT="5.2"/>
+		<beta energy="436.00" intensity="0.00170812" logFT="5.3"/>
+		<beta energy="536.00" intensity="0.00540905" logFT="5.1"/>
+		<beta energy="636.00" intensity="0.00948956" logFT="5.1"/>
+		<beta energy="736.00" intensity="0.0151833" logFT="5.1"/>
+		<beta energy="836.00" intensity="0.0303666" logFT="5.0"/>
+		<beta energy="936.00" intensity="0.0389072" logFT="5.1"/>
+		<beta energy="1036.00" intensity="0.0341624" logFT="5.3"/>
+		<beta energy="1136.00" intensity="0.0322645" logFT="5.4"/>
+		<beta energy="1236.00" intensity="0.120517" logFT="5.0"/>
+		<beta energy="1336.00" intensity="0.111977" logFT="5.2"/>
+		<beta energy="1436.00" intensity="0.00825591" logFT="6.4"/>
+		<beta energy="1536.00" intensity="0.0151833" logFT="6.3"/>
+		<beta energy="1636.00" intensity="0.0123364" logFT="6.5"/>
+		<beta energy="1736.00" intensity="0.00948956" logFT="6.7"/>
+		<beta energy="1836.00" intensity="0.0132854" logFT="6.6"/>
+		<beta energy="1936.00" intensity="0.0170812" logFT="6.6"/>
+		<beta energy="2036.00" intensity="0.0123364" logFT="6.8"/>
+		<beta energy="2136.00" intensity="0.0104385" logFT="7.0"/>
+		<beta energy="2236.00" intensity="0.0104385" logFT="7.1"/>
+		<beta energy="2323.40" intensity="0.00759165" logFT="7.3"/>
+		<beta energy="2336.00" intensity="0.00825591" logFT="7.3"/>
+		<beta energy="2415.34" intensity="0.0626311" logFT="6.4"/>
+		<beta energy="2454.64" intensity="0.042703" logFT="6.6"/>
+		<beta energy="2473.19" intensity="0.00616821" logFT="7.5"/>
+		<beta energy="2521.65" intensity="0.0303666" logFT="6.8"/>
+		<beta energy="2594.49" intensity="0.00370093" logFT="7.8"/>
+		<beta energy="2626.55" intensity="0.00948956" logFT="7.4"/>
+		<beta energy="2630.99" intensity="0.0104385" logFT="7.4"/>
+		<beta energy="2732.56" intensity="0.00844571" logFT="7.5"/>
+		<beta energy="2742.91" intensity="0.0142343" logFT="7.3"/>
+		<beta energy="2764.56" intensity="0.0521926" logFT="6.8"/>
+		<beta energy="2787.30" intensity="0.00740185" logFT="7.6"/>
+		<beta energy="2818.57" intensity="0.0199281" logFT="7.2"/>
+		<beta energy="2853.29" intensity="0.00341624" logFT="8.0"/>
+		<beta energy="2861.37" intensity="0.0199281" logFT="7.2"/>
+		<beta energy="2876.47" intensity="0.00920487" logFT="7.6"/>
+		<beta energy="2886.15" intensity="0.0132854" logFT="7.4"/>
+		<beta energy="2932.24" intensity="0"/>
+		<beta energy="2970.16" intensity="0"/>
+		<beta energy="3003.01" intensity="0.0132854" logFT="7.5"/>
+		<beta energy="3014.83" intensity="0.0151833" logFT="7.4"/>
+		<beta energy="3019.75" intensity="0.0104385" logFT="7.6"/>
+		<beta energy="3050.52" intensity="0"/>
+		<beta energy="3065.31" intensity="0"/>
+		<beta energy="3077.67" intensity="0"/>
+		<beta energy="3115.27" intensity="0"/>
+		<beta energy="3170.88" intensity="0"/>
+		<beta energy="3197.56" intensity="0.00531415" logFT="8.0"/>
+		<beta energy="3227.46" intensity="0.00825591" logFT="7.8"/>
+		<beta energy="3336.00" intensity="0.108181" logFT="6.77"/>
 		<xray energy="36.443" intensity="1.24E-05" assignment="Ka3"/>
 		<xray energy="36.847" intensity="0.06199" assignment="Ka2"/>
 		<xray energy="37.361" intensity="0.114" assignment="Ka1"/>
@@ -323751,6 +323745,7 @@
 		<levelFeed lvl="28" probability="0.003391487112" q="1000"/>
 	</transition>
 	<transition branchRatio="1" child="Pm155" mode="b-" parent="Nd155">
+		<!-- data fix 2026-12-02: the 34 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.272 per decay; replaced by the 46 records of ENSDF 155ND B- DECAY (19NDS 201911): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9953 per decay, as ENSDF). -->
 		<gamma energy="53" id="0" intensity="0.0045" iccTotal="9.69" iccK="8.20549" mult="3" fl="9" tl="8">
 			<coincidentGamma id="1" intensity="0.000603135"/>
 			<coincidentGamma id="8" intensity="0.0272853"/>
@@ -324266,40 +324261,52 @@
 			<coincidentGamma id="8" intensity="0.845845"/>
 			<coincidentGamma id="6" intensity="0.0913513"/>
 		</gamma>
-		<beta energy="1449.4" intensity="0.0045" logFT="5.6"/>
-		<beta energy="1546.4" intensity="0.0149" logFT="5.1"/>
-		<beta energy="1630.6" intensity="0.0364" logFT="4.8"/>
-		<beta energy="1740.9" intensity="0.01" logFT="5.5"/>
-		<beta energy="1748.4" intensity="0.0203" logFT="5.2"/>
-		<beta energy="1751.2" intensity="0.0212" logFT="5.2"/>
-		<beta energy="1830.7" intensity="0.0352" logFT="5.1"/>
-		<beta energy="1861.3" intensity="0.0147" logFT="5.5"/>
-		<beta energy="1866.8" intensity="0.0116" logFT="5.6"/>
-		<beta energy="1908.7" intensity="0.0056" logFT="5.9"/>
-		<beta energy="1942" intensity="0.0225"/>
-		<beta energy="1975.6" intensity="0.0055" logFT="6"/>
-		<beta energy="2110" intensity="0.0884"/>
-		<beta energy="2344" intensity="0.0395" logFT="5.4"/>
-		<beta energy="2566" intensity="0.0471"/>
-		<beta energy="2787.57" intensity="0.0332" logFT="5.8"/>
-		<beta energy="2829.01" intensity="0.112" logFT="5.3"/>
-		<beta energy="2873.6" intensity="0.0153" logFT="6.2"/>
-		<beta energy="3042.1" intensity="0.0077" logFT="6.6"/>
-		<beta energy="3049.76" intensity="0.0068" logFT="6.7"/>
-		<beta energy="3090.7" intensity="0.0035" logFT="7"/>
-		<beta energy="3105.93" intensity="0.0047" logFT="6.9"/>
-		<beta energy="3151.04" intensity="0.025" logFT="6.2"/>
-		<beta energy="3156.4" intensity="0.007" logFT="6.7"/>
-		<beta energy="3185.84" intensity="0.0264" logFT="6.2"/>
-		<beta energy="3220.16" intensity="0.02" logFT="6.3"/>
-		<beta energy="3260.63" intensity="0.0314" logFT="6.1"/>
-		<beta energy="3264.9" intensity="0.156" logFT="5.4"/>
-		<beta energy="3445.3" intensity="0.0104" logFT="6.7"/>
-		<beta energy="3505.4" intensity="0.0065" logFT="6.9"/>
-		<beta energy="4065.41" intensity="0.128"/>
-		<beta energy="4152.56" intensity="0.128"/>
-		<beta energy="4220" intensity="0.128"/>
-		<beta energy="1546.00" intensity="4.5200E-02"/>
+		<beta energy="1106.00" intensity="0.00079"/>
+		<beta energy="1206.00" intensity="0.00157"/>
+		<beta energy="1306.00" intensity="0.0031"/>
+		<beta energy="1406.00" intensity="0.0046"/>
+		<beta energy="1506.00" intensity="0.0046"/>
+		<beta energy="1606.00" intensity="0.0103"/>
+		<beta energy="1706.00" intensity="0.0093"/>
+		<beta energy="1806.00" intensity="0.0109"/>
+		<beta energy="1885.40" intensity="0.0045" logFT="6.0"/>
+		<beta energy="1906.00" intensity="0.0108"/>
+		<beta energy="1982.40" intensity="0.0149" logFT="5.6"/>
+		<beta energy="2066.60" intensity="0.0364" logFT="5.3"/>
+		<beta energy="2176.90" intensity="0.01" logFT="5.9"/>
+		<beta energy="2184.40" intensity="0.0203" logFT="5.6"/>
+		<beta energy="2187.20" intensity="0.0212" logFT="5.6"/>
+		<beta energy="2266.70" intensity="0.0352" logFT="5.4"/>
+		<beta energy="2297.30" intensity="0.0147" logFT="5.8"/>
+		<beta energy="2302.80" intensity="0.0116" logFT="5.9"/>
+		<beta energy="2344.70" intensity="0.0056" logFT="6.0"/>
+		<beta energy="2406.00" intensity="0.0225"/>
+		<beta energy="2411.60" intensity="0.0055" logFT="6.3"/>
+		<beta energy="2506.00" intensity="0.0404"/>
+		<beta energy="2606.00" intensity="0.0368"/>
+		<beta energy="2706.00" intensity="0.0112"/>
+		<beta energy="2780.00" intensity="0.0395" logFT="5.7"/>
+		<beta energy="2906.00" intensity="0.0259"/>
+		<beta energy="3006.00" intensity="0.0094"/>
+		<beta energy="3106.00" intensity="0.0118"/>
+		<beta energy="3223.57" intensity="0.0332" logFT="6.1"/>
+		<beta energy="3265.01" intensity="0.112" logFT="5.6"/>
+		<beta energy="3309.60" intensity="0.0153" logFT="6.5"/>
+		<beta energy="3478.10" intensity="0.0077" logFT="6.9"/>
+		<beta energy="3485.76" intensity="0.0068" logFT="6.9"/>
+		<beta energy="3526.70" intensity="0.0035" logFT="7.2"/>
+		<beta energy="3541.93" intensity="0.0047" logFT="7.1"/>
+		<beta energy="3587.04" intensity="0.025" logFT="6.4"/>
+		<beta energy="3592.40" intensity="0.007" logFT="7.0"/>
+		<beta energy="3621.84" intensity="0.0264" logFT="6.4"/>
+		<beta energy="3656.16" intensity="0.02" logFT="6.5"/>
+		<beta energy="3696.63" intensity="0.0314" logFT="6.4"/>
+		<beta energy="3700.90" intensity="0.156" logFT="5.7"/>
+		<beta energy="3881.31" intensity="0.0104" logFT="6.9"/>
+		<beta energy="3941.40" intensity="0.0065" logFT="7.2"/>
+		<beta energy="4501.41" intensity="0"/>
+		<beta energy="4588.56" intensity="0"/>
+		<beta energy="4656.00" intensity="0.096"/>
 		<xray energy="37.756" intensity="1.559E-05" assignment="Ka3"/>
 		<xray energy="38.171" intensity="0.07145" assignment="Ka2"/>
 		<xray energy="38.725" intensity="0.1297" assignment="Ka1"/>
@@ -349594,6 +349601,7 @@
 		<levelFeed lvl="126" probability="0.0002616908845" q="91.13"/>
 	</transition>
 	<transition branchRatio="1" child="Gd157" mode="b-" parent="Eu157">
+		<!-- data fix 2026-12-02: one beta record (1299.08 keV) was listed twice, the copy with the energy written differently, so betas summed to 1.49 per decay; the copy was removed (1.01; ENSDF 1.02). -->
 		<gamma energy="9.37" id="0" intensity="0.01639" iccTotal="30.8" iccK="0" mult="2" fl="2" tl="1">
 			<coincidentGamma id="4" intensity="0.0763359" a2="-0.151581" a4="0"/>
 		</gamma>
@@ -350234,7 +350242,6 @@
 		<beta energy="888.37" intensity="0.22" logFT="6.931"/>
 		<beta energy="928.57" intensity="0.15" logFT="7.17"/>
 		<beta energy="1299.08" intensity="4.8000E-01" logFT="7.200"/>
-		<beta energy="1299.083" intensity="0.48" logFT="7.2"/>
 		<beta energy="1308.467" intensity="0"/>
 		<beta energy="1363" intensity="0"/>
 		<xray energy="41.864" intensity="5.4E-05" assignment="Ka3"/>
@@ -364100,6 +364107,7 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 648.40(I=0.185,ensdf-conflict); G4-listed-not-in-SD[keV]: 1061.87(rI=15) 648.71(rI=100); -->
 	</transition>
 	<transition branchRatio="0.999905" child="Gd151" mode="ec" parent="Tb151">
+		<!-- data fix 2026-12-02: one positron record (1434.91 keV) was listed twice, the copy with the energy written differently, so positrons summed to 0.01338 per decay; the copy was removed (0.01138; ENSDF 0.01138). -->
 		<gamma energy="108.09" id="0" intensity="0.24338" iccTotal="1.729" iccK="1.18488" mult="304" delta="-0.85" fl="4" tl="0"/>
 		<gamma energy="139.95" id="1" intensity="0.0004811" iccTotal="0.1179" iccK="0.0994722" mult="2" fl="43" tl="36">
 			<coincidentGamma id="36" intensity="0.0366746"/>
@@ -367980,7 +367988,6 @@
 		<positron energy="1116.32" forbiddenness="1u" intensity="2.0000E-04" logFT="10.200" lvl="7"/>
 		<positron energy="1147.55" forbiddenness="1u" intensity="1.5000E-03" logFT="8.000" lvl="6"/>
 		<positron energy="1434.91" forbiddenness="1u" intensity="2.0000E-03" logFT="9.100" lvl="4"/>
-		<positron energy="1434.908164" forbiddenness="1u" intensity="0.002" logFT="9.1" lvl="4"/>
 		<gamma energy="216.04" id="246" intensity="1.2169E-03" iccTotal="0.037" iccK="0.0313686" mult="2" fl="52" tl="40">
 			<coincidentGamma id="0" intensity="0.125273"/>
 			<coincidentGamma id="3" intensity="0.000787631"/>
@@ -394661,6 +394668,7 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 218.00(I=0.0552,ensdf-conflict); G4-listed-not-in-SD[keV]: 216.34(rI=20.9); -->
 	</transition>
 	<transition branchRatio="1" child="Ho165" mode="b-" parent="Dy165">
+		<!-- data fix 2026-12-02: one beta record (1285.00 keV) was listed twice, the copy identical, so betas summed to 1.833 per decay; the copy was removed (1.003; ENSDF 1.001). -->
 		<gamma energy="29.71" id="0" intensity="4.5600E-05" iccTotal="14.61" iccK="0" mult="3" fl="7" tl="5">
 			<coincidentGamma id="22" intensity="0.789338"/>
 			<coincidentGamma id="1" intensity="0.0726216" a2="0.136486" a4="0"/>
@@ -394943,7 +394951,6 @@
 		<beta energy="1076.80" forbiddenness="1u" intensity="1.6000E-04" logFT="10.200"/>
 		<beta energy="1190.00" forbiddenness="1u" intensity="1.5000E-01" logFT="6.810"/>
 		<beta energy="1285.00" intensity="8.3000E-01" logFT="6.190"/>
-		<beta energy="1285" intensity="0.83" logFT="6.19"/>
 		<gamma energy="259.53" intensity="1.5580E-04" iccTotal="0.1812" iccK="0.152661" mult="3" fl="44" tl="27">
 			<coincidentGamma id="6" intensity="0.170924"/>
 			<coincidentGamma id="10" intensity="0.0666308"/>
@@ -431297,6 +431304,7 @@
 		<!-- cascade-feed: omitted(invalid-level-endpoint). -->
 	</transition>
 	<transition branchRatio="1" child="Er172" mode="b-" parent="Ho172">
+		<!-- data fix 2026-12-02: one beta record (4615.00 keV) was listed twice, the copy identical, so betas summed to 0.95 per decay; the copy was removed (0.8; ENSDF 0.8). -->
 		<gamma energy="77" id="0" intensity="0.0936" iccTotal="8.13" iccK="1.7951" mult="4" fl="1" tl="0"/>
 		<gamma energy="103.7" intensity="0.072" iccTotal="2.557" iccK="2.14481" mult="3" fl="15" tl="11"/>
 		<gamma energy="133.6" intensity="0.36" iccTotal="0.1507" iccK="0.125925" mult="2" fl="17" tl="11">
@@ -431354,7 +431362,6 @@
 		<beta energy="3473.3" intensity="0.44" logFT="5.7"/>
 		<beta energy="3908.60" intensity="2.1000E-01" logFT="6.200"/>
 		<beta energy="4615.00" intensity="1.5000E-01" logFT="6.700"/>
-		<beta energy="4615" intensity="0.15" logFT="6.7"/>
 		<xray energy="47.734" intensity="4.112E-05" assignment="Ka3"/>
 		<xray energy="48.221" intensity="0.08657" assignment="Ka2"/>
 		<xray energy="49.128" intensity="0.1537" assignment="Ka1"/>
@@ -432439,7 +432446,7 @@
 	</transition>
 	<transition branchRatio="0.53" child="Dy149" mode="a" parent="Er153">
 		<alpha energy="4674.00" intensity="1.0000E+00"/>
-		<alpha energy="4674" intensity="1"/>
+		<!-- data fix 2026-12-02: one alpha record (4674.00 keV) was listed twice, the copy identical, so alphas summed to 2 per decay; the copy was removed (1; ENSDF 1). -->
 		<levelFeed lvl="0" probability="1" q="4802.4"/>
 	</transition>
 	<transition branchRatio="0.9953" child="Ho154" mode="ec" parent="Er154">
@@ -435045,6 +435052,7 @@
 		<!-- cascade-feed: omitted(record-sum-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Tm171" mode="b-" parent="Er171">
+		<!-- data fix 2026-12-02: one beta record (1492.00 keV) was listed twice, the copy identical, so betas summed to 1.024 per decay; the copy was removed (1.001; ENSDF 0.997). -->
 		<gamma energy="5.03" id="52" intensity="6.4372E-04" iccTotal="1290" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="304" delta="0.021" fl="1" tl="0"/>
 		<gamma energy="12.38" id="1" intensity="0.000305" iccTotal="262" iccK="0" iccL1="165.715" iccL2="24.2507" iccL3="13.5873" mult="304" delta="0.021" fl="3" tl="2">
 			<coincidentGamma id="4" intensity="0.0314668" a2="-0.0714736" a4="-3.19859E-05"/>
@@ -435500,7 +435508,6 @@
 		<beta energy="1065" intensity="0.944" logFT="6.379"/>
 		<beta energy="1163.82" forbiddenness="1u" intensity="0.0002" logFT="10.83"/>
 		<beta energy="1492.00" forbiddenness="1u" intensity="2.3000E-02" logFT="9.360"/>
-		<beta energy="1492" forbiddenness="1u" intensity="0.023" logFT="9.36"/>
 		<gamma energy="362.91" id="53" intensity="1.9700E-04" iccTotal="0.0873" iccK="0.0734106" iccL1="0.00996966" iccL2="0.000758724" iccL3="0.000103189" mult="3" fl="25" tl="9">
 			<coincidentGamma id="52" intensity="0.000724299"/>
 			<coincidentGamma id="1" intensity="0.000333994"/>
@@ -435963,6 +435970,7 @@
 		<levelFeed lvl="7" probability="0.18" q="1127.1"/>
 	</transition>
 	<transition branchRatio="1" child="Tm175" mode="b-" parent="Er175">
+		<!-- data fix 2026-12-02: one beta record (3342.10 keV) was listed twice, the copy identical, so betas summed to 1.35 per decay; the copy was removed (1; ENSDF gives no B- feedings). -->
 		<gamma energy="2.6" intensity="0" iccTotal="1179" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="1" tl="0"/>
 		<gamma energy="76.5" intensity="0" fl="18" tl="17">
 			<coincidentGamma id="8" intensity="0.32"/>
@@ -435986,7 +435994,6 @@
 		<beta energy="2408.80" intensity="4.8000E-01" logFT="5.400"/>
 		<beta energy="3060.70" intensity="1.7000E-01" logFT="6.300"/>
 		<beta energy="3342.10" intensity="3.5000E-01" logFT="6.200"/>
-		<beta energy="3342.1" intensity="0.35" logFT="6.2"/>
 		<xray energy="49.274" intensity="9.2E-05" assignment="Ka3"/>
 		<xray energy="49.773" intensity="0.185" assignment="Ka2"/>
 		<xray energy="50.742" intensity="0.327" assignment="Ka1"/>
@@ -519580,6 +519587,7 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 188.70(I=0.00119,edge-collision) 189.40(I=0.00217,edge-collision) 193.60(I=0.0007,neartol) 203.30(I=0.0007,neartol) 205.80(I=0.0007,neartol) 228.90(I=0.00084,neartol) 276.50(I=0.00182,neartol) 282.10(I=0.00098,edge-collision) 283.10(I=0.00098,edge-collision) 358.40(I=0.0007,absent) 367.30(I=0.00084,absent) 370.60(I=0.00084,absent) 464.90(I=0.00105,absent) 486.40(I=0.00084,neartol) 533.00(I=0.00077,neartol) 550.40(I=0.0117,neartol) 642.80(I=0.00287,neartol) 666.10(I=0.00504,neartol) 670.90(I=0.00427,neartol) 710.60(I=0.00119,absent) 726.50(I=0.00077,neartol) 785.40(I=0.00098,absent) 798.20(I=0.0014,neartol) 807.30(I=0.00742,neartol) 823.90(I=0.00035,neartol) ...; 1 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 184.19(rI=18) 188.05(rI=100) 346.32(rI=47) 153.55(rI=5.4) 282.84(rI=100) 407.78(rI=26) 589.25(rI=100) 448.09(rI=100) 608.83(rI=100) 211.57(rI=29) 342.40(rI=100) 399.62(rI=29) 348.37(rI=31) 405.59(rI=100) 186.02(rI=67.6) 362.15(rI=100) 190.68(rI=51) 190.68(rI=100) 379.53(rI=49) 669.15(rI=100) 491.59(rI=36) 620.88(rI=66) 740.92(rI=100) 204.69(rI=6.2) 388.42(rI=100) ...; -->
 	</transition>
 	<transition branchRatio="1" child="Os186" mode="ec" parent="Ir186">
+		<!-- data fix 2026-12-02: one positron record (2374.92 keV) was listed twice, the copy with the energy written differently, so positrons summed to 0.06316 per decay; the copy was removed (0.05316; ENSDF 0.05208). -->
 		<gamma energy="70.88" intensity="0"/>
 		<gamma energy="87.19" intensity="0.0013158"/>
 		<gamma energy="102.12" intensity="0.0026316"/>
@@ -520449,7 +520457,6 @@
 		<positron energy="1533.39" intensity="0.0022" logFT="8.38" lvl="9"/>
 		<positron energy="1738.52" intensity="0.0043" logFT="8.33" lvl="7"/>
 		<positron energy="2374.92" intensity="1.0000E-02" logFT="8.600" lvl="2"/>
-		<positron energy="2374.915164" intensity="0.01" logFT="8.6" lvl="2"/>
 		<positron energy="918.00" intensity="2.7400E-02" logFT="7.740"/>
 		<xray energy="10.176" intensity="0.0072" assignment="Lb4" l1intensity="0.0416"/>
 		<xray energy="10.217" intensity="0.00194" assignment="Lb6" l1intensity="0.00111" l2intensity="0.000344" l3intensity="0.00268"/>
@@ -546378,6 +546385,7 @@
 		<xray energy="80.382" intensity="0.0001115" assignment="Kb4"/>
 	</transition>
 	<transition branchRatio="1" child="Hg200" mode="b-" parent="Au200">
+		<!-- data fix 2026-12-02: the 15 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.792 per decay; replaced by the 14 records of ENSDF 200AU B- DECAY (48.4 M) (23NDS 202310): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.002 per decay, as ENSDF). -->
 		<gamma energy="76.86" id="35" intensity="6.8040E-05" iccTotal="10" iccK="0" iccL1="6.898" iccL2="0.7083" iccL3="0.06603" mult="3" fl="17" tl="14">
 			<coincidentGamma id="16" intensity="0.0135863" a2="-0.0714286" a4="0"/>
 			<coincidentGamma id="18" intensity="0.0334758"/>
@@ -546526,21 +546534,20 @@
 			<coincidentGamma id="3" intensity="0.943931" a2="-0.216104" a4="-0.000685098"/>
 		</gamma>
 		<gamma energy="1718.60" id="51" intensity="0.0007371" iccTotal="0.00411" iccK="0.0034076" iccL1="0.000500187" iccL2="3.60406E-05" iccL3="4.00602E-06" mult="3" fl="17" tl="0"/>
-		<beta energy="178.74" intensity="8.3000E-04" logFT="6.100"/>
-		<beta energy="267.72" intensity="1.7000E-03" logFT="6.400"/>
-		<beta energy="357.14" intensity="2.2000E-03" logFT="6.670"/>
-		<beta energy="509.07" intensity="1.4000E-04" logFT="8.370"/>
-		<beta energy="521.7" intensity="1.8000E-03" logFT="7.290"/>
-		<beta energy="598.56" intensity="1.6000E-03" logFT="7.550"/>
-		<beta energy="609.11" intensity="3.8000E-02" logFT="6.200"/>
-		<beta energy="669.72" intensity="6.2000E-03" logFT="7.120"/>
-		<beta energy="646.57" intensity="1.0900E-01" logFT="5.830"/>
-		<beta energy="383.22" intensity="5.3000E-06" logFT="9.380"/>
-		<beta energy="985.9" intensity="1.3500E-03" logFT="8.370"/>
-		<beta energy="1210.66" intensity="0.0023" logFT="8.460"/>
-		<beta energy="1872.06" intensity="4.7000E-02" logFT="7.850"/>
-		<beta energy="2240.00" intensity="7.9000E-01" logFT="6.930"/>
-		<beta energy="2260" intensity="0.79" logFT="6.94"/>
+		<beta energy="201.74" intensity="0.00084" logFT="6.29"/>
+		<beta energy="290.71" intensity="0.0017" logFT="6.49"/>
+		<beta energy="380.13" intensity="0.0021" logFT="6.77"/>
+		<beta energy="406.21" intensity="5.3e-06" logFT="9.47"/>
+		<beta energy="532.07" intensity="0.00017" logFT="8.35"/>
+		<beta energy="544.69" intensity="0.0023" logFT="7.25"/>
+		<beta energy="621.55" intensity="0.0012" logFT="7.73"/>
+		<beta energy="632.10" intensity="0.038" logFT="6.25"/>
+		<beta energy="669.56" intensity="0.109" logFT="5.88"/>
+		<beta energy="692.72" intensity="0.0063" logFT="7.17"/>
+		<beta energy="1008.89" intensity="0.0007" logFT="8.7"/>
+		<beta energy="1233.65" intensity="0.0023" logFT="8.49"/>
+		<beta energy="1895.06" intensity="0.047" logFT="7.87"/>
+		<beta energy="2263.00" intensity="0.79" logFT="6.94"/>
 		<gamma energy="137.50" id="57" intensity="3.2130E-06" iccTotal="2.4" iccK="1.96632" iccL1="0.29952" iccL2="0.030576" iccL3="0.0026808" mult="3" fl="18" tl="10">
 			<coincidentGamma id="33" intensity="1.84906e-05"/>
 			<coincidentGamma id="34" intensity="1.19847e-05"/>
@@ -547398,6 +547405,7 @@
 		<levelFeed lvl="12" probability="0.004304697848" q="529.7"/>
 	</transition>
 	<transition branchRatio="1" child="Hg202" mode="b-" parent="Au202">
+		<!-- data fix 2026-12-02: the 8 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.912 per decay; replaced by the 9 records of ENSDF 202AU B- DECAY (24NDS 202406): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.007 per decay, as ENSDF). -->
 		<gamma energy="388.00" intensity="9.2000E-03" iccTotal="0.12" iccK="0.094572" iccL1="0.014016" iccL2="0.0040176" iccL3="0.0013884" mult="3" fl="6" tl="2">
 			<coincidentGamma id="1" intensity="0.849923"/>
 			<coincidentGamma id="2" intensity="0.834237" a2="-0.32747" a4="0"/>
@@ -547431,14 +547439,15 @@
 		<gamma energy="1746.4" intensity="6.5320E-04" fl="18" tl="0"/>
 		<gamma energy="1851.7" intensity="0.001" iccTotal="0.00209" iccK="0.00173073" iccL1="0.00024244" iccL2="2.64594E-05" iccL3="7.23976E-06" mult="4" fl="23" tl="0"/>
 		<gamma energy="1959" intensity="9.6600E-04" fl="26" tl="0"/>
-		<beta energy="1538.63" intensity="7.5000E-03" logFT="6.320"/>
-		<beta energy="1602.08" intensity="2.8500E-02" logFT="5.800"/>
-		<beta energy="1203.89" intensity="2.8300E-02" logFT="5.350"/>
-		<beta energy="1990.08" intensity="5.0000E-03" logFT="6.900"/>
-		<beta energy="1306.38" intensity="2.0100E-02" logFT="5.630"/>
-		<beta energy="1385.22" intensity="2.3000E-02" logFT="5.660"/>
-		<beta energy="2950.00" intensity="9.0000E-01" logFT="5.300"/>
-		<beta energy="3300" intensity="0.9" logFT="5.5"/>
+		<beta energy="1033.00" intensity="0.00096" logFT="6.6"/>
+		<beta energy="1140.30" intensity="0.00095" logFT="6.7"/>
+		<beta energy="1246.10" intensity="0.0261" logFT="5.4"/>
+		<beta energy="1348.38" intensity="0.0186" logFT="5.7"/>
+		<beta energy="1427.28" intensity="0.0213" logFT="5.7"/>
+		<beta energy="1580.64" intensity="0.0069" logFT="6.4"/>
+		<beta energy="1644.08" intensity="0.0268" logFT="5.9"/>
+		<beta energy="2032.06" intensity="0.005" logFT="7.0"/>
+		<beta energy="2992.00" intensity="0.9" logFT="5.4"/>
 		<gamma energy="654.90" intensity="3.0360E-02" iccTotal="0.01453" iccK="0.0111096" iccL1="0.00158232" iccL2="0.000759338" iccL3="0.000262993" mult="4" fl="28" tl="5"/>
 		<gamma energy="1853.00" intensity="9.2000E-04" fl="42" tl="1"/>
 		<xray energy="10.647" intensity="1.18E-05" assignment="Lh" l1intensity="0.000807" l2intensity="0.00621"/>
@@ -547470,6 +547479,7 @@
 		<levelFeed lvl="18" probability="0.02795291894" q="1246.05"/>
 	</transition>
 	<transition branchRatio="1" child="Hg203" mode="b-" parent="Au203">
+		<!-- data fix 2026-12-02: one beta record (2126.00 keV) was listed twice, the copy identical, so betas summed to 1.717 per decay; the copy was removed (0.997; ENSDF 0.995). -->
 		<gamma energy="7.3" intensity="0" iccTotal="411400" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="4" fl="1" tl="0"/>
 		<gamma energy="43.5" id="1" intensity="0.00893" iccTotal="16.3" iccK="0" iccL1="11.234" iccL2="1.15828" iccL3="0.113741" mult="3" fl="2" tl="1"/>
 		<gamma energy="50.8" id="2" intensity="0.008272" iccTotal="10.3" iccK="0" iccL1="7.10082" iccL2="0.730991" iccL3="0.0708125" mult="3" fl="2" tl="0"/>
@@ -547483,7 +547493,6 @@
 		<beta energy="1901.10" intensity="0.018" logFT="6.61"/>
 		<beta energy="2075.20" intensity="0.24" logFT="5.63"/>
 		<beta energy="2126.00" intensity="7.2000E-01" logFT="5.190"/>
-		<beta energy="2126" intensity="0.72" logFT="5.19"/>
 		<xray energy="10.647" intensity="0.00014" assignment="Lh" l1intensity="0.000807" l2intensity="0.00621"/>
 		<xray energy="11.481" intensity="0.00019" assignment="Lb6" l1intensity="0.00198" l2intensity="0.00041" l3intensity="0.00342"/>
 		<xray energy="11.561" intensity="0.003" assignment="Lb4" l1intensity="0.0356"/>
@@ -569798,10 +569807,9 @@
 		<levelFeed lvl="0" probability="1" q="7066"/>
 	</transition>
 	<transition branchRatio="1" child="Hg179" mode="a" parent="Pb183m">
-		<alpha energy="6704.00" hindrance="1.2" intensity="9.7600E-01"/>
-		<alpha energy="6868.00" hindrance="191" intensity="2.5000E-02"/>
-		<alpha energy="6786" hindrance="11" intensity="0.2"/>
-		<alpha energy="6873" hindrance="180" intensity="0.025"/>
+		<alpha energy="6704" hindrance="1.2" intensity="0.976"/>
+		<alpha energy="6868" hindrance="191" intensity="0.025"/>
+		<!-- data fix 2026-12-02: the 4 alpha records were an older evaluation than ENSDF's, one of them listed twice, and alphas summed to 1.226 per decay; replaced by the 2 records of ENSDF 183PB A DECAY (415 MS) (09NDS 200902): energies, intensities and hindrance factors (alphas now 1.001 per decay, as ENSDF; the 6786 keV, 20 % record is not in ENSDF). -->
 		<levelFeed lvl="0" probability="0.02497512488" q="7025"/>
 		<levelFeed lvl="4" probability="0.9750248751" q="6853.6"/>
 	</transition>
@@ -573651,6 +573659,7 @@
 		<levelFeed lvl="8" probability="0.04999524998" q="153.728"/>
 	</transition>
 	<transition branchRatio="1" child="Bi214" mode="b-" parent="Pb214">
+		<!-- data fix 2026-12-02: one beta record (1030 keV) was listed twice, the copy identical, so betas summed to 1.077 per decay; the copy was removed (1.014; ENSDF 1.001). -->
 		<gamma energy="9.5" intensity="0" iccTotal="470.8" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="2" tl="1">
 			<coincidentGamma id="1" intensity="0.072833211944646759" a2="-0.174567" a4="0"/>
 		</gamma>
@@ -573762,7 +573771,6 @@
 		<beta energy="670" intensity="0.489" logFT="5.04"/>
 		<beta energy="727.776" intensity="0.422" logFT="5.22"/>
 		<beta energy="1030" intensity="0.063" logFT="6.6"/>
-		<beta energy="1030" intensity="0.063" logFT="6.6"/>
 		<xray energy="10.731" intensity="0.0049" assignment="La2" l1intensity="0.0169" l2intensity="0.00319" l3intensity="0.0283"/>
 		<xray energy="10.839" intensity="0.044" assignment="La1" l1intensity="0.151" l2intensity="0.0285" l3intensity="0.252"/>
 		<xray energy="11.712" intensity="0.00059" assignment="Lh" l1intensity="0.000785" l2intensity="0.00714"/>
@@ -573842,10 +573850,10 @@
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="0.83" child="Tl185" mode="a" parent="Bi189m">
+		<!-- data fix 2026-12-02: one alpha record (7294.00 keV) was listed twice, the copy identical, so alphas summed to 1.88 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="286" intensity="0" iccTotal="0.318" iccK="0.244796" iccL1="0.0368244" iccL2="0.0133973" iccL3="0.00545052" mult="304" delta="0.91" fl="2" tl="0"/>
 		<alpha energy="7114.00" hindrance="2.6" intensity="1.2000E-01"/>
 		<alpha energy="7294.00" hindrance="1.4" intensity="8.8000E-01"/>
-		<alpha energy="7294" hindrance="1.4" intensity="0.88"/>
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition child="Pb190" mode="ec" parent="Bi190">
@@ -587795,6 +587803,7 @@
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.99979" child="Po214" mode="b-" parent="Bi214">
+		<!-- data fix 2026-12-02: 12 beta records (1381.713 - 3275 keV) were listed twice, the copies identical, so betas summed to 1.766 per decay; the copies were removed (0.9988; ENSDF 1). -->
 		<!-- data fix 2026-11-21: double counts removed, per ENSDF 214Bi B- decay (S. Zhu and E. A. McCutchan, NDS 175, 1 (2021), NR 0.4545). 230 keV: a second record at 8.0E-05 (an older evaluation value of the same line) removed. 280.95 and 965 keV were each listed at full intensity on both of their placements; ENSDF puts the intensity on one (the 2728.6 and 2508.1 keV levels), so the copies from the 3000.0 and 2694.6 keV levels are removed. 304.2 keV: the doublet total 8.4E-04 plus half again (4.2E-04) replaced by the 2021 values of its two lines, 304.43 keV at 3.409E-04 (1847.4 keV level) and 304.00 keV at 2.591E-04 (2508.1 keV level); their energies are left at 304.2. Other lines still predate the 2021 evaluation (the ensdf_audit "compare" command lists them for Bi214), among them the kept 230 keV record at 4.0E-05 (2021: 2.9E-05). -->
 		<gamma energy="36.8" intensity="0" fl="44" tl="43">
 			<coincidentGamma id="93" intensity="0.0010119855671726409"/>
@@ -589712,18 +589721,6 @@
 		<beta energy="1894.325" intensity="0.074315603" logFT="7.37"/>
 		<beta energy="2662.684" intensity="0.01700357" logFT="8.58"/>
 		<beta energy="3275" intensity="0.18203822" logFT="7.9"/>
-		<beta energy="1381.713" intensity="0.015903339" logFT="7.53"/>
-		<beta energy="1424.569" intensity="0.081817178" logFT="6.87"/>
-		<beta energy="1507.502" intensity="0.170235742" logFT="6.64"/>
-		<beta energy="1529.02" intensity="0.0011302373" logFT="8.84"/>
-		<beta energy="1542.389" intensity="0.17803738" logFT="6.65"/>
-		<beta energy="1559.07" forbiddenness="1u" intensity="0.001500315" logFT="9.59"/>
-		<beta energy="1610.72" intensity="0.007201512" logFT="8.12"/>
-		<beta energy="1728.625" intensity="0.029506195" logFT="7.62"/>
-		<beta energy="1856.511" intensity="0.008101701" logFT="8.3"/>
-		<beta energy="1894.325" intensity="0.074315603" logFT="7.37"/>
-		<beta energy="2662.684" intensity="0.01700357" logFT="8.58"/>
-		<beta energy="3275" intensity="0.18203822" logFT="7.9"/>
 		<xray energy="11.016" intensity="0.000382" assignment="La2" l1intensity="0.0174" l2intensity="0.00324" l3intensity="0.0291"/>
 		<xray energy="11.13" intensity="0.00341" assignment="La1" l1intensity="0.155" l2intensity="0.0289" l3intensity="0.26"/>
 		<xray energy="12.085" intensity="5.5E-05" assignment="Lh" l1intensity="0.000827" l2intensity="0.00752"/>
@@ -589981,6 +589978,7 @@
 		<levelFeed lvl="10" probability="1" q="1692.4"/>
 	</transition>
 	<transition branchRatio="1" child="Po218" mode="b-" parent="Bi218">
+		<!-- data fix 2026-12-02: the 8 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.92 per decay; replaced by the 9 records of ENSDF 218BI B- DECAY (33 S) (19NDS 201911): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.032: its two upper limits (0.192) scaled by 0.833 to fill to one). -->
 		<gamma energy="174.5" intensity="0.00142" iccTotal="1.2" iccK="0" iccL1="0" iccL2="0" iccL3="0" fl="6" tl="5">
 			<coincidentGamma id="6" intensity="0.954381"/>
 			<coincidentGamma id="2" intensity="0.841043"/>
@@ -590041,14 +590039,15 @@
 			<coincidentGamma id="9" intensity="0.970214"/>
 			<coincidentGamma id="4" intensity="0.941708"/>
 		</gamma>
-		<beta energy="2693.2" intensity="0.08" logFT="6.4"/>
-		<beta energy="2932.5" intensity="0.07" logFT="6.6"/>
-		<beta energy="2977.8" intensity="0.07" logFT="6.6"/>
-		<beta energy="3121.3" intensity="0.13" logFT="6.4"/>
-		<beta energy="3222.1" intensity="0.05" logFT="6.9"/>
-		<beta energy="3396.1" intensity="0.54" logFT="5.9"/>
-		<beta energy="3659.1" intensity="0.28" logFT="6.3"/>
-		<beta energy="4044.8" intensity="0.7" logFT="6.1"/>
+		<beta energy="2572.20" intensity="0.07" logFT="6.3"/>
+		<beta energy="2811.50" intensity="0.05" logFT="6.6"/>
+		<beta energy="2856.80" intensity="0.05" logFT="6.7"/>
+		<beta energy="2988.00" intensity="0.00166667"/>
+		<beta energy="3000.30" intensity="0.09" logFT="6.5"/>
+		<beta energy="3101.10" intensity="0.04" logFT="6.9"/>
+		<beta energy="3275.10" intensity="0.28" logFT="6.2"/>
+		<beta energy="3538.10" intensity="0.26" logFT="6.3"/>
+		<beta energy="3923.80" intensity="0.158333"/>
 		<xray energy="11.016" intensity="0.002858" assignment="La2" l1intensity="0.0174" l2intensity="0.00324" l3intensity="0.0291"/>
 		<xray energy="11.13" intensity="0.02557" assignment="La1" l1intensity="0.155" l2intensity="0.0289" l3intensity="0.26"/>
 		<xray energy="12.085" intensity="0.0004105" assignment="Lh" l1intensity="0.000827" l2intensity="0.00752"/>
@@ -590173,7 +590172,7 @@
 	<transition branchRatio="0.93" child="Pb190" mode="a" parent="Po194">
 		<alpha energy="6194.00" hindrance="1.27" intensity="2.4000E-03"/>
 		<alpha energy="6843.00" hindrance="1" intensity="9.9710E-01"/>
-		<alpha energy="6843" hindrance="1" intensity="0.9971"/>
+		<!-- data fix 2026-12-02: one alpha record (6843.00 keV) was listed twice, the copy identical, so alphas summed to 1.997 per decay; the copy was removed (0.9995; ENSDF 0.9995). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.75" child="Pb191m2" mode="a" parent="Po195">
@@ -590192,10 +590191,10 @@
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="0.94" child="Pb192" mode="a" parent="Po196">
+		<!-- data fix 2026-12-02: one alpha record (6520.30 keV) was listed twice, the copy identical, so alphas summed to 2 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="769" intensity="0" iccTotal="1E+22" iccK="8.537E+21" iccL1="1.406E+21" iccL2="5.769E+19" iccL3="0" mult="1" fl="1" tl="0"/>
 		<alpha energy="5769.00" hindrance="2.7" intensity="2.2000E-04"/>
 		<alpha energy="6520.30" hindrance="1" intensity="9.9978E-01"/>
-		<alpha energy="6520.3" hindrance="1" intensity="0.99978"/>
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Po196" mode="it" parent="Po196m">
@@ -591852,9 +591851,8 @@
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 158.40(I=0.00155,absent) 358.80(I=0.00185,absent) 381.80(I=0.00148,absent) 559.20(I=0.00074,absent) 679.90(I=0.00259,absent) 783.00(I=0.00222,absent) 959.90(I=0.00222,absent) 1026.80(I=0.00111,absent) 1060.50(I=0.00111,neartol) 1103.20(I=0.00148,absent) 1187.20(I=0.00111,absent) 1211.40(I=0.000518,absent) 1221.20(I=0.00111,absent) 1224.60(I=0.00074,absent) 1267.30(I=0.00222,absent) 1276.60(I=0.00111,absent) 1301.90(I=0.00222,absent) 1309.70(I=0.00111,absent) 1366.50(I=0.0155,absent) 1392.70(I=0.00555,absent) 1418.80(I=0.00074,absent) 1422.30(I=0.00074,absent) 1454.40(I=0.000518,absent) 1470.90(I=0.00148,absent) 1486.50(I=0.00148,absent) ...; 1 SD gammas below detectable threshold T=0.00037/decay: 2694.7; G4-listed-not-in-SD[keV]: 516.10(rI=100) 456.70(rI=100); -->
 	</transition>
 	<transition branchRatio="0.0004" child="Pb201" mode="a" parent="Po205">
-		<alpha energy="5220.00" hindrance="1.3" intensity="1.0000E+00"/>
-		<alpha energy="5134" hindrance="90" intensity="0.005"/>
-		<alpha energy="5220" hindrance="1.1" intensity="0.995"/>
+		<alpha energy="5222" hindrance="1.1" intensity="1"/>
+		<!-- data fix 2026-12-02: the 3 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 2 per decay; replaced by the one record of ENSDF 205PO A DECAY (23NDS 202212): energies, intensities and hindrance factors (alphas now 1 per decay, as ENSDF). -->
 		<levelFeed lvl="0" probability="1" q="5325"/>
 	</transition>
 	<transition branchRatio="1" child="Po205m" mode="it" parent="Po205m2">
@@ -593655,11 +593653,11 @@
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.97" child="Bi194" mode="a" parent="At198">
+		<!-- data fix 2026-12-02: one alpha record (6753.00 keV) was listed twice, the copy with the energy 1 keV off (another Q or an older value), so alphas summed to 2.003 per decay; the copy was removed (1.003; ENSDF 1.002). -->
 		<gamma energy="181" intensity="0" iccTotal="1.88" iccK="1.5307" iccL1="0.239324" iccL2="0.0255116" iccL3="0.00186552" mult="3" fl="12" tl="7"/>
 		<gamma energy="218" intensity="0" iccTotal="0.7" iccK="0.50596" iccL1="0.07812" iccL2="0.04599" iccL3="0.022323" mult="304" delta="1" fl="7" tl="0"/>
 		<alpha energy="6360" hindrance="23" intensity="0.0034"/>
 		<alpha energy="6753.00" hindrance="2.5" intensity="1.0000E+00"/>
-		<alpha energy="6754" hindrance="2.5" intensity="1"/>
 		<!-- cascade-match: G4-listed-not-in-SD[keV]: 399.70(rI=44); -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
@@ -600044,6 +600042,7 @@
 		<!-- cascade-match: 1 SD gammas below detectable threshold T=0.000995/decay: 2266.8; G4-listed-not-in-SD[keV]: 1108.74(rI=11.2) 1292.20(rI=100) 578.13(rI=19.7) 690.47(rI=35) 1459.52(rI=55) 661.25(rI=9) 688.30(rI=53) 692.54(rI=15) 201.59(rI=29) 729.10(rI=8) 183.31(rI=19.8) 1625.82(rI=14.9) 1122.09(rI=86) 1312.83(rI=19) 1373.59(rI=25) 1409.47(rI=18) 1307.73(rI=59); -->
 	</transition>
 	<transition branchRatio="0.00175" child="Bi206" mode="a" parent="At210">
+		<!-- data fix 2026-12-02: one alpha record (5524.00 keV) was listed twice, the copy with the energy 0.3 keV off (another Q or an older value) and another hindrance value, so alphas summed to 1.305 per decay; the copy was removed (1; ENSDF 1). -->
 		<!-- xray-basis: Bi L x-rays per parent decay 0.00028458 (the 2019 per-parent copy; each list is it divided by 0.00175, the summed branchRatio of the transitions into Bi carrying it; xray_plan.py: nearer the agreed reference (iaea~endf 0.0002942) than the list as it was) -->
 		<!-- xray-basis: Bi K x-rays per parent decay 0.000421267 (the 2019 per-parent copy; each list is it divided by 0.00175, the summed branchRatio of the transitions into Bi carrying it; xray_plan.py: nearer the agreed reference (iaea~endf 0.0004142) than the list as it was) -->
 		<gamma energy="10.84" intensity="0" iccTotal="319" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="304" delta="0.003" fl="2" tl="1"/>
@@ -600062,7 +600061,6 @@
 		<alpha energy="5456.00" hindrance="1140" intensity="4.0000E-03"/>
 		<alpha energy="5465.50" hindrance="72" intensity="7.2000E-02"/>
 		<alpha energy="5524.00" hindrance="34" intensity="3.0500E-01"/>
-		<alpha energy="5524.3" hindrance="35" intensity="0.305"/>
 		<xray energy="10.731" intensity="0.007371" assignment="La2" l1intensity="0.0169" l2intensity="0.00319" l3intensity="0.0283"/>
 		<xray energy="10.839" intensity="0.06571" assignment="La1" l1intensity="0.151" l2intensity="0.0285" l3intensity="0.252"/>
 		<xray energy="11.712" intensity="0.0008343" assignment="Lh" l1intensity="0.000785" l2intensity="0.00714"/>
@@ -600155,17 +600153,15 @@
 		<levelFeed lvl="5" probability="9.598723898E-07" q="4989.97"/>
 	</transition>
 	<transition branchRatio="1" child="Bi208" mode="a" parent="At212">
-		<alpha energy="6621.80" hindrance="30.6" intensity="1.3500E-03"/>
-		<alpha energy="6758.10" hindrance="203" intensity="7.0000E-04"/>
-		<alpha energy="6798.00" hindrance="409" intensity="4.8000E-04"/>
-		<alpha energy="7049.10" hindrance="384" intensity="4.0000E-03"/>
-		<alpha energy="7079.80" hindrance="334" intensity="5.9000E-03"/>
-		<alpha energy="7168.20" hindrance="2660" intensity="1.5000E-03"/>
-		<alpha energy="7607.90" hindrance="686" intensity="1.5400E-01"/>
-		<alpha energy="7669.30" hindrance="197" intensity="8.3200E-01"/>
-		<alpha energy="7170" hindrance="2200" intensity="0.002"/>
-		<alpha energy="7616" hindrance="720" intensity="0.16"/>
-		<alpha energy="7679" hindrance="220" intensity="0.82"/>
+		<alpha energy="6621.8" hindrance="30.6" intensity="0.00135"/>
+		<alpha energy="6758.1" hindrance="203" intensity="0.0007"/>
+		<alpha energy="6798" hindrance="409" intensity="0.00048"/>
+		<alpha energy="7049.1" hindrance="384" intensity="0.004"/>
+		<alpha energy="7079.8" hindrance="334" intensity="0.0059"/>
+		<alpha energy="7168.2" hindrance="2.66E3" intensity="0.0015"/>
+		<alpha energy="7607.9" hindrance="686" intensity="0.154"/>
+		<alpha energy="7669.3" hindrance="197" intensity="0.832"/>
+		<!-- data fix 2026-12-02: the 11 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 1.982 per decay; replaced by the 8 records of ENSDF 212AT A DECAY (0.314 S) (07NDS 200707): energies, intensities and hindrance factors (alphas now 0.9999 per decay, as ENSDF). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Bi208" mode="a" parent="At212m">
@@ -600206,7 +600202,7 @@
 		<alpha energy="8782.00" hindrance="1.65" intensity="1.0000E+00"/>
 		<alpha energy="8616" intensity="0"/>
 		<alpha energy="8620" hindrance="104" intensity="0.0064"/>
-		<alpha energy="8782" hindrance="1.65" intensity="0.9918"/>
+		<!-- data fix 2026-12-02: one alpha record (8782 keV) was the 8782.00 keV record again, per decay of the parent (x branch 0.9918) rather than of the branch, so alphas summed to 1.998 per decay; the copy was removed (1.006; ENSDF 1). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Bi211" mode="a" parent="At215">
@@ -600216,6 +600212,7 @@
 		<levelFeed lvl="1" probability="0.0005" q="7773.134"/>
 	</transition>
 	<transition branchRatio="1" child="Bi212" mode="a" parent="At216">
+		<!-- data fix 2026-12-02: one alpha record (7802.00 keV) was listed twice, the copy identical, so alphas summed to 1.979 per decay; the copy was removed (1.004; ENSDF 1.013). -->
 		<gamma energy="37.6" intensity="3E-05" iccTotal="33.5" iccK="0" iccL1="22.9274" iccL2="2.44182" iccL3="0.211553" mult="3" fl="6" tl="3">
 			<coincidentGamma id="3" intensity="0.128205"/>
 			<coincidentGamma id="1" intensity="0.0990099" a2="0.05" a4="0"/>
@@ -600246,7 +600243,6 @@
 		<alpha energy="7610.00" hindrance="305" intensity="2.0000E-03"/>
 		<alpha energy="7689.00" hindrance="76" intensity="1.4000E-02"/>
 		<alpha energy="7802.00" hindrance="2.4" intensity="9.7500E-01"/>
-		<alpha energy="7802" hindrance="2.4" intensity="0.975"/>
 		<xray energy="10.731" intensity="0.0003006" assignment="La2" l1intensity="0.0169" l2intensity="0.00319" l3intensity="0.0283"/>
 		<xray energy="10.839" intensity="0.002665" assignment="La1" l1intensity="0.151" l2intensity="0.0285" l3intensity="0.252"/>
 		<xray energy="11.712" intensity="2.572E-05" assignment="Lh" l1intensity="0.000785" l2intensity="0.00714"/>
@@ -600272,9 +600268,9 @@
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Bi212m" mode="a" parent="At216m">
+		<!-- data fix 2026-12-02: one alpha record (7960.00 keV) was listed twice, the copy identical, so alphas summed to 2 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="103.4" intensity="0.0023"/>
 		<alpha energy="7960.00" hindrance="2.2" intensity="1.0000E+00"/>
-		<alpha energy="7960" hindrance="2.2" intensity="1"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 103.40(I=0.0023,absent); -->
 		<!-- cascade-feed: omitted(missing-or-duplicate-mode-summary). -->
 	</transition>
@@ -603289,6 +603285,7 @@
 		<levelFeed lvl="1" probability="0.00114" q="5854.98"/>
 	</transition>
 	<transition branchRatio="0.78" child="Fr221" mode="b-" parent="Rn221">
+		<!-- data fix 2026-12-02: the 17 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.114 per decay; replaced by the 17 records of ENSDF 221RN B- DECAY (07NDS 200705): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.011 per decay, as ENSDF). -->
 		<!-- xray-basis: Fr L x-rays per parent decay 0.23708 (the 2019 per-parent copy; each list is it divided by 0.78, the summed branchRatio of the transitions into Fr carrying it; xray_plan.py: nearer the agreed reference (iaea~endf 0.236) than the list as it was) -->
 		<gamma energy="10.7" intensity="0" iccTotal="504" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="2" tl="1"/>
 		<gamma energy="26" intensity="0" iccTotal="5940" iccK="0" iccL1="61.1226" iccL2="2109.89" iccL3="2215.62" mult="4" fl="1" tl="0"/>
@@ -603528,23 +603525,23 @@
 		<gamma energy="354.8" intensity="0.00031878" iccTotal="0.0235" iccK="0" iccL1="0" iccL2="0" iccL3="0" fl="18" tl="3">
 			<coincidentGamma id="3" intensity="0.00116279"/>
 		</gamma>
-		<beta energy="756.6" intensity="2.9487E-02" logFT="6.6"/>
-		<beta energy="855.24" intensity="3.4872E-01" logFT="5.7"/>
-		<beta energy="870.72" intensity="7.5641E-02" logFT="6.4"/>
-		<beta energy="896.47" intensity="7.8205E-02" logFT="6.400"/>
-		<beta energy="915.37" intensity="2.3846E-02" logFT="7.000"/>
-		<beta energy="954.21" intensity="2.6923E-02" logFT="7"/>
-		<beta energy="999.92" intensity="4.6154E-02" logFT="6.800"/>
-		<beta energy="1004.10" intensity="5.1282E-03" logFT="7.900"/>
-		<beta energy="1041.61" intensity="1.0385E-01" logFT="6.500"/>
-		<beta energy="1049.07" intensity="1.1282E-01" logFT="6.5"/>
-		<beta energy="1050.12" intensity="2.9487E-02" logFT="7.100"/>
-		<beta energy="1050.37" intensity="1.1538E-02" logFT="7.500"/>
-		<beta energy="1111.47" intensity="1.6667E-02" logFT="7.400"/>
-		<beta energy="1150.00" intensity="1.0256E-01" logFT="6.700"/>
-		<beta energy="1113.35" intensity="0"/>
-		<beta energy="1124" intensity="0"/>
-		<beta energy="1150" intensity="0.102564" logFT="6.7"/>
+		<beta energy="756.60" intensity="0.0294871" logFT="6.6"/>
+		<beta energy="855.24" intensity="0.348718" logFT="5.7"/>
+		<beta energy="870.72" intensity="0.0756409" logFT="6.4"/>
+		<beta energy="896.47" intensity="0.078205" logFT="6.4"/>
+		<beta energy="915.37" intensity="0.0238461" logFT="7.0"/>
+		<beta energy="925.33" intensity="0"/>
+		<beta energy="954.21" intensity="0.026923" logFT="7.0"/>
+		<beta energy="999.92" intensity="0.0461538" logFT="6.8"/>
+		<beta energy="1004.10" intensity="0.0051282" logFT="7.9"/>
+		<beta energy="1041.61" intensity="0.103846" logFT="6.5"/>
+		<beta energy="1049.07" intensity="0.11282" logFT="6.5"/>
+		<beta energy="1050.12" intensity="0.0294871" logFT="7.1"/>
+		<beta energy="1050.37" intensity="0.0115385" logFT="7.5"/>
+		<beta energy="1111.47" intensity="0.0166666"/>
+		<beta energy="1113.32" intensity="0"/>
+		<beta energy="1123.98" intensity="0"/>
+		<beta energy="1150.00" intensity="0.102564" logFT="6.7"/>
 		<gamma energy="46.20" id="52" intensity="4.2966E-04" iccTotal="0.841" iccK="0" iccL1="0.214539" iccL2="0.197383" iccL3="0.224547" mult="2" fl="8" tl="4">
 			<coincidentGamma id="6" intensity="0.0525782" a2="-0.2" a4="0"/>
 			<coincidentGamma id="10" intensity="0.00116423" a2="-0.25" a4="0"/>
@@ -616468,6 +616465,7 @@
 		<levelFeed lvl="59" probability="0.002631300184" q="1583.3"/>
 	</transition>
 	<transition branchRatio="1" child="Ra227" mode="b-" parent="Fr227">
+		<!-- data fix 2026-12-02: one beta record (2386.97 keV) was listed twice, the copy with the energy written differently, so betas summed to 1.208 per decay; the copy was removed (1.008; ENSDF 0.9818). -->
 		<gamma energy="11.9" id="0" intensity="3.95E-07" iccTotal="404.8" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="6" tl="5">
 			<coincidentGamma id="7" intensity="0.46733372287870822" a2="-0.04" a4="0"/>
 		</gamma>
@@ -617360,7 +617358,6 @@
 		<beta energy="2315.95" intensity="3.0000E-02" logFT="7.200"/>
 		<beta energy="2356.29" intensity="8.0000E-02" logFT="6.880"/>
 		<beta energy="2386.97" intensity="2.0000E-01" logFT="6.500"/>
-		<beta energy="2386.965" intensity="0.2" logFT="6.5"/>
 		<gamma energy="64.27" id="97" intensity="1.4457E-01" iccTotal="0.358" iccK="0" iccL1="0.109655" iccL2="0.0791538" iccL3="0.0820536" mult="2" fl="5" tl="2"/>
 		<gamma energy="76.10" id="98" intensity="1.5010E-03" iccTotal="0.228" iccK="0" iccL1="0.0765168" iccL2="0.048222" iccL3="0.04788" mult="2" fl="6" tl="2"/>
 		<gamma energy="88.30" intensity="1.1060E-02" iccTotal="0.1536" iccK="0" iccL1="0.0554342" iccL2="0.0311501" iccL3="0.0297677" mult="2" fl="5" tl="1"/>
@@ -617622,6 +617619,7 @@
 		<levelFeed lvl="60" probability="0.00478689191" q="1030.16"/>
 	</transition>
 	<transition branchRatio="1" child="Ra228" mode="b-" parent="Fr228">
+		<!-- data fix 2026-12-02: the 33 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.114 per decay; replaced by the 33 records of ENSDF 228FR B- DECAY (14NDS 201403): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 0.9893 per decay, as ENSDF). -->
 		<gamma energy="63.83" id="0" intensity="0.009345" iccTotal="80.3" iccK="0" iccL1="0.966812" iccL2="31.4776" iccL3="26.5713" mult="4" fl="1" tl="0"/>
 		<gamma energy="140.86" id="1" intensity="0.0534" iccTotal="2.26" iccK="0.282952" iccL1="0.0699244" iccL2="0.848178" iccL3="0.53449" mult="4" fl="2" tl="1">
 			<coincidentGamma id="0" intensity="0.0120627" a2="0.102041" a4="0.00907029"/>
@@ -618232,39 +618230,39 @@
 		<gamma energy="2414.2" intensity="0.0057672"/>
 		<gamma energy="2442.9" intensity="0.0019224"/>
 		<gamma energy="2454.3" intensity="0.0020826"/>
-		<beta energy="2171.8" intensity="0.0089" logFT="7.1"/>
-		<beta energy="2178.7" intensity="0.022" logFT="6.71"/>
-		<beta energy="2201.7" intensity="0.0122" logFT="6.99"/>
-		<beta energy="2229.2" intensity="0.054" logFT="6.36"/>
-		<beta energy="2232.07" intensity="0.0105" logFT="7.08"/>
-		<beta energy="2299" intensity="0.018" logFT="6.89"/>
-		<beta energy="2365.39" intensity="0.016" logFT="6.99"/>
-		<beta energy="2428.18" intensity="0.022" logFT="6.89"/>
-		<beta energy="2760.2" intensity="0.014" logFT="7.31"/>
-		<beta energy="2821.13" intensity="0.014" logFT="7.34"/>
-		<beta energy="2832.86" intensity="0.0055" logFT="7.75"/>
-		<beta energy="2844.66" intensity="0.0032" logFT="8"/>
-		<beta energy="2868.25" intensity="0.0067" logFT="7.69"/>
-		<beta energy="2990.5" forbiddenness="1u" intensity="0.0049" logFT="9.26"/>
-		<beta energy="3101.5" intensity="0.016" logFT="7.44"/>
-		<beta energy="3120.03" intensity="0.0012" logFT="8.58"/>
-		<beta energy="3157.74" intensity="0.0062" logFT="7.89"/>
-		<beta energy="3182.41" intensity="0.0111" logFT="7.65"/>
-		<beta energy="3230.9" intensity="0.0064" logFT="7.91"/>
-		<beta energy="3252.72" intensity="0.021" logFT="7.41"/>
-		<beta energy="3269.77" intensity="0.036" logFT="7.18"/>
-		<beta energy="3287.22" intensity="0.013" logFT="7.63"/>
-		<beta energy="3297.99" intensity="0.0021" logFT="8.43"/>
-		<beta energy="3326.76" intensity="0.027" logFT="7.34"/>
-		<beta energy="3441.15" intensity="0.017" logFT="7.6"/>
-		<beta energy="3459.7" forbiddenness="1u" intensity="0.0019" logFT="10.04"/>
-		<beta energy="3493.85" intensity="0.03" logFT="7.37"/>
-		<beta energy="3569.29" intensity="0.019" logFT="7.61"/>
-		<beta energy="3802.51" intensity="0.074" logFT="7.13"/>
-		<beta energy="3865.82" intensity="0.08" logFT="7.12"/>
-		<beta energy="4135.32" forbiddenness="1u" intensity="0.08" logFT="8.88"/>
-		<beta energy="4276.18" intensity="0.22" logFT="6.86"/>
-		<beta energy="4340" forbiddenness="1u" intensity="0.24" logFT="8.5"/>
+		<beta energy="2258.80" intensity="0.0089" logFT="7.17"/>
+		<beta energy="2265.70" intensity="0.0229" logFT="6.76"/>
+		<beta energy="2288.70" intensity="0.0122" logFT="7.05"/>
+		<beta energy="2316.20" intensity="0.054" logFT="6.43"/>
+		<beta energy="2319.07" intensity="0.0105" logFT="7.14"/>
+		<beta energy="2385.90" intensity="0.0189" logFT="6.93"/>
+		<beta energy="2452.39" intensity="0.0179" logFT="7.00"/>
+		<beta energy="2515.18" intensity="0.0234" logFT="6.93"/>
+		<beta energy="2847.20" intensity="0.0138" logFT="7.36"/>
+		<beta energy="2908.13" intensity="0.0138" logFT="7.40"/>
+		<beta energy="2919.86" intensity="0.0055" logFT="7.81"/>
+		<beta energy="2931.66" intensity="0.0032" logFT="8.05"/>
+		<beta energy="2955.25" intensity="0.0067" logFT="7.74"/>
+		<beta energy="3077.50" forbiddenness="1u" intensity="0.0049" logFT="9.33"/>
+		<beta energy="3188.50" intensity="0.0164" logFT="7.48"/>
+		<beta energy="3207.03" intensity="0.0012" logFT="8.63"/>
+		<beta energy="3244.74" intensity="0.0062" logFT="7.93"/>
+		<beta energy="3269.41" intensity="0.0111" logFT="7.69"/>
+		<beta energy="3317.90" intensity="0.0064" logFT="7.96"/>
+		<beta energy="3339.72" intensity="0.0213" logFT="7.45"/>
+		<beta energy="3356.77" intensity="0.036" logFT="7.23"/>
+		<beta energy="3374.22" intensity="0.013" logFT="7.68"/>
+		<beta energy="3384.99" intensity="0.0021" logFT="8.48"/>
+		<beta energy="3413.76" intensity="0.028" logFT="7.37"/>
+		<beta energy="3528.15" intensity="0.017" logFT="7.64"/>
+		<beta energy="3546.70" forbiddenness="1u" intensity="0.0019" logFT="10.11"/>
+		<beta energy="3580.86" intensity="0.03" logFT="7.42"/>
+		<beta energy="3656.29" intensity="0.0185" logFT="7.66"/>
+		<beta energy="3889.51" intensity="0.074" logFT="7.17"/>
+		<beta energy="3952.82" intensity="0.0716" logFT="7.209"/>
+		<beta energy="4222.32" forbiddenness="1u" intensity="0.078" logFT="8.94"/>
+		<beta energy="4363.18" intensity="0.22" logFT="6.89"/>
+		<beta energy="4427.00" forbiddenness="1u" intensity="0.12" logFT="8.9"/>
 		<xray energy="10.622" intensity="0.0068" assignment="Ll" l1intensity="0.0108" l2intensity="0.00196" l3intensity="0.0182"/>
 		<xray energy="12.196" intensity="0.0122" assignment="La2" l1intensity="0.0194" l2intensity="0.00351" l3intensity="0.0325"/>
 		<xray energy="12.339" intensity="0.109" assignment="La1" l1intensity="0.173" l2intensity="0.0313" l3intensity="0.29"/>
@@ -619589,6 +619587,7 @@
 		<levelFeed lvl="1" probability="0.01" q="7132.6"/>
 	</transition>
 	<transition branchRatio="1" child="Rn217" mode="a" parent="Ra221">
+		<!-- data fix 2026-12-02: two alpha records (6667.00, 6754.00 keV) were listed twice, the copies identical, so alphas summed to 1.377 per decay; the copies were removed (1.042; ENSDF 1.012). -->
 		<gamma energy="4.12" intensity="0" iccTotal="3.428E+06" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="4" fl="2" tl="1">
 			<coincidentGamma id="5" intensity="0.125" a2="-0.118182" a4="0"/>
 		</gamma>
@@ -619676,8 +619675,6 @@
 		<alpha energy="6662.00" hindrance="9.4" intensity="2.3000E-01"/>
 		<alpha energy="6667.00" hindrance="150" intensity="1.5000E-02"/>
 		<alpha energy="6754.00" hindrance="15.4" intensity="3.2000E-01"/>
-		<alpha energy="6667" hindrance="150" intensity="0.015"/>
-		<alpha energy="6754" hindrance="15.4" intensity="0.32"/>
 		<xray energy="10.137" intensity="0.01357" assignment="Ll" l1intensity="0.00984" l2intensity="0.00182" l3intensity="0.0165"/>
 		<xray energy="11.598" intensity="0.02436" assignment="La2" l1intensity="0.0184" l2intensity="0.00339" l3intensity="0.0308"/>
 		<xray energy="12.855" intensity="0.006613" assignment="Lh" l1intensity="0.000817" l2intensity="0.00817"/>
@@ -621093,6 +621090,7 @@
 	</transition>
 	<transition branchRatio="0.15" child="Ra214" mode="ec" parent="Ac214"/>
 	<transition branchRatio="0.93" child="Fr210" mode="a" parent="Ac214">
+		<!-- data fix 2026-12-02: two alpha records (7082.00, 7214.00 keV) were listed twice, the copies identical, so alphas summed to 1.96 per decay; the copies were removed (1; ENSDF 0.9841). -->
 		<gamma energy="62.3" intensity="0" fl="2" tl="0"/>
 		<gamma energy="76.5" intensity="0" fl="3" tl="2"/>
 		<gamma energy="138.6" intensity="0" iccTotal="5.62" iccK="4.52522" iccL1="0.74184" iccL2="0.0843" iccL3="0.00515073" mult="3" fl="3" tl="0"/>
@@ -621102,8 +621100,6 @@
 		<alpha energy="7002.00" hindrance="16" intensity="4.0000E-02"/>
 		<alpha energy="7082.00" hindrance="2.8" intensity="4.4000E-01"/>
 		<alpha energy="7214.00" hindrance="7.4" intensity="5.2000E-01"/>
-		<alpha energy="7082" hindrance="2.8" intensity="0.44"/>
-		<alpha energy="7214" hindrance="7.4" intensity="0.52"/>
 		<!-- cascade-match: 2 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 146.38(rI=59); -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
@@ -621147,6 +621143,7 @@
 		<levelFeed lvl="17" probability="0.0001099498711" q="7865.78"/>
 	</transition>
 	<transition branchRatio="1" child="Fr212" mode="a" parent="Ac216m">
+		<!-- data fix 2026-12-02: one alpha record (9108.00 keV) was listed twice, the copy identical, so alphas summed to 1.462 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="82.4" intensity="0" iccTotal="4.909" iccK="0" iccL1="3.3283" iccL2="0.374017" iccL3="0.0244419" mult="3" fl="1" tl="0"/>
 		<gamma energy="537" intensity="0" iccTotal="0.078" iccK="0.0609414" iccL1="0.00975" iccL2="0.00257244" iccL3="0.000576498" mult="304" delta="1.1" fl="45" tl="44"/>
 		<gamma energy="770.9" intensity="0" iccTotal="0.05181" iccK="0.0420283" iccL1="0.00668867" iccL2="0.000710315" iccL3="3.78368E-05" mult="3" fl="9" tl="1"/>
@@ -621158,7 +621155,6 @@
 		<alpha energy="8273" hindrance="40.6" intensity="0.025"/>
 		<alpha energy="9030.00" hindrance="186" intensity="4.9600E-01"/>
 		<alpha energy="9108.00" hindrance="314" intensity="4.6200E-01"/>
-		<alpha energy="9108" hindrance="314" intensity="0.462"/>
 		<!-- cascade-match: 1 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 694.82(rI=100) 854.79(rI=5) 210.20(rI=100); -->
 		<levelFeed lvl="0" probability="1" q="9337"/>
 	</transition>
@@ -622270,6 +622266,7 @@
 		<levelFeed lvl="34" probability="0.0006021672107" q="5747"/>
 	</transition>
 	<transition branchRatio="1" child="Fr221" mode="a" parent="Ac225">
+		<!-- data fix 2026-12-02: 13 alpha records (5580.00 - 5830.00 keV) were listed twice, the copies with another hindrance value, so alphas summed to 1.988 per decay; the copies were removed (0.998; ENSDF 0.998). -->
 		<gamma energy="10.64" id="78" intensity="8.5000E-02" iccTotal="504" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="2" tl="1">
 			<coincidentGamma id="1" intensity="0.000168322" a2="0" a4="0"/>
 		</gamma>
@@ -622863,19 +622860,6 @@
 		<alpha energy="5805.00" hindrance="1404" intensity="3.0000E-03"/>
 		<alpha energy="5829.90" hindrance="4661" intensity="2.3000E-04"/>
 		<alpha energy="5830.00" hindrance="11.1" intensity="5.0700E-01"/>
-		<alpha energy="5580" hindrance="20" intensity="0.012"/>
-		<alpha energy="5598" hindrance="767" intensity="0.0004"/>
-		<alpha energy="5609" hindrance="31" intensity="0.011"/>
-		<alpha energy="5637" hindrance="11" intensity="0.044"/>
-		<alpha energy="5682" hindrance="64" intensity="0.013"/>
-		<alpha energy="5724" hindrance="43" intensity="0.031"/>
-		<alpha energy="5731" hindrance="170" intensity="0.0087"/>
-		<alpha energy="5732" hindrance="112" intensity="0.0132"/>
-		<alpha energy="5732" hindrance="18" intensity="0.08"/>
-		<alpha energy="5790.6" hindrance="34" intensity="0.086"/>
-		<alpha energy="5792.5" hindrance="16.7" intensity="0.181"/>
-		<alpha energy="5805" hindrance="1140" intensity="0.003"/>
-		<alpha energy="5830" hindrance="9" intensity="0.507"/>
 		<gamma energy="78.80" id="83" intensity="1.0700E-04" iccTotal="5.63" iccK="0" iccL1="3.81714" iccL2="0.428556" iccL3="0.0281725" mult="3" fl="11" tl="8">
 			<coincidentGamma id="78" intensity="9.13126e-05"/>
 			<coincidentGamma id="1" intensity="0.000163995"/>
@@ -628336,6 +628320,7 @@
 		<levelFeed lvl="44" probability="0.06167024668" q="1353.383"/>
 	</transition>
 	<transition branchRatio="1" child="Th232" mode="b-" parent="Ac232">
+		<!-- data fix 2026-12-02: the 17 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.156 per decay; replaced by the 17 records of ENSDF 232AC B- DECAY (06NDS 200610): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.006 per decay, as ENSDF). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="49.369" intensity="0" iccTotal="332" iccK="0" iccL1="4.08028" iccL2="127.09" iccL3="111.884" mult="4" fl="1" tl="0"/>
 		<gamma energy="112.7" id="1" intensity="0.00918" iccTotal="6.82" iccK="0.233994" iccL1="0.155019" iccL2="2.79279" iccL3="1.868" mult="4" fl="2" tl="1"/>
@@ -628372,22 +628357,22 @@
 		<gamma energy="1978" intensity="0.03825"/>
 		<gamma energy="2008" intensity="0.03672"/>
 		<beta energy="1692.00" intensity="0.09" logFT="6.32"/>
-		<beta energy="1820.00" intensity="0.06" logFT="6.610"/>
-		<beta energy="1722.00" intensity="6.0000E-02" logFT="6.530"/>
-		<beta energy="1752.00" intensity="1.4000E-01" logFT="6.190"/>
-		<beta energy="2058.20" intensity="0.06" logFT="6.8"/>
+		<beta energy="1722.00" intensity="0.06" logFT="6.53"/>
+		<beta energy="1752.00" intensity="0.14" logFT="6.19"/>
+		<beta energy="1820.00" intensity="0.06" logFT="6.61"/>
+		<beta energy="2058.20" intensity="0.06" logFT="6.80"/>
 		<beta energy="2263.00" intensity="0.049" logFT="7.04"/>
 		<beta energy="2577.20" intensity="0.052" logFT="7.22"/>
 		<beta energy="2594.30" forbiddenness="1u" intensity="0.011" logFT="9.18"/>
 		<beta energy="2621.30" intensity="0.012" logFT="7.9"/>
 		<beta energy="2622.50" intensity="0.021" logFT="7.64"/>
 		<beta energy="2627.10" intensity="0.02" logFT="7.67"/>
-		<beta energy="2985.70" intensity="1.8200E-01" logFT="6.920"/>
-		<beta energy="2914.80" forbiddenness="1u" intensity="3.9000E-02" logFT="7.550"/>
-		<beta energy="2925.70" forbiddenness="1u" intensity="5.3000E-02" logFT="8.790"/>
-		<beta energy="2925.90" intensity="7.0000E-03" logFT="8.300"/>
-		<beta energy="3700.00" intensity="1.5000E-01" logFT="7.350"/>
-		<beta energy="3800" intensity="0.15" logFT="7.35"/>
+		<beta energy="2914.80" intensity="0.039" logFT="7.55"/>
+		<beta energy="2925.70" forbiddenness="1u" intensity="0.053" logFT="8.79"/>
+		<beta energy="2925.90" intensity="0.007" logFT="8.30"/>
+		<beta energy="2985.70" intensity="0.182" logFT="6.92"/>
+		<beta energy="3650.60" intensity="0"/>
+		<beta energy="3700.00" intensity="0.15" logFT="7.35"/>
 		<gamma energy="1593.00" intensity="2.4480E-02"/>
 		<gamma energy="1899.00" intensity="8.8740E-02"/>
 		<gamma energy="1959.00" intensity="5.3550E-02"/>
@@ -628431,13 +628416,13 @@
 		<levelFeed lvl="25" probability="0.09506466545" q="2586.32"/>
 	</transition>
 	<transition branchRatio="1" child="Th233" mode="b-" parent="Ac233">
+		<!-- data fix 2026-12-02: one beta record (2770.00 keV) was listed twice, the copy identical, so betas summed to 1.05 per decay; the copy was removed (1; ENSDF 1). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="16.8" intensity="0" iccTotal="174.6" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="9" tl="0"/>
 		<gamma energy="522.8" intensity="0.564" iccTotal="0.0116" iccK="0.00942268" iccL1="0.00129804" iccL2="0.000223532" iccL3="0.000129572" mult="2" fl="45" tl="9"/>
 		<gamma energy="539.6" intensity="0.376" iccTotal="0.0109" iccK="0.00886061" iccL1="0.00122298" iccL2="0.000205901" iccL3="0.000118374" mult="2" fl="45" tl="2"/>
 		<beta energy="2230.40" intensity="0.95" logFT="6.1"/>
 		<beta energy="2770.00" intensity="5.0000E-02" logFT="7.500"/>
-		<beta energy="2770" intensity="0.05" logFT="7.5"/>
 		<xray energy="11.118" intensity="0.000106" assignment="Ll" l1intensity="0.0117" l2intensity="0.00216" l3intensity="0.02"/>
 		<xray energy="12.809" intensity="0.000181" assignment="La2" l1intensity="0.0201" l2intensity="0.0037" l3intensity="0.0342"/>
 		<xray energy="12.968" intensity="0.00162" assignment="La1" l1intensity="0.179" l2intensity="0.033" l3intensity="0.306"/>
@@ -635996,6 +635981,7 @@
 		<levelFeed lvl="6" probability="0.01501501502" q="87.27"/>
 	</transition>
 	<transition branchRatio="1" child="Pa235" mode="b-" parent="Th235">
+		<!-- data fix 2026-12-02: one beta record (1930.00 keV) was listed twice, the copy identical, so betas summed to 1.927 per decay; the copy was removed (0.997; ENSDF 0.997). -->
 		<gamma energy="10" intensity="0.01" mult="3" fl="1" tl="0"/>
 		<gamma energy="18.6" intensity="0" iccTotal="6.411" iccK="0" iccL1="0" iccL2="0" iccL3="3.78185" mult="2" fl="2" tl="0"/>
 		<gamma energy="33.1" intensity="0" iccTotal="106.7" iccK="0" iccL1="71.6384" iccL2="8.36528" iccL3="0.484845" mult="3" fl="3" tl="2"/>
@@ -636022,7 +636008,6 @@
 		<beta energy="1930.00" intensity="9.3000E-01" logFT="6.000"/>
 		<beta energy="1911.4" intensity="0"/>
 		<beta energy="1920" intensity="0"/>
-		<beta energy="1930" intensity="0.93" logFT="6"/>
 		<gamma energy="417.00" intensity="2.0000E-02" fl="13" tl="3"/>
 		<gamma energy="696.10" intensity="6.4200E-03" fl="21" tl="3"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 174.80(I=0.00152,absent) 406.10(I=0.00298,absent) 484.20(I=0.0038,absent) 644.90(I=0.0056,absent) 837.80(I=0.00274,absent) 932.80(I=0.0042,absent); -->
@@ -636160,11 +636145,12 @@
 		<levelFeed lvl="0" probability="1" q="9250"/>
 	</transition>
 	<transition branchRatio="1" child="Ac218" mode="a" parent="Pa222">
-		<alpha energy="8330.00" hindrance="21" intensity="2.0000E-01"/>
-		<alpha energy="8540.00" hindrance="55" intensity="3.0000E-01"/>
-		<alpha energy="8210" hindrance="3.8" intensity="0"/>
-		<alpha energy="8330" hindrance="21" intensity="0.2"/>
-		<alpha energy="8540" hindrance="55" intensity="0.3"/>
+		<alpha energy="8160" hindrance="16" intensity="0.17"/>
+		<alpha energy="8180" hindrance="18" intensity="0.17"/>
+		<alpha energy="8210" hindrance="22" intensity="0.17"/>
+		<alpha energy="8330" hindrance="40" intensity="0.2"/>
+		<alpha energy="8540" hindrance="105" intensity="0.3"/>
+		<!-- data fix 2026-12-02: the 5 alpha records were an older evaluation than ENSDF's, 2 of them listed twice, and alphas summed to 1 per decay; replaced by the 5 records of ENSDF 222PA A DECAY (4.1 MS) (19NDS 201911): energies, intensities and hindrance factors (alphas now 1.01 per decay, as ENSDF; ENSDF splits the 50 % multiplet equally over 8210, 8180 and 8160 keV). -->
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Ac219" mode="a" parent="Pa223">
@@ -642816,6 +642802,7 @@
 		<xray energy="109.6305" intensity="3.3967E-08" assignment="KP23"/>
 	</transition>
 	<transition branchRatio="1" child="U233" mode="b-" parent="Pa233">
+		<!-- data fix 2026-12-02: six beta records (154.342, 171.604, 229.623, 258.196, 271.29, 570.1 keV) were listed twice, the copies identical, so betas summed to 2.035 per decay; the copies were removed (1.018; ENSDF 1.019). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="17.26" id="0" intensity="4E-05" iccTotal="500" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="304" delta="0.13" fl="19" tl="17">
 			<coincidentGamma id="181" intensity="0.0042264241339205677"/>
@@ -646573,16 +646560,10 @@
 		<beta energy="97.06" intensity="0"/>
 		<beta energy="113.986" intensity="0"/>
 		<beta energy="128.9" intensity="0"/>
-		<beta energy="154.342" intensity="0.267" logFT="6.64"/>
-		<beta energy="171.604" intensity="0.162" logFT="7"/>
 		<beta energy="189.67" intensity="0"/>
-		<beta energy="229.623" intensity="0.26" logFT="7.19"/>
 		<beta energy="249.27" intensity="0"/>
-		<beta energy="258.196" intensity="0.24" logFT="7.38"/>
 		<beta energy="268.16" intensity="0"/>
-		<beta energy="271.29" intensity="0.0006" logFT="10.05"/>
 		<beta energy="529.75" intensity="0"/>
-		<beta energy="570.1" intensity="0.088" logFT="8.93"/>
 		<gamma energy="375.45" intensity="0.00679" iccTotal="0.098" iccK="0.049098" iccL1="0.00934626" iccL2="0.0199038" iccL3="0.00671006" mult="4" fl="19" tl="1">
 			<coincidentGamma id="231" intensity="0.00195695" a2="-0.0651732" a4="-0.105766"/>
 		</gamma>
@@ -646627,6 +646608,7 @@
 		<levelFeed lvl="22" probability="1.275698652E-05" q="114.34"/>
 	</transition>
 	<transition branchRatio="1" child="U234" mode="b-" parent="Pa234">
+		<!-- data fix 2026-12-02: the 54 beta records were an older evaluation than ENSDF's, one of them (1247.15 keV) listed twice, and betas summed to 1.137 per decay; replaced by the 55 records of ENSDF 234PA B- DECAY (6.70 H) (26NDS 202601): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1 per decay, ENSDF's 1.335: its ten upper limits (0.253) set to 0 (no room left below one) and its measured feedings (1.082) scaled to one). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<!-- data-review 2026-10 (S. Ota NDS 207, 351 (2026)): relative intensities are ENSDF's with NR 1.03 (2007: 1.08, 2026: 1.06(+31-20)); kept, as JRC/IDB U-238-chain spectra and the evaluation's own beta-feed sum (1.08 at NR 1.06) favor it. 34.3, 41.82 and 75.0 keV were transition flux stored as photons; 810.0 keV is a pure E0 (e0Verified); 17 multiply placed lines were counted twice (copy on the placement without evaluated intensity set to 0); a stray 331.4 keV record carrying the 330.40 keV M1+E2 placement's CC and topology duplicated the evaluated 331.4 keV line and was removed; 513.4 and 980.3 keV totals kept (confirmed in spectra) and split per ENSDF; 1393.57 -> 1393.9 keV; 926.72 and 946.0 keV restored (removed before 2019; their intensity had been folded into Pa234m), with ENSDF 926.0 (absent in spectra) folded into 926.72 and the 926.6/946.0 chain totals kept at the measured values (both owners' lines scaled 1.071/1.054); U K x-rays scaled to the K-vacancy budget; coincidence lists regenerated from the ENSDF-2026 level scheme. Some measured deviations were not adopted, pending independent data. -->
 		<gamma energy="34.3" id="330" intensity="3.399E-05" iccTotal="1200" iccK="0" iccL1="49.788" iccL2="429.96" iccL3="397.44" mult="403" fl="17" tl="14">
@@ -651256,60 +651238,61 @@
 		<gamma energy="2072.2" intensity="4.12E-05" iccTotal="0.002892" iccK="0.00231881" iccL1="0.000364681" iccL2="5.90546E-05" iccL3="9.06353E-06" mult="4" fl="142" tl="1">
 			<coincidentGamma id="2" intensity="0.00140056" a2="0.102041" a4="0.00907029"/>
 		</gamma>
-		<beta energy="51" intensity="0.0041" logFT="5"/>
-		<beta energy="79.5" intensity="0.0021" logFT="5.9"/>
-		<beta energy="93.5999999999999" intensity="0.00063" logFT="6.6"/>
-		<beta energy="126.2" intensity="0.004" logFT="6.2"/>
-		<beta energy="128.3" intensity="0.00139" logFT="6.7"/>
-		<beta energy="158" intensity="0.00055" logFT="7.4"/>
-		<beta energy="161.4" intensity="0.009" logFT="6.2"/>
-		<beta energy="175" intensity="0.00111" logFT="7.2"/>
-		<beta energy="194.6" intensity="0.00121" logFT="7.3"/>
-		<beta energy="213.8" intensity="0.0059" logFT="6.8"/>
-		<beta energy="226.3" intensity="0.00043" logFT="8"/>
-		<beta energy="235.8" intensity="0.0043" logFT="7"/>
-		<beta energy="254.5" intensity="0.0035" logFT="7.2"/>
-		<beta energy="267.4" intensity="0.0022" logFT="7.5"/>
-		<beta energy="278.7" intensity="0.002" logFT="7.6"/>
-		<beta energy="313.4" intensity="0.0025" logFT="7.7"/>
-		<beta energy="331.9" intensity="0.00029" logFT="8.7"/>
-		<beta energy="351.1" intensity="0.0016" logFT="8"/>
-		<beta energy="383.5" intensity="0.0155" logFT="7.1"/>
-		<beta energy="402" intensity="0.0041" logFT="7.8"/>
-		<beta energy="410.8" intensity="0.0006" logFT="8.7"/>
-		<beta energy="412.5" intensity="0.08" logFT="6.5"/>
-		<beta energy="424.1" intensity="0.00128" logFT="8.4"/>
-		<beta energy="433.3" intensity="0.028" logFT="7.1"/>
-		<beta energy="456.6" intensity="0.0078" logFT="7.7"/>
-		<beta energy="457.6" intensity="0.0114" logFT="7.5"/>
-		<beta energy="471.55" intensity="0.33" logFT="6.1"/>
-		<beta energy="472.1" intensity="0.124" logFT="6.5"/>
-		<beta energy="501.5" intensity="0.07" logFT="6.9"/>
-		<beta energy="541.7" intensity="0.0094" logFT="7.8"/>
-		<beta energy="544.8" forbiddenness="1u" intensity="0.0018" logFT="8.6"/>
-		<beta energy="575.5" intensity="0.00034" logFT="9.1"/>
-		<beta energy="606.15" intensity="0.006" logFT="8.2"/>
-		<beta energy="613.3" intensity="0.0005" logFT="9.3"/>
-		<beta energy="642.38" intensity="0.194" logFT="6.8"/>
-		<beta energy="651.3" intensity="0.0009" logFT="8.8"/>
-		<beta energy="657.8" intensity="0.004" logFT="8.5"/>
-		<beta energy="662" intensity="0.0025" logFT="8.7"/>
-		<beta energy="692.6" intensity="0.0025" logFT="8.8"/>
-		<beta energy="698.8" intensity="0.002" logFT="8"/>
-		<beta energy="708.8" intensity="0.00116" logFT="9.1"/>
-		<beta energy="747.1" intensity="0.0011" logFT="9.2"/>
-		<beta energy="882.8" intensity="0.00113" logFT="9.5"/>
-		<beta energy="980.4" intensity="0.0018" logFT="9.4"/>
-		<beta energy="1000.27" forbiddenness="1u" intensity="0.011" logFT="8.8"/>
-		<beta energy="1067.4" intensity="0.029" logFT="8.4"/>
-		<beta energy="1104.1" intensity="0.0112" logFT="8.8"/>
-		<beta energy="1125.7" intensity="0.02" logFT="8.1"/>
-		<beta energy="1171.17" intensity="0.02" logFT="8.7"/>
-		<beta energy="1171.3" intensity="0.039" logFT="8.4"/>
-		<beta energy="1205.55" forbiddenness="1u" intensity="0.048" logFT="9"/>
-		<beta energy="1226.4" forbiddenness="1u" intensity="0.002" logFT="8.8"/>
-		<beta energy="1247.15" intensity="0.004" logFT="8.8"/>
-		<beta energy="1247.15" intensity="0.004" logFT="8.8"/>
+		<beta energy="49.97" intensity="0.00406726" logFT="5.06"/>
+		<beta energy="78.28" intensity="0.00203363" logFT="5.95"/>
+		<beta energy="92.57" intensity="0.000619332" logFT="6.69"/>
+		<beta energy="125.18" intensity="0.00388238" logFT="6.30"/>
+		<beta energy="127.76" intensity="0.00134959" logFT="6.78"/>
+		<beta energy="156.93" intensity="0.000526895" logFT="7.47"/>
+		<beta energy="160.46" intensity="0.00868914" logFT="6.28"/>
+		<beta energy="174.18" intensity="0.00108152" logFT="7.29"/>
+		<beta energy="193.55" intensity="0.00116471" logFT="7.40"/>
+		<beta energy="212.78" intensity="0.0056387" logFT="6.85"/>
+		<beta energy="225.15" intensity="0.000425213" logFT="8.05"/>
+		<beta energy="235.23" intensity="0.00425213" logFT="7.11"/>
+		<beta energy="253.47" intensity="0.00342019" logFT="7.30"/>
+		<beta energy="266.49" intensity="0.00212607" logFT="7.58"/>
+		<beta energy="277.72" intensity="0.00194119" logFT="7.68"/>
+		<beta energy="312.25" intensity="0.00240338" logFT="7.75"/>
+		<beta energy="330.91" intensity="0.000268069" logFT="8.78"/>
+		<beta energy="350.12" intensity="0.00157144" logFT="8.09"/>
+		<beta energy="382.37" intensity="0.0151598" logFT="7.227"/>
+		<beta energy="400.95" intensity="0.00388238" logFT="7.89"/>
+		<beta energy="409.80" intensity="0.000582357" logFT="8.74"/>
+		<beta energy="411.43" intensity="0.0739501" logFT="6.64"/>
+		<beta energy="423.20" intensity="0.00123866" logFT="8.46"/>
+		<beta energy="432.14" intensity="0.0277313" logFT="7.137"/>
+		<beta energy="455.82" intensity="0.00748745" logFT="7.78"/>
+		<beta energy="456.57" intensity="0.0110925" logFT="7.61"/>
+		<beta energy="470.58" intensity="0.314288" logFT="6.20"/>
+		<beta energy="471.12" intensity="0.119245" logFT="6.626"/>
+		<beta energy="500.57" intensity="0.0674795" logFT="6.959"/>
+		<beta energy="540.65" intensity="0.00915133" logFT="7.94"/>
+		<beta energy="543.95" forbiddenness="1u" intensity="0.00175632" logFT="8.70"/>
+		<beta energy="574.53" intensity="0.000332776" logFT="9.54"/>
+		<beta energy="605.16" intensity="0"/>
+		<beta energy="612.33" intensity="0.000462188" logFT="9.41"/>
+		<beta energy="641.44" intensity="0.188573" logFT="6.87"/>
+		<beta energy="650.29" intensity="0.000924377"/>
+		<beta energy="656.75" intensity="0"/>
+		<beta energy="660.67" intensity="0.00240338" logFT="8.81"/>
+		<beta energy="691.61" intensity="0.00240338" logFT="8.87"/>
+		<beta energy="697.86" intensity="0"/>
+		<beta energy="707.83" intensity="0.00110925" logFT="9.24"/>
+		<beta energy="746.49" intensity="0.00101681" logFT="9.36"/>
+		<beta energy="881.80" intensity="0.00110925" logFT="9.57"/>
+		<beta energy="979.29" intensity="0.00166388" logFT="9.55"/>
+		<beta energy="999.24" forbiddenness="1u" intensity="0"/>
+		<beta energy="1066.45" intensity="0.0277313" logFT="8.46"/>
+		<beta energy="1103.10" intensity="0.0109076" logFT="8.92"/>
+		<beta energy="1124.70" intensity="0"/>
+		<beta energy="1170.08" intensity="0.0443701" logFT="8.40"/>
+		<beta energy="1170.21" intensity="0"/>
+		<beta energy="1204.56" forbiddenness="1u" intensity="0.0184875" logFT="9.44"/>
+		<beta energy="1225.55" intensity="0"/>
+		<beta energy="1231.44" intensity="0"/>
+		<beta energy="1246.40" intensity="0"/>
+		<beta energy="1407.70" intensity="0"/>
 		<gamma energy="45.45" id="335" intensity="0.0002678" iccTotal="250" iccK="0" iccL1="21.5725" iccL2="87.125" iccL3="74.325" mult="304" delta="0.8" fl="19" tl="17">
 			<coincidentGamma id="330" intensity="0.000230687" a2="-0.0258213" a4="0.0389359"/>
 			<coincidentGamma id="2" intensity="0.00131728"/>
@@ -651931,6 +651914,7 @@
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="1" child="U235" mode="b-" parent="Pa235">
+		<!-- data fix 2026-12-02: two beta records (1026.80, 1410.00 keV) were listed twice, the copies identical or with the energy written differently, so betas summed to 2 per decay; the copies were removed (1; ENSDF 1). -->
 		<gamma energy="12.9" intensity="0" iccTotal="497" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="304" delta="0.02" fl="2" tl="1"/>
 		<gamma energy="38.7" intensity="0" iccTotal="298" iccK="0" iccL1="43.5676" iccL2="94.019" iccL3="81.3242" mult="304" delta="0.48" fl="4" tl="2"/>
 		<gamma energy="68.7" intensity="0" iccTotal="78.5" iccK="0" iccL1="1.18535" iccL2="31.5334" iccL3="24.4841" mult="4" fl="5" tl="2"/>
@@ -651948,12 +651932,11 @@
 		<beta energy="993.30" intensity="1.0000E-04" logFT="9.000"/>
 		<beta energy="1026.80" intensity="1.0000E-04" logFT="9.500"/>
 		<beta energy="1410.00" intensity="9.9990E-01" logFT="6.040"/>
-		<beta energy="1026.775" intensity="0.0001" logFT="9.5"/>
-		<beta energy="1410" intensity="0.9999" logFT="6.04"/>
 		<!-- cascade-match: 1 SD gammas with I=0 (not emitted, suppressed); G4-listed-not-in-SD[keV]: 0.08(rI=100) 51.62(rI=100) 30.03(rI=60.3) 263.92(rI=7.6) 341.52(rI=18.2) 255.38(rI=5.2) 586.10(rI=8) 624.76(rI=18) 637.72(rI=100) 265.74(rI=11) 690.72(rI=14) 703.68(rI=59); -->
 		<!-- cascade-feed: omitted(multiple-same-mode-transitions). -->
 	</transition>
 	<transition branchRatio="1" child="U236" mode="b-" parent="Pa236">
+		<!-- data fix 2026-12-02: the 20 beta records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and betas summed to 1.113 per decay; replaced by the 19 records of ENSDF 236PA B- DECAY (22NDS 202205): endpoints (Q - level), intensities, logFT and forbiddenness (betas now 1.006 per decay, as ENSDF). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="45.24" id="0" intensity="1.1700E-03" iccTotal="589" iccK="0" iccL1="7.69823" iccL2="224.998" iccL3="196.903" mult="4" fl="1" tl="0"/>
 		<gamma energy="56.5" intensity="1.7000E-04" iccTotal="199" iccK="0" iccL1="2.76809" iccL2="78.0279" iccL3="64.277" mult="4" fl="6" tl="5">
@@ -652235,26 +652218,25 @@
 		<gamma energy="2181.6" intensity="0.0018" fl="88" tl="1">
 			<coincidentGamma id="0" intensity="0.00169492"/>
 		</gamma>
-		<beta energy="813.50" intensity="2.6000E-02" logFT="6.400"/>
-		<beta energy="918.90" intensity="1.8000E-02" logFT="6.700"/>
-		<beta energy="927.40" intensity="2.0000E-02" logFT="6.7"/>
-		<beta energy="1034.60" intensity="6.0000E-03" logFT="7.400"/>
-		<beta energy="1092.10" intensity="8.2000E-02" logFT="6.300"/>
-		<beta energy="1237.60" intensity="1.9000E-02" logFT="7.100"/>
-		<beta energy="1295.20" intensity="5.7000E-02" logFT="6.700"/>
-		<beta energy="673.10" intensity="1.8000E-03" logFT="7.200"/>
-		<beta energy="744.60" intensity="1.1000E-02" logFT="6.600"/>
-		<beta energy="1628.90" intensity="7.0000E-03" logFT="8.000"/>
-		<beta energy="1789.30" intensity="2.2000E-02" logFT="7.640"/>
-		<beta energy="1980.70" intensity="5.1000E-03" logFT="8.440"/>
-		<beta energy="1933.40" intensity="2.2000E-02" logFT="7.770"/>
-		<beta energy="1942.00" intensity="2.6000E-03" logFT="8.700"/>
-		<beta energy="2212.43" intensity="4.7000E-01" logFT="6.660"/>
-		<beta energy="1912.30" intensity="1.0000E-02" logFT="8.090"/>
-		<beta energy="2854.76" intensity="1.0000E-01" logFT="7.700"/>
-		<beta energy="2900.00" intensity="1.0000E-01" logFT="7.800"/>
-		<beta energy="3100" intensity="0.1" logFT="7.9"/>
-		<beta energy="920.90" intensity="3.3000E-02" logFT="6.400"/>
+		<beta energy="662.10" intensity="0.0018" logFT="7.21"/>
+		<beta energy="733.60" intensity="0.0108" logFT="6.58"/>
+		<beta energy="802.46" intensity="0.026" logFT="6.33"/>
+		<beta energy="907.94" intensity="0.0178" logFT="6.68"/>
+		<beta energy="909.85" intensity="0.0325" logFT="6.42"/>
+		<beta energy="916.38" intensity="0.0204" logFT="6.64"/>
+		<beta energy="1023.61" intensity="0.006" logFT="7.33"/>
+		<beta energy="1081.12" intensity="0.082" logFT="6.28"/>
+		<beta energy="1226.64" intensity="0.0191" logFT="7.11"/>
+		<beta energy="1284.20" intensity="0.047" logFT="6.79"/>
+		<beta energy="1617.91" intensity="0.0035" logFT="8.28"/>
+		<beta energy="1778.34" intensity="0.0218" logFT="7.64"/>
+		<beta energy="1901.35" intensity="0.0111" logFT="8.04"/>
+		<beta energy="1922.42" intensity="0.0185" logFT="7.83"/>
+		<beta energy="1931.01" intensity="0.0026" logFT="8.69"/>
+		<beta energy="1969.78" intensity="0.0052" logFT="8.42"/>
+		<beta energy="2201.44" intensity="0.48" logFT="6.64"/>
+		<beta energy="2843.76" intensity="0.1" logFT="7.7"/>
+		<beta energy="2889.00" intensity="0.1" logFT="7.8"/>
 		<xray energy="11.62" intensity="0.0077" assignment="Ll" l1intensity="0.0129" l2intensity="0.00364" l3intensity="0.0218"/>
 		<xray energy="13.442" intensity="0.0127" assignment="La2" l1intensity="0.0213" l2intensity="0.006" l3intensity="0.0359"/>
 		<xray energy="13.618" intensity="0.113" assignment="La1" l1intensity="0.19" l2intensity="0.0536" l3intensity="0.321"/>
@@ -652303,6 +652285,7 @@
 		<levelFeed lvl="88" probability="0.001789097853" q="662.1"/>
 	</transition>
 	<transition branchRatio="1" child="U237" mode="b-" parent="Pa237">
+		<!-- data fix 2026-12-02: one beta record (2250.00 keV) was listed twice, the copy with another logFT value, so betas summed to 1.191 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="179.1" intensity="0.001705" iccTotal="2.8" iccK="2.22516" iccL1="0.3836" iccL2="0.047852" iccL3="0.0021" mult="3" fl="45" tl="27">
 			<coincidentGamma id="3" intensity="0.361327" a2="0.25" a4="0"/>
 			<coincidentGamma id="4" intensity="0.00346016"/>
@@ -652330,7 +652313,6 @@
 		<beta energy="1695.10" intensity="0.009" logFT="7.900"/>
 		<beta energy="1709.30" intensity="0.24" logFT="6.510"/>
 		<beta energy="2250.00" intensity="1.9000E-01" logFT="7.060"/>
-		<beta energy="2250" intensity="0.19" logFT="7.1"/>
 		<gamma energy="45.00" id="4" intensity="1.7732E-04" iccTotal="166" iccK="0" iccL1="111.187" iccL2="13.2186" iccL3="0.70135" mult="3" fl="2" tl="1"/>
 		<gamma energy="498.70" id="5" intensity="2.4211E-02" iccTotal="0.0136" iccK="0.0109806" iccL1="0.00152728" iccL2="0.0002924" iccL3="0.000162248" mult="2" fl="27" tl="2">
 			<coincidentGamma id="4" intensity="0.00598802" a2="0.14" a4="0"/>
@@ -652397,8 +652379,10 @@
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Th221" mode="a" parent="U225">
-		<alpha energy="7867.00" hindrance="3" intensity="8.3000E-01"/>
-		<alpha energy="7875" intensity="0.9"/>
+		<alpha energy="7630" intensity="0.02"/>
+		<alpha energy="7820" intensity="0.15"/>
+		<alpha energy="7867" hindrance="3.0" intensity="0.83"/>
+		<!-- data fix 2026-12-02: the 2 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 1.73 per decay; replaced by the 3 records of ENSDF 225U A DECAY (07NDS 200705): energies, intensities and hindrance factors (alphas now 1 per decay, as ENSDF). -->
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="1" child="Th222" mode="a" parent="U226">
@@ -652849,6 +652833,7 @@
 		<!-- cascade-match: G4-listed-not-in-SD[keV]: 17.19(rI=460); -->
 	</transition>
 	<transition branchRatio="4E-05" child="Th227" mode="a" parent="U231">
+		<!-- data fix 2026-12-02: one alpha record (5480.00 keV) was listed twice, the copy identical, so alphas summed to 1.031 per decay; the copy was removed (1.024; ENSDF 1.023). -->
 		<gamma energy="9.3" id="40" intensity="1.9776E-06" iccTotal="326000" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="4" fl="1" tl="0"/>
 		<gamma energy="15.1" id="39" intensity="2.112E-05" iccTotal="242" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="2" tl="1">
 			<coincidentGamma id="40" intensity="3.06748e-06" a2="-0.2" a4="0"/>
@@ -653043,7 +653028,6 @@
 		<alpha energy="5456.00" hindrance="40" intensity="4.2300E-01"/>
 		<alpha energy="5471.00" hindrance="73.6" intensity="2.7900E-01"/>
 		<alpha energy="5480.00" hindrance="3300" intensity="7.0000E-03"/>
-		<alpha energy="5480" hindrance="3300" intensity="0.007"/>
 		<!-- cascade-match: SD-unmatched-above-threshold[keV]: 42.09(I=0.000211,neartol) 58.10(I=0.000144,neartol) 124.80(I=0.00036,neartol); G4-listed-not-in-SD[keV]: 84.53(rI=5.4) 129.42(rI=24) 190.74(rI=8); -->
 		<levelFeed lvl="0" probability="0.006937601809" q="5576.3"/>
 		<levelFeed lvl="1" probability="0.2765040577" q="5567"/>
@@ -653160,6 +653144,7 @@
 		<levelFeed lvl="10" probability="3.899787541E-08" q="4539.095"/>
 	</transition>
 	<transition branchRatio="1" child="Th229" mode="a" parent="U233">
+		<!-- data fix 2026-12-02: the 31 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 1.842 per decay; replaced by the 55 records of ENSDF 233U A DECAY (26NDS 202601): energies, intensities and hindrance factors (alphas now 1.002 per decay, ENSDF's 1.002: its upper limit (8e-06) set to 0 (no room left below one)). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="25.31" id="116" intensity="2.1100E-05" iccTotal="213" iccK="0" iccL1="143.157" iccL2="16.5267" iccL3="1.03944" mult="3" fl="5" tl="4">
 			<coincidentGamma id="20" intensity="0.00189282" a2="-0.0714286" a4="0"/>
@@ -654815,37 +654800,61 @@
 		<gamma energy="1003" intensity="8E-08"/>
 		<gamma energy="1055" intensity="0"/>
 		<gamma energy="1119" intensity="8E-08"/>
-		<alpha energy="4309" hindrance="16" intensity="9E-06"/>
-		<alpha energy="4404" hindrance="279" intensity="3E-06"/>
-		<alpha energy="4411" hindrance="218" intensity="4E-06"/>
-		<alpha energy="4457" hindrance="77" intensity="2.8E-05"/>
-		<alpha energy="4465" hindrance="84" intensity="3E-05"/>
-		<alpha energy="4483" hindrance="246" intensity="1.4E-05"/>
-		<alpha energy="4503" hindrance="488" intensity="1E-05"/>
-		<alpha energy="4507" hindrance="46" intensity="0.00012"/>
+		<alpha energy="4087.4" hindrance="14.1" intensity="1.37e-07"/>
+		<alpha energy="4170.7" hindrance="9E2" intensity="1.09e-08"/>
+		<alpha energy="4178.6" hindrance="1.9E2" intensity="6.3e-08"/>
+		<alpha energy="4197.8" hindrance="183" intensity="9.6e-08"/>
+		<alpha energy="4214.2" hindrance="106" intensity="2.28e-07"/>
+		<alpha energy="4229.6" hindrance="248" intensity="1.31e-07"/>
+		<alpha energy="4249.2" hindrance="6.0E2" intensity="7.9e-08"/>
+		<alpha energy="4267.8" hindrance="7.0E2" intensity="9.1e-08"/>
+		<alpha energy="4297.2" hindrance="6.6E2" intensity="1.8e-07"/>
+		<alpha energy="4309" hindrance="16" intensity="9e-06"/>
+		<alpha energy="4319.7" hindrance="4.0E2" intensity="4.57e-07"/>
+		<alpha energy="4330" intensity="1e-06"/>
+		<alpha energy="4353.9" hindrance="7.8E2" intensity="4.36e-07"/>
+		<alpha energy="4366.8" hindrance="3.5E2" intensity="1.25e-06"/>
+		<alpha energy="4394.9" hindrance="117" intensity="6.2e-06"/>
+		<alpha energy="4400" hindrance="1.1E2" intensity="8e-06"/>
+		<alpha energy="4411" hindrance="2.2E2" intensity="4e-06"/>
+		<alpha energy="4448.3" hindrance="4.8E3" intensity="3.99e-07"/>
+		<alpha energy="4457" hindrance="78" intensity="2.8e-05"/>
+		<alpha energy="4460" hindrance="51" intensity="5e-05"/>
+		<alpha energy="4465" hindrance="95" intensity="3e-05"/>
+		<alpha energy="4483" hindrance="2.5E2" intensity="1.4e-05"/>
+		<alpha energy="4503" hindrance="4.9E2" intensity="1e-05"/>
+		<alpha energy="4507" hindrance="16" intensity="0.00035"/>
 		<alpha energy="4513" hindrance="33" intensity="0.00018"/>
-		<alpha energy="4538" hindrance="242" intensity="4E-05"/>
-		<alpha energy="4565" hindrance="654" intensity="2.3000E-05"/>
-		<alpha energy="4590.00" hindrance="325" intensity="7.0000E-05"/>
-		<alpha energy="4611.00" hindrance="532" intensity="6.0000E-05"/>
-		<alpha energy="4615.00" hindrance="864" intensity="4.0000E-05"/>
-		<alpha energy="4634.00" hindrance="456" intensity="1.0000E-04"/>
-		<alpha energy="4641.00" hindrance="1669" intensity="3.0000E-05"/>
-		<alpha energy="4656.00" hindrance="1315" intensity="5.0000E-05"/>
-		<alpha energy="4664.00" hindrance="185" intensity="4.2000E-04"/>
-		<alpha energy="4681.00" hindrance="1024" intensity="1.0000E-04"/>
-		<alpha energy="4687.00" hindrance="3998" intensity="2.8000E-05"/>
-		<alpha energy="4701.00" hindrance="240" intensity="6.0000E-04"/>
-		<alpha energy="4729.00" hindrance="14" intensity="1.6100E-02"/>
-		<alpha energy="4751.00" hindrance="3225" intensity="1.0000E-04"/>
-		<alpha energy="4754.00" hindrance="210" intensity="1.6300E-03"/>
-		<alpha energy="4758.00" hindrance="2264" intensity="1.6000E-04"/>
-		<alpha energy="4783.50" hindrance="4.2" intensity="1.3200E-01"/>
-		<alpha energy="4796.00" hindrance="240" intensity="2.8000E-03"/>
-		<alpha energy="4824.20" hindrance="1.24" intensity="8.4300E-01"/>
-		<alpha energy="4087.26" hindrance="13.2" intensity="1.4400E-07"/>
-		<alpha energy="4804" hindrance="1530" intensity="0.00051"/>
-		<alpha energy="4824.2" hindrance="1.3" intensity="0.844"/>
+		<alpha energy="4526.5" intensity="0"/>
+		<alpha energy="4534" intensity="5e-05"/>
+		<alpha energy="4538" hindrance="2.5E2" intensity="4e-05"/>
+		<alpha energy="4540.7" intensity="0"/>
+		<alpha energy="4556.1" intensity="0"/>
+		<alpha energy="4565" hindrance="5.4E2" intensity="2.8e-05"/>
+		<alpha energy="4572" hindrance="7.3E2" intensity="2.3e-05"/>
+		<alpha energy="4582" hindrance="3.6E2" intensity="6e-05"/>
+		<alpha energy="4590" hindrance="3.0E3" intensity="0"/>
+		<alpha energy="4590" hindrance="3.3E2" intensity="7e-05"/>
+		<alpha energy="4606" hindrance="2.3E2" intensity="0.00014"/>
+		<alpha energy="4615" hindrance="8.8E2" intensity="4e-05"/>
+		<alpha energy="4634" hindrance="4.6E2" intensity="0.0001"/>
+		<alpha energy="4641" intensity="3e-05"/>
+		<alpha energy="4656" hindrance="1.3E3" intensity="5e-05"/>
+		<alpha energy="4658" hindrance="1.9E3" intensity="4e-05"/>
+		<alpha energy="4664" hindrance="1.9E2" intensity="0.00042"/>
+		<alpha energy="4677" hindrance="1.7E3" intensity="6e-05"/>
+		<alpha energy="4678.7" intensity="0"/>
+		<alpha energy="4687" intensity="2.8e-05"/>
+		<alpha energy="4701" hindrance="2.4E2" intensity="0.0006"/>
+		<alpha energy="4729" hindrance="12.5" intensity="0.0185"/>
+		<alpha energy="4751" intensity="0.0001"/>
+		<alpha energy="4754" hindrance="2.1E2" intensity="0.00163"/>
+		<alpha energy="4758" intensity="0.00016"/>
+		<alpha energy="4782.3" hindrance="3.68" intensity="0.149"/>
+		<alpha energy="4796" hindrance="2.4E2" intensity="0.0028"/>
+		<alpha energy="4804" intensity="0.00051"/>
+		<alpha energy="4824.0" hindrance="1.29" intensity="0.827"/>
+		<alpha energy="4824.3" intensity="0"/>
 		<gamma energy="13.24" id="111" intensity="2.4000E-05" iccTotal="358" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="3" tl="2">
 			<coincidentGamma id="3" intensity="0.00391024" a2="0.0484451" a4="0"/>
 			<coincidentGamma id="112" intensity="0.00135355" a2="-0.0571429" a4="0"/>
@@ -658342,6 +658351,7 @@
 		<xray energy="115.5815" intensity="0.00133" assignment="KP23"/>
 	</transition>
 	<transition branchRatio="1" child="Pa233" mode="a" parent="Np237">
+		<!-- data fix 2026-12-02: two alpha records (4866.4, 4872.7 keV) were listed twice, the copies identical, so alphas summed to 1.048 per decay; the copies were removed (1.019; the 4708.3 / 4712.3 keV pair is kept: ENSDF's 169.16 and 163.32 keV level feedings; ENSDF 1.019). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="5.18" id="0" intensity="0.00222" iccTotal="1724" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="3" fl="7" tl="6">
 			<coincidentGamma id="18" intensity="0.0055555555555555549"/>
@@ -658679,8 +658689,6 @@
 		<alpha energy="4849" hindrance="150000" intensity="6E-05"/>
 		<alpha energy="4866.4" hindrance="1570" intensity="0.0053"/>
 		<alpha energy="4872.7" hindrance="387" intensity="0.0239"/>
-		<alpha energy="4866.4" hindrance="1570" intensity="0.0053"/>
-		<alpha energy="4872.7" hindrance="387" intensity="0.0239"/>
 		<gamma energy="94.66" intensity="0.0962"/>
 		<gamma energy="98.44" intensity="0.1739"/>
 		<gamma energy="111.3" intensity="0.0592"/>
@@ -658931,6 +658939,7 @@
 		<levelFeed lvl="24" probability="0.005393148118" q="88.95"/>
 	</transition>
 	<transition branchRatio="1" child="Pu239" mode="b-" parent="Np239">
+		<!-- data fix 2026-12-02: one beta record (713.00 keV) was listed twice, the copy identical, so betas summed to 0.9962 per decay; the copy was removed (0.9762; ENSDF 0.9973). -->
 		<gamma energy="4.2" intensity="0.027" iccTotal="32.77" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="2" fl="11" tl="10">
 			<coincidentGamma id="22" intensity="0.15025691095057614"/>
 			<coincidentGamma id="19" intensity="0.11591842022087384"/>
@@ -659183,7 +659192,6 @@
 		<beta energy="438" intensity="0.45" logFT="6.84"/>
 		<beta energy="713.00" intensity="2.0000E-02" logFT="8.900"/>
 		<beta energy="664.525" intensity="0"/>
-		<beta energy="713" intensity="0.02" logFT="8.9"/>
 		<xray energy="12.124" intensity="0.0153" assignment="Ll" l1intensity="0.0137" l2intensity="0.00465" l3intensity="0.0235"/>
 		<xray energy="14.087" intensity="0.0244" assignment="La2" l1intensity="0.0219" l2intensity="0.00744" l3intensity="0.0376"/>
 		<xray energy="14.282" intensity="0.218" assignment="La1" l1intensity="0.196" l2intensity="0.0664" l3intensity="0.335"/>
@@ -659905,6 +659913,7 @@
 		<levelFeed lvl="48" probability="0.0007845369089" q="430.3"/>
 	</transition>
 	<transition branchRatio="1" child="Pu242" mode="b-" parent="Np242">
+		<!-- data fix 2026-12-02: one beta record (2700.00 keV) was listed twice, the copy identical, so betas summed to 1.828 per decay; the copy was removed (0.9977; ENSDF gives its 88 % feeding to both the 0 and 44.5 keV levels, so its own sum is 1.93). -->
 		<gamma energy="44.54" intensity="0" iccTotal="748" iccK="0" iccL1="10.3972" iccL2="287.681" iccL3="245.419" mult="4" fl="1" tl="0"/>
 		<gamma energy="102.8" intensity="0" iccTotal="13.88" iccK="0" iccL1="0.315492" iccL2="5.92121" iccL3="3.83504" mult="4" fl="2" tl="1"/>
 		<gamma energy="620.6" intensity="0.00936" fl="30" tl="6">
@@ -659986,7 +659995,6 @@
 		<beta energy="1919.55" forbiddenness="1u" intensity="4.9000E-02" logFT="6.800"/>
 		<beta energy="2700.00" intensity="8.3000E-01" logFT="6.200"/>
 		<beta energy="2655.46" intensity="0"/>
-		<beta energy="2700" intensity="0.83" logFT="6.2"/>
 		<xray energy="12.124" intensity="0.0001063" assignment="Ll" l1intensity="0.0137" l2intensity="0.00465" l3intensity="0.0235"/>
 		<xray energy="14.087" intensity="0.0001678" assignment="La2" l1intensity="0.0219" l2intensity="0.00744" l3intensity="0.0376"/>
 		<xray energy="16.333" intensity="3.916E-05" assignment="Lh" l1intensity="0.000474" l2intensity="0.00947"/>
@@ -660624,6 +660632,7 @@
 		<xray energy="120.969" intensity="6.03E-05" assignment="Kb4"/>
 	</transition>
 	<transition branchRatio="1" child="U234" mode="a" parent="Pu238">
+		<!-- data fix 2026-12-02: one alpha record (5499.03 keV) was listed twice, the copy identical, so alphas summed to 1.709 per decay; the copy was removed (1; ENSDF 1). -->
 		<!-- K x-rays (2026-10 review): energies Deslattes 2003 theory (xraylib for K-O/K-P); sub-line rates xraylib (K-L, K-M2,3, K-N2,3) and EADL2023 (weak lines); K-N2/K-N3 split and K-O2,3, K-P2,3 added within the unchanged K'b2 total.  Micro-cal: K-N energies follow theory, K-O at U 115.375(4), Th 109.442(5) keV. -->
 		<gamma energy="43.50" id="27" intensity="3.9200E-04" iccTotal="713" iccK="0" iccL1="9.23335" iccL2="271.296" iccL3="239.639" mult="4" fl="1" tl="0"/>
 		<gamma energy="62.7" intensity="1E-10" iccTotal="0.426" iccK="0" iccL1="0.118385" iccL2="0.100877" iccL3="0.10109" mult="2" fl="14" tl="10">
@@ -660748,7 +660757,6 @@
 		<alpha energy="5357.70" hindrance="101" intensity="1.0500E-03"/>
 		<alpha energy="5456.30" hindrance="1.4" intensity="2.8980E-01"/>
 		<alpha energy="5499.03" hindrance="1" intensity="7.0910E-01"/>
-		<alpha energy="5499.03" hindrance="1" intensity="0.7091"/>
 		<xray energy="11.62" intensity="0.0026" assignment="Ll" l1intensity="0.0129" l2intensity="0.00364" l3intensity="0.0218"/>
 		<xray energy="13.442" intensity="0.0042" assignment="La2" l1intensity="0.0213" l2intensity="0.006" l3intensity="0.0359"/>
 		<xray energy="13.618" intensity="0.0379" assignment="La1" l1intensity="0.19" l2intensity="0.0536" l3intensity="0.321"/>
@@ -662322,6 +662330,7 @@
 	</transition>
 	<transition branchRatio="0.00121" mode="sf" parent="Pu244"/>
 	<transition branchRatio="1" child="Am245" mode="b-" parent="Pu245">
+		<!-- data fix 2026-12-02: one beta record (1210.00 keV) was listed twice, the copy identical, so betas summed to 1.124 per decay; the copy was removed (1.004; ENSDF 0.969). -->
 		<gamma energy="28" id="0" intensity="0.00676" iccTotal="3.8" iccK="0" iccL1="0.50236" iccL2="1.01422" iccL3="1.29656" mult="2" fl="2" tl="0"/>
 		<gamma energy="277" intensity="0.000169"/>
 		<gamma energy="293.2" intensity="0.000169"/>
@@ -662457,7 +662466,6 @@
 		<beta energy="1146.49" intensity="0"/>
 		<beta energy="1156.41" intensity="0"/>
 		<beta energy="1193.35" intensity="0"/>
-		<beta energy="1210" intensity="0.12" logFT="8.2"/>
 		<beta energy="1210.57" intensity="0"/>
 		<beta energy="1261.8" intensity="0"/>
 		<beta energy="1281" intensity="0"/>
@@ -662574,6 +662582,7 @@
 		<levelFeed lvl="24" probability="0.001238396409" q="92.42"/>
 	</transition>
 	<transition branchRatio="1" child="Am246m" mode="b-" parent="Pu246">
+		<!-- data fix 2026-12-02: one beta record (401.00 keV) was listed twice, the copy identical, so betas summed to 1.06 per decay; the copy was removed (1.04; ENSDF 1.01). -->
 		<gamma energy="16.22" intensity="0.175" iccTotal="31510" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="4" fl="2" tl="1"/>
 		<gamma energy="27.58" id="1" intensity="0.03525" iccTotal="3.97" iccK="0" iccL1="0.516497" iccL2="1.0592" iccL3="1.36211" mult="2" fl="3" tl="2"/>
 		<gamma energy="43.81" id="2" intensity="0.25" iccTotal="1.19" iccK="0" iccL1="0.238714" iccL2="0.310828" iccL3="0.339031" mult="2" fl="3" tl="1"/>
@@ -662611,7 +662620,6 @@
 		<beta energy="168.23" intensity="0.01" logFT="7.6"/>
 		<beta energy="330" intensity="0.05" logFT="8.1"/>
 		<beta energy="401.00" forbiddenness="1u" intensity="2.0000E-02" logFT="8.500"/>
-		<beta energy="401" forbiddenness="1u" intensity="0.02" logFT="8.5"/>
 		<xray energy="12.377" intensity="0.0129" assignment="Ll" l1intensity="0.0141" l2intensity="0.00498" l3intensity="0.0246"/>
 		<xray energy="14.414" intensity="0.0202" assignment="La2" l1intensity="0.022" l2intensity="0.00778" l3intensity="0.0383"/>
 		<xray energy="14.62" intensity="0.18" assignment="La1" l1intensity="0.197" l2intensity="0.0695" l3intensity="0.342"/>
@@ -664282,6 +664290,7 @@
 		<xray energy="22.836" intensity="0.0044" assignment="Lg6" l1intensity="0.000919" l2intensity="0.0184"/>
 	</transition>
 	<transition branchRatio="0.00459" child="Np238" mode="a" parent="Am242m">
+		<!-- data fix 2026-12-02: alpha 4251.67 keV set to 5251.67 keV, ENSDF's group with hindrance factor 6300 and at most 0.04 % (the record was 1000 keV low). -->
 		<gamma energy="26.32" intensity="0.0136" iccTotal="333" iccK="0" iccL1="168.098" iccL2="50.0166" iccL3="30.2064" mult="304" delta="0.097" fl="1" tl="0"/>
 		<gamma energy="49.35" id="1" intensity="0.291" iccTotal="0.82" iccK="0" iccL1="0.18983" iccL2="0.20582" iccL3="0.219186" mult="2" fl="6" tl="3">
 			<coincidentGamma id="5" intensity="0.063833995648499453" a2="-0.147984" a4="0"/>
@@ -664421,7 +664430,7 @@
 		<alpha energy="5458.58" hindrance="39000" intensity="1.4000E-03"/>
 		<alpha energy="5248.01" hindrance="220" intensity="1.1000E-02"/>
 		<alpha energy="5517.79" hindrance="1700000" intensity="6E-05"/>
-		<alpha energy="4251.67" hindrance="6300" intensity="4.0000E-04"/>
+		<alpha energy="5251.67" hindrance="6300" intensity="4.0000E-04"/>
 		<gamma energy="53.69" id="27" intensity="4.5000E-03" iccTotal="48.3" iccK="0" iccL1="19.7982" iccL2="9.82422" iccL3="6.25968" mult="304" delta="0.271" fl="14" tl="9">
 			<coincidentGamma id="28" intensity="0.172276" a2="-0.0737629" a4="0"/>
 			<coincidentGamma id="26" intensity="0.00885239"/>
@@ -666609,6 +666618,7 @@
 		<electronCapture energy="7.5" intensity="1.0000E+00" logFT="7.3" ecK="0" ecL="0" lvl="0"/>
 	</transition>
 	<transition branchRatio="0.9971" child="Pu239" mode="a" parent="Cm243">
+		<!-- data fix 2026-12-02: one alpha record (6066.2 keV) was listed twice, the copy identical, so alphas summed to 1.022 per decay; the copy was removed (1.007; ENSDF 1.007). -->
 		<gamma energy="4.2" intensity="0" iccTotal="32.77" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="2" fl="11" tl="10">
 			<coincidentGamma id="14" intensity="0.00090468241875082023"/>
 			<coincidentGamma id="12" intensity="0.00046967644135147385"/>
@@ -666821,7 +666831,6 @@
 		<alpha energy="5991.8" hindrance="211" intensity="0.057"/>
 		<alpha energy="6010" hindrance="1350" intensity="0.011"/>
 		<alpha energy="6058" hindrance="559" intensity="0.047"/>
-		<alpha energy="6066.2" hindrance="1920" intensity="0.015"/>
 		<alpha energy="6066.2" hindrance="1920" intensity="0.015"/>
 		<gamma energy="57.3" intensity="0.0008" iccTotal="28.6" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="304" fl="10" tl="8">
 			<coincidentGamma id="3" intensity="0.0108733" a2="0.047619" a4="0"/>
@@ -667462,6 +667471,7 @@
 		<!-- cascade-match: 3 SD gammas with I=0 (not emitted, suppressed); -->
 	</transition>
 	<transition branchRatio="0.0012" child="Am241" mode="a" parent="Bk245">
+		<!-- data fix 2026-12-02: three alpha records (6258.00, 6308.00, 6348.00 keV) were listed twice, the copies identical, so alphas summed to 1.32 per decay; the copies were removed (1; ENSDF 1). -->
 		<gamma energy="41.176" intensity="0" iccTotal="295" iccK="0" iccL1="48.2325" iccL2="92.6005" iccL3="74.871" mult="304" delta="0.486" fl="1" tl="0"/>
 		<gamma energy="165.5" id="1" intensity="0.07" iccTotal="0.1635" iccK="0.125535" iccL1="0.0159151" iccL2="0.00733134" iccL3="0.00528268" mult="2" fl="4" tl="1"/>
 		<gamma energy="195" intensity="0.01" iccTotal="0.1123" iccK="0.0869763" iccL1="0.0112412" iccL2="0.00462788" iccL3="0.00316911" mult="2" fl="6" tl="1"/>
@@ -667486,9 +667496,6 @@
 		<alpha energy="6258.00" hindrance="2210" intensity="1.5000E-02"/>
 		<alpha energy="6308.00" hindrance="430" intensity="1.5000E-01"/>
 		<alpha energy="6348.00" hindrance="600" intensity="1.5500E-01"/>
-		<alpha energy="6258" hindrance="2210" intensity="0.015"/>
-		<alpha energy="6308" hindrance="430" intensity="0.15"/>
-		<alpha energy="6348" hindrance="600" intensity="0.155"/>
 		<xray energy="12.377" intensity="6E-06" assignment="Ll" l1intensity="0.0141" l2intensity="0.00498" l3intensity="0.0246"/>
 		<xray energy="14.414" intensity="9E-06" assignment="La2" l1intensity="0.022" l2intensity="0.00778" l3intensity="0.0383"/>
 		<xray energy="14.62" intensity="8E-05" assignment="La1" l1intensity="0.197" l2intensity="0.0695" l3intensity="0.342"/>
@@ -667661,6 +667668,7 @@
 		<levelFeed lvl="0" probability="1" q="123.6"/>
 	</transition>
 	<transition branchRatio="1.45E-05" child="Am245" mode="a" parent="Bk249">
+		<!-- data fix 2026-12-02: one alpha record (5437.10 keV) was listed twice, the copy identical, so alphas summed to 1.04 per decay; the copy was removed (0.992; ENSDF 1). -->
 		<!-- xray-basis: Am L x-rays per parent decay 7.831e-08 (the 2019 per-parent copy; each list is it divided by 1.45e-05, the summed branchRatio of the transitions into Am carrying it; xray_plan.py: nearer the agreed reference (iaea~endf 9.059e-08) than the list as it was) -->
 		<!-- xray-basis: Am K x-rays per parent decay 1.4039e-07 (the 2019 per-parent copy; each list is it divided by 1.45e-05, the summed branchRatio of the transitions into Am carrying it; xray_plan.py: nearer the agreed reference (iaea~endf 1.273e-07) than the list as it was) -->
 		<gamma energy="327.2" intensity="0.012" iccTotal="0.85" iccK="0.657135" iccL1="0.116535" iccL2="0.024429" iccL3="0.00358955" mult="304" delta="0.5" fl="13" tl="0"/>
@@ -667674,7 +667682,6 @@
 		<alpha energy="5389.70" hindrance="21" intensity="1.6000E-01"/>
 		<alpha energy="5416.60" hindrance="6.7" intensity="7.4800E-01"/>
 		<alpha energy="5437.10" hindrance="137" intensity="4.8000E-02"/>
-		<alpha energy="5437.1" hindrance="137" intensity="0.048"/>
 		<gamma energy="307.50" intensity="2.2000E-03"/>
 		<xray energy="12.377" intensity="0.0001586" assignment="Ll" l1intensity="0.0141" l2intensity="0.00498" l3intensity="0.0246"/>
 		<xray energy="14.414" intensity="0.0002483" assignment="La2" l1intensity="0.022" l2intensity="0.00778" l3intensity="0.0383"/>
@@ -667716,6 +667723,7 @@
 	</transition>
 	<transition branchRatio="4.76E-10" mode="sf" parent="Bk249"/>
 	<transition branchRatio="1" child="Cf250" mode="b-" parent="Bk250">
+		<!-- data fix 2026-12-02: two beta records (1737.28, 1780.00 keV) were listed twice, the copies identical or with the energy written differently, so betas summed to 1.099 per decay; the copies were removed (1.001; ENSDF 1.001). -->
 		<gamma energy="34.33" id="0" intensity="9.9E-09" iccTotal="740" iccK="0" iccL1="120.028" iccL2="231.324" iccL3="186.554" mult="304" delta="0.42" fl="6" tl="5">
 			<coincidentGamma id="16" intensity="0.44731610337972166" a2="-0.0639238" a4="0"/>
 			<coincidentGamma id="1" intensity="0.00015649149922720247"/>
@@ -667914,8 +667922,6 @@
 		<beta energy="1638.12" forbiddenness="1u" intensity="3.5000E-03" logFT="10.600"/>
 		<beta energy="1737.28" intensity="4.9000E-02" logFT="8.700"/>
 		<beta energy="1780.00" forbiddenness="1u" intensity="4.9000E-02" logFT="9.700"/>
-		<beta energy="1737.279" intensity="0.049" logFT="8.7"/>
-		<beta energy="1780" forbiddenness="1u" intensity="0.049" logFT="9.7"/>
 		<gamma energy="586.43" intensity="6.3000E-05" iccTotal="0.24" iccK="0.18156" iccL1="0.033192" iccL2="0.0092472" iccL3="0.00114264" mult="304" fl="43" tl="11">
 			<coincidentGamma id="1" intensity="0.000772798"/>
 			<coincidentGamma id="4" intensity="0.00811955"/>
@@ -668178,6 +668184,7 @@
 	</transition>
 	<transition branchRatio="2.90E-05" mode="sf" parent="Cf248"/>
 	<transition branchRatio="1" child="Cm245" mode="a" parent="Cf249">
+		<!-- data fix 2026-12-02: two alpha records (6139.30, 6193.80 keV) were listed twice, the copies identical, so alphas summed to 1.036 per decay; the copies were removed (0.9978; ENSDF 1). -->
 		<gamma energy="37.54" id="0" intensity="0.00014784" iccTotal="1.794" iccK="0" iccL1="0.306415" iccL2="0.479716" iccL3="0.548426" mult="2" fl="9" tl="6">
 			<coincidentGamma id="8" intensity="0.0186866"/>
 			<coincidentGamma id="16" intensity="0.0293647"/>
@@ -668409,8 +668416,6 @@
 		<alpha energy="6071.90" hindrance="10800" intensity="3.4600E-03"/>
 		<alpha energy="6139.30" hindrance="6090" intensity="1.3300E-02"/>
 		<alpha energy="6193.80" hindrance="6150" intensity="2.4600E-02"/>
-		<alpha energy="6139.3" hindrance="6090" intensity="0.0133"/>
-		<alpha energy="6193.8" hindrance="6150" intensity="0.0246"/>
 		<xray energy="12.633" intensity="0.0058" assignment="Ll" l1intensity="0.0147" l2intensity="0.00514" l3intensity="0.0257"/>
 		<xray energy="14.746" intensity="0.0089" assignment="La2" l1intensity="0.0225" l2intensity="0.00784" l3intensity="0.0392"/>
 		<xray energy="14.961" intensity="0.08" assignment="La1" l1intensity="0.201" l2intensity="0.07" l3intensity="0.35"/>
@@ -668490,6 +668495,7 @@
 	</transition>
 	<transition branchRatio="0.00077" mode="sf" parent="Cf250"/>
 	<transition branchRatio="1" child="Cm247" mode="a" parent="Cf251">
+		<!-- data fix 2026-12-02: one alpha record (6078.00 keV) was listed twice, the copy identical, so alphas summed to 1.045 per decay; the copy was removed (1.019; ENSDF 1.019). -->
 		<gamma energy="38.48" id="0" intensity="0.00038" iccTotal="180" iccK="0" iccL1="71.262" iccL2="37.116" iccL3="24.66" mult="304" delta="0.21" fl="5" tl="4">
 			<coincidentGamma id="4" intensity="0.00121415"/>
 			<coincidentGamma id="10" intensity="0.00148869" a2="-0.0473366" a4="3.48277E-05"/>
@@ -668588,7 +668594,6 @@
 		<alpha energy="5946" hindrance="4500" intensity="0.006"/>
 		<alpha energy="6017.00" hindrance="512" intensity="1.2500E-01"/>
 		<alpha energy="6078.00" hindrance="5100" intensity="2.6000E-02"/>
-		<alpha energy="6078" hindrance="5100" intensity="0.026"/>
 		<xray energy="12.633" intensity="0.015" assignment="Ll" l1intensity="0.0147" l2intensity="0.00514" l3intensity="0.0257"/>
 		<xray energy="14.746" intensity="0.023" assignment="La2" l1intensity="0.0225" l2intensity="0.00784" l3intensity="0.0392"/>
 		<xray energy="14.961" intensity="0.21" assignment="La1" l1intensity="0.201" l2intensity="0.07" l3intensity="0.35"/>
@@ -670305,6 +670310,7 @@
 		<levelFeed lvl="0" probability="1" q="1091.6"/>
 	</transition>
 	<transition branchRatio="1" child="Bk250" mode="a" parent="Es254">
+		<!-- data fix 2026-12-02: one alpha record (6512.00 keV) was listed twice, the copy identical, so alphas summed to 0.9973 per decay; the copy was removed (0.9973; ENSDF 0.9972). -->
 		<gamma energy="1.12" intensity="0" iccTotal="57.13" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="2" fl="2" tl="1"/>
 		<gamma energy="8" intensity="0" iccTotal="1.3E+06" iccK="0" iccL1="0" iccL2="0" iccL3="0" mult="4" fl="5" tl="3"/>
 		<gamma energy="34.4" intensity="0.3" iccTotal="1800" iccK="0" iccL1="81.828" iccL2="656.1" iccL3="564.3" mult="3" fl="1" tl="0"/>
@@ -670378,7 +670384,6 @@
 		<alpha energy="6476.00" hindrance="2190" intensity="2.3000E-03"/>
 		<alpha energy="6478.00" hindrance="2190" intensity="5.0000E-04"/>
 		<alpha energy="6512.00" hindrance="130000" intensity="5.0000E-05"/>
-		<alpha energy="6512" hindrance="130000" intensity="5E-05"/>
 		<xray energy="12.89" intensity="0.026" assignment="Ll" l1intensity="0.0151" l2intensity="0.00528" l3intensity="0.0267"/>
 		<xray energy="15.082" intensity="0.038" assignment="La2" l1intensity="0.0225" l2intensity="0.0079" l3intensity="0.0399"/>
 		<xray energy="15.308" intensity="0.34" assignment="La1" l1intensity="0.201" l2intensity="0.0705" l3intensity="0.356"/>
@@ -670560,19 +670565,20 @@
 	</transition>
 	<transition branchRatio="0.00076" child="Cf254" mode="ec" parent="Es254m2"/>
 	<transition branchRatio="0.92" child="Fm255" mode="b-" parent="Es255">
+		<!-- data fix 2026-12-02: one beta record (290.00 keV) was listed twice, the copy identical, so betas summed to 2 per decay; the copy was removed (1; ENSDF 1). -->
 		<gamma energy="60" intensity="0"/>
 		<gamma energy="120" intensity="0"/>
 		<beta energy="290.00" intensity="1.0000E+00" logFT="7.300"/>
-		<beta energy="290" intensity="1" logFT="7.3"/>
 		<!-- cascade-match: 2 SD gammas with I=0 (not emitted, suppressed); -->
 		<!-- cascade-feed: omitted(record-sum-closure). -->
 	</transition>
 	<transition branchRatio="0.08" child="Bk251" mode="a" parent="Es255">
+		<!-- data fix 2026-12-02: the 5 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 1.877 per decay; replaced by the 5 records of ENSDF 255ES A DECAY (23NDS 202305): energies, intensities and hindrance factors (alphas now 1 per decay, as ENSDF; the library's 6401.40 keV main group is 6306 keV in ENSDF). -->
 		<gamma energy="269.1" intensity="0" iccTotal="0.05636" iccK="0.0439101" iccL1="0.00598543" iccL2="0.00211519" iccL3="0.00124725" mult="2" fl="5" tl="0"/>
-		<alpha energy="6213.00" hindrance="24" intensity="2.5000E-02"/>
-		<alpha energy="6266.50" hindrance="11" intensity="9.8000E-02"/>
-		<alpha energy="6401.40" hindrance="1.8" intensity="8.7700E-01"/>
-		<alpha energy="6301" hindrance="1.8" intensity="0.877"/>
+		<alpha energy="6070" intensity="0"/>
+		<alpha energy="6219" hindrance="24" intensity="0.025"/>
+		<alpha energy="6267" hindrance="11" intensity="0.098"/>
+		<alpha energy="6306" hindrance="1.8" intensity="0.877"/>
 		<alpha energy="6339" intensity="0"/>
 		<!-- cascade-match: G4-listed-not-in-SD[keV]: 233.60(rI=100); -->
 		<levelFeed lvl="2" probability="0.877" q="6400.8"/>
@@ -673016,11 +673022,14 @@
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="0.67" child="Lr254" mode="a" parent="Db258">
-		<alpha energy="9008" hindrance="117" intensity="0.05"/>
-		<alpha energy="9078" hindrance="34" intensity="0.28"/>
-		<alpha energy="9299.00" hindrance="513" intensity="8.0000E-02"/>
-		<alpha energy="9196" hindrance="32" intensity="0"/>
-		<alpha energy="9299" hindrance="513" intensity="0.08"/>
+		<alpha energy="9014" hindrance="117" intensity="0.05"/>
+		<alpha energy="9089" hindrance="34" intensity="0.28"/>
+		<alpha energy="9109" intensity="0"/>
+		<alpha energy="9134" intensity="0"/>
+		<alpha energy="9166" intensity="0.59"/>
+		<alpha energy="9280" hindrance="513" intensity="0.08"/>
+		<alpha energy="9353" intensity="0"/>
+		<!-- data fix 2026-12-02: the 5 alpha records were an older evaluation than ENSDF's, one of them listed twice, and alphas summed to 0.49 per decay; replaced by the 7 records of ENSDF 258DB A DECAY (4.3 S) (19NDS 201902): energies, intensities and hindrance factors (alphas now 1 per decay, as ENSDF; ENSDF gives 9166 keV as at most 59 %, the rest of the decay). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.34" mode="sf" parent="Db258"/>
@@ -673109,9 +673118,8 @@
 		<!-- cascade-feed: omitted(parent-block-not-physically-identified). -->
 	</transition>
 	<transition branchRatio="0.38" child="Db257" mode="a" parent="Bh261">
-		<alpha energy="10400.00" hindrance="32" intensity="1.0000E+00"/>
-		<alpha energy="10100" hindrance="6" intensity="0.4"/>
-		<alpha energy="10400" hindrance="32" intensity="0.4"/>
+		<alpha energy="10000" intensity="1"/>
+		<!-- data fix 2026-12-02: the 3 alpha records were an older evaluation than ENSDF's, with groups listed twice at another energy or normalization, and alphas summed to 1.8 per decay; replaced by the one record of ENSDF 261BH A DECAY (13NDS 201309): energies, intensities and hindrance factors (alphas now 1 per decay, as ENSDF; ENSDF gives one approximate line, 10.0 MeV, to the 600 keV level, and no hindrance factor). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="0.1" mode="sf" parent="Bh261"/>
@@ -673173,16 +673181,16 @@
 	<transition branchRatio="0.015" mode="sf" parent="Hs264"/>
 	<transition branchRatio="1" child="Sg261" mode="a" parent="Hs265">
 		<alpha energy="10301.00" hindrance="4" intensity="9.0000E-01"/>
-		<alpha energy="10301" hindrance="4" intensity="0.9"/>
 		<alpha energy="10371" intensity="0"/>
 		<alpha energy="10426" intensity="0"/>
+		<!-- data fix 2026-12-02: one alpha record (10301.00 keV) was listed twice, the copy identical, so alphas summed to 1.8 per decay; the copy was removed (0.9; ENSDF gives one alpha line, 10399 keV, and no intensities). -->
 		<!-- cascade-feed: omitted(mode-branch-closure). -->
 	</transition>
 	<transition branchRatio="1" child="Sg261" mode="a" parent="Hs265m">
 		<alpha energy="10572.00" hindrance="9" intensity="6.3000E-01"/>
 		<alpha energy="10517" intensity="0"/>
-		<alpha energy="10572" hindrance="9" intensity="0.63"/>
 		<alpha energy="10726" intensity="0"/>
+		<!-- data fix 2026-12-02: one alpha record (10572.00 keV) was listed twice, the copy identical, so alphas summed to 1.26 per decay; the copy was removed (0.63; ENSDF gives one alpha line, 10538 keV, and no intensities). -->
 		<levelFeed lvl="3" probability="1" q="10614"/>
 	</transition>
 	<transition branchRatio="0.09" mode="sf" parent="Hs265m"/>
