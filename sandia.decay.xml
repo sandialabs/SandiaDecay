@@ -655890,6 +655890,7 @@
 	</transition>
 	<transition branchRatio="1.64E-11" mode="sf" parent="U234"/>
 	<transition branchRatio="1" child="Th231" mode="a" parent="U235">
+		<!-- 2026-12 review: 163.357 keV 0.0508 -> 0.0493.  The evaluated value (ENSDF NDS 185 (2022) 5.07(7) %, I(gamma) 8.87(7) per 185.7 keV = 100; DDEP 5.08(3) %) is the unresolved doublet with Th-231 163.105 keV (0.158 % in this library, DDEP 0.156(5) %), which is also listed, so HPGe fits counted about 3 % of the peak twice: neither evaluation subtracts it, its most precise inputs besides 2017Le03 (1984He12 8.95(7), 1996Ru11 8.90(9), 2018Ma03 8.99(14), 1983Ol01 9.04(14)) match the doublet sum (8.90) rather than U-235 alone (8.62), while 2017Le03 (LNHB) gives 8.57(12).  LANL micro-cal HEU/LEU standards (about 73 eV FWHM) resolve the two lines 251 eV apart: area(163.105)/area(163.356) = 2.9-3.0 %, I(163.356)/I(185.71) = 0.0860-0.0864, and against the U-235 143.8-205.3 keV lines 163.356 keV reads 0.968-0.982 x 5.08 % over efficiency-curve forms; 5.08 % - 0.156 % = 4.924 %.  The coincidence fractions to 163.357 keV are scaled by 0.97272, the change in its share of the 205.3 keV level (I(gamma)/TI 0.0508/0.74661 -> 0.0493/0.74488). -->
 		<!-- 2026-10 review: 240.88 keV 7.5E-04 (= DDEP 0.074(4) %) -> 6.8E-04 (ENSDF NDS 185 (2022) 0.068(4) %) - LANL micro-cal HEU standards read 0.918(16) x 7.5E-04 with Ra-224 240.986 keV (U-232 chain, present in the NBL HEU materials) resolved; IDB HPGe sets 0.93-0.98 once Ra-224 is modeled (it had inflated SGD to 1.05). -->
 		<!-- 2026-10 review: the 72.70 keV line (3.09E-03; ENSDF 72.7(2), DDEP 1.16E-03) removed - IDB planar HPGe (8 items) and LANL micro-cal HEU standards give I(72.70) consistent with zero (planar -0.03..+0.015 %), the 72.7 keV peak being Th-231 72.751 keV plus Pb K-alpha2; ENSDF's placement 277.60 -> 205.31 keV implies 72.29 keV and its flux exceeds the 277.6 keV level's feeding. -->
 		<!-- 2026-10 review: 75.02 -> 74.67 keV (LANL micro-cal: 74.664-74.691 keV, 5.2-6.1E-04 per decay, nothing at 74.94 keV beyond Pb K-alpha1; ENSDF/DDEP 74.94(4) keV) and 109.176 -> 109.182 keV (micro-cal relative to the Th K-N3 / K-O2,3 x-rays of the same decays; ENSDF 109.176(31), DDEP 109.19(7)). -->
@@ -655904,7 +655905,7 @@
 		</gamma>
 		<gamma energy="31.6" id="1" intensity="0.00017" iccTotal="110.7" iccK="0" iccL1="74.479" iccL2="8.59364" iccL3="0.529367" mult="3" fl="8" tl="5">
 			<coincidentGamma id="34" intensity="0.0671036" a2="0.05" a4="0"/>
-			<coincidentGamma id="26" intensity="0.0680411" a2="-0.0666667" a4="0"/>
+			<coincidentGamma id="26" intensity="0.0661853" a2="-0.0666667" a4="0"/>
 			<coincidentGamma id="17" intensity="0.0206266" a2="0.0233333" a4="0"/>
 			<coincidentGamma id="59" intensity="0.00713896" a2="0.05" a4="0"/>
 			<coincidentGamma id="4" intensity="0.000641206"/>
@@ -655942,7 +655943,7 @@
 			<coincidentGamma id="56" intensity="0.0070441" a2="-0.0666667" a4="0"/>
 			<coincidentGamma id="34" intensity="0.0180442"/>
 			<coincidentGamma id="4" intensity="0.000545887"/>
-			<coincidentGamma id="26" intensity="0.0182963"/>
+			<coincidentGamma id="26" intensity="0.0177973"/>
 			<coincidentGamma id="12" intensity="0.000408689"/>
 			<coincidentGamma id="5" intensity="0.000231591"/>
 			<coincidentGamma id="1" intensity="0.000115795"/>
@@ -655992,7 +655993,7 @@
 			<coincidentGamma id="39" intensity="0.21468441391155002" a2="-0.0503183" a4="0"/>
 			<coincidentGamma id="32" intensity="0.12022327179046802" a2="0.0178571" a4="0"/>
 		</gamma>
-		<gamma energy="163.357" id="26" intensity="0.0508" iccTotal="0.1525" iccK="0.119667" iccL1="0.0146659" iccL2="0.00567452" iccL3="0.00448045" mult="2" fl="5" tl="1">
+		<gamma energy="163.357" id="26" intensity="0.0493" iccTotal="0.1525" iccK="0.119667" iccL1="0.0146659" iccL2="0.00567452" iccL3="0.00448045" mult="2" fl="5" tl="1">
 			<coincidentGamma id="4" intensity="0.00269542" a2="-0.0589539" a4="0"/>
 		</gamma>
 		<gamma energy="182.1" intensity="0" iccTotal="0.1178" iccK="0.0928617" iccL1="0.0115409" iccL2="0.00414185" iccL3="0.00317471" mult="2" fl="14" tl="2">
@@ -656002,7 +656003,7 @@
 		</gamma>
 		<gamma energy="182.504" id="29" intensity="3.54E-03" iccTotal="2.1" iccK="1.40658" iccL1="0.24234" iccL2="0.186333" iccL3="0.086877" mult="304" fl="26" tl="5">
 			<coincidentGamma id="34" intensity="0.0671036" a2="-0.142857" a4="0"/>
-			<coincidentGamma id="26" intensity="0.0680411" a2="0.190476" a4="0"/>
+			<coincidentGamma id="26" intensity="0.0661853" a2="0.190476" a4="0"/>
 			<coincidentGamma id="17" intensity="0.0206266" a2="-0.0666667" a4="0"/>
 			<coincidentGamma id="59" intensity="0.00713896" a2="-0.142857" a4="0"/>
 			<coincidentGamma id="4" intensity="0.000641206"/>
@@ -656036,7 +656037,7 @@
 			<coincidentGamma id="30" intensity="0.661438"/>
 			<coincidentGamma id="31" intensity="0.0512816" a2="-0.133333" a4="0"/>
 			<coincidentGamma id="12" intensity="0.00488396" a2="-0.0727273" a4="0"/>
-			<coincidentGamma id="26" intensity="0.0105171"/>
+			<coincidentGamma id="26" intensity="0.0102302"/>
 			<coincidentGamma id="23" intensity="0.126737"/>
 			<coincidentGamma id="59" intensity="0.00110346"/>
 			<coincidentGamma id="60" intensity="0.00101237"/>
@@ -656053,7 +656054,7 @@
 		<gamma energy="240.88" id="39" intensity="0.00068" iccTotal="1.45" iccK="1.14681" iccL1="0.19256" iccL2="0.0313635" iccL3="0.00492565" mult="304" delta="0.3" fl="10" tl="0"/>
 		<gamma energy="246.84" intensity="0.00053" iccTotal="1.445" iccK="1.15629" iccL1="0.19363" iccL2="0.0234524" iccL3="0.00110933" mult="3" fl="30" tl="5">
 			<coincidentGamma id="34" intensity="0.0671036" a2="0.05" a4="0"/>
-			<coincidentGamma id="26" intensity="0.0680411" a2="-0.0666667" a4="0"/>
+			<coincidentGamma id="26" intensity="0.0661853" a2="-0.0666667" a4="0"/>
 			<coincidentGamma id="17" intensity="0.0206266" a2="0.0233333" a4="0"/>
 			<coincidentGamma id="59" intensity="0.00713896" a2="0.05" a4="0"/>
 			<coincidentGamma id="4" intensity="0.000641206"/>
@@ -656111,7 +656112,7 @@
 		<gamma energy="387.82" id="58" intensity="3.23E-05" iccTotal="0.0213" iccK="0.0171827" iccL1="0.00231744" iccL2="0.000493947" iccL3="0.000308637" mult="2" fl="26" tl="0"/>
 		<gamma energy="428.71" intensity="1E-05" iccTotal="0.19" iccK="0.145483" iccL1="0.024301" iccL2="0.0074404" iccL3="0.00171684" mult="301" fl="49" tl="5">
 			<coincidentGamma id="34" intensity="8.2121183416466479E-06" a2="-0.142857" a4="0"/>
-			<coincidentGamma id="26" intensity="8.3268585180768415E-06" a2="0.190476" a4="0"/>
+			<coincidentGamma id="26" intensity="8.099742E-06" a2="0.190476" a4="0"/>
 			<coincidentGamma id="17" intensity="2.5242838814642393E-06" a2="-0.0666667" a4="0"/>
 		</gamma>
 		<gamma energy="448.4" intensity="1E-05" iccTotal="0.17" iccK="0.136357" iccL1="0.02261" iccL2="0.0027149" iccL3="0.000119561" mult="3" fl="49" tl="4">
@@ -656149,7 +656150,7 @@
 			<coincidentGamma id="16" intensity="0.000359776"/>
 			<coincidentGamma id="17" intensity="0.0206266" a2="-0.0666667" a4="0"/>
 			<coincidentGamma id="23" intensity="0.117785"/>
-			<coincidentGamma id="26" intensity="0.0680411" a2="0.190476" a4="0"/>
+			<coincidentGamma id="26" intensity="0.0661853" a2="0.190476" a4="0"/>
 			<coincidentGamma id="30" intensity="0.614717"/>
 			<coincidentGamma id="34" intensity="0.0671036" a2="-0.142857" a4="0"/>
 		</gamma>
@@ -656175,7 +656176,7 @@
 			<coincidentGamma id="60" intensity="0.00101237"/>
 			<coincidentGamma id="21" intensity="0.0179079" a2="-0.133333" a4="0"/>
 			<coincidentGamma id="23" intensity="0.126737"/>
-			<coincidentGamma id="26" intensity="0.0105171"/>
+			<coincidentGamma id="26" intensity="0.0102302"/>
 			<coincidentGamma id="30" intensity="0.661438"/>
 			<coincidentGamma id="31" intensity="0.0512816" a2="0.0916667" a4="0"/>
 			<coincidentGamma id="34" intensity="0.0103721"/>

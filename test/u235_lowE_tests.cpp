@@ -80,8 +80,10 @@ int main(int argc, char** argv) {
     // --- U-235 72.70 keV removed (2026-10-08): planar HPGe and micro-cal give I(72.70) consistent with zero ---
     check(sum_in(u5, GammaParticle, 72.6, 72.72, &n) == 0.0 && n == 0, "U235: no 72.70 keV gamma");
     check(sum_in(u5, GammaParticle, 163.37, 163.39, &n) == 0.0 && n == 0, "U235: no gamma at 163.38 keV");
-    check(near(sum_in(u5, GammaParticle, 163.352, 163.362, &n), 0.0508, 1e-6) && n == 1,
-          "U235: 163.357 keV gamma, 5.08 per 100");
+    // --- U-235 163.357 keV (2026-12): the evaluated 5.07-5.08 % is the unresolved doublet with Th-231's 163.105 keV
+    //     line, which the micro-cal resolves (163.105/163.356 = 2.9-3.0 %; 163.356 reads 0.968-0.982 x 5.08 %) ---
+    check(near(sum_in(u5, GammaParticle, 163.352, 163.362, &n), 0.0493, 1e-6) && n == 1,
+          "U235: 163.357 keV gamma, 4.93 per 100");
     // --- U-235 gamma intensities (ENSDF) ---
     check(near(sum_in(u5, GammaParticle, 172.95, 173.05), 1.144e-4, 1e-3), "U235: 173.0 keV 0.01144 per 100");
     // --- U-235 182.5 keV doublet (2026-10-05): micro-cal resolves 182.504 + an unplaced 183.02 keV line (Th-231) ---
@@ -102,12 +104,22 @@ int main(int argc, char** argv) {
         check(near(sum_in(th231, GammaParticle, 183.015, 183.025, &n), 6.4e-4, 1e-6) && n == 1,
               "Th231: unplaced 183.02 keV gamma, 0.064 per 100");
         check(near(sum_in(th231, GammaParticle, 183.49, 183.50), 3.4e-4, 1e-6), "Th231: 183.495 keV unchanged");
+        check(near(sum_in(th231, GammaParticle, 163.10, 163.11, &n), 1.58e-3, 1e-6) && n == 1,
+              "Th231: 163.105 keV gamma, 0.158 per 100");
+        check(near(sum_in(u5, GammaParticle, 163.0, 163.5) + sum_in(th231, GammaParticle, 163.0, 163.5), 0.05088, 1e-6),
+              "163.357 + 163.105 keV = 5.088 per 100 (evaluated unresolved 5.08(3))");
         check(near(sum_in(u5, GammaParticle, 182.4, 182.6) + sum_in(th231, GammaParticle, 183.0, 183.05), 4.18e-3, 1e-6),
               "182.504 + 183.02 keV = 0.418 per 100 (evaluated unresolved 0.411(15))");
         // the placed 182.504 keV line keeps its cascade data; the unplaced line has none (full/min XML only)
         for (const SandiaDecay::RadParticle& p : u5->products)
-          if (p.type == GammaParticle && std::fabs(p.energy - 182.504) < 0.001 && file.find("nocoinc") == std::string::npos)
+          if (p.type == GammaParticle && std::fabs(p.energy - 182.504) < 0.001 && file.find("nocoinc") == std::string::npos) {
             check(!p.coincidences.empty(), "U235: 182.504 keV keeps its coincidences");
+            // 182.504 keV feeds the 205.3 keV level, which emits 163.357 keV in 0.0493 of its 0.74488 per decay (TI)
+            double p163 = -1.0;
+            for (const SandiaDecay::CoincidenceData& c : p.coincidences)
+              if (std::fabs(u5->products[c.first].energy - 163.357) < 0.001) p163 = c.second;
+            check(near(p163, 0.0661853, 1e-3), "U235: P(163.357 | 182.504 keV) = 0.06619 (was 0.06804 at 5.08 %)");
+          }
         for (const SandiaDecay::RadParticle& p : th231->products)
           if (p.type == GammaParticle && std::fabs(p.energy - 183.02) < 0.001)
             check(p.coincidences.empty(), "Th231: 183.02 keV has no coincidences (unplaced)");
