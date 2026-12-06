@@ -37,7 +37,11 @@ def pair_cost(lg, p, g4levels):
   if p.photon and lg.intensity > 0:
     cost += min(15.0, 1.5 * math.log(lg.intensity / p.photon) ** 2)
   elif lg.intensity > 0 and not p.photon:
-    cost += 3.0
+    # A placement without an ENSDF intensity (uncertain, unobserved or unquantified) may be a weak
+    # library line, but is unlikely to be a strong one: Ag-105's 344.52 keV line (0.41 per decay) took
+    # the '?' 344.51 keV placement over the RI-1000 344.61 keV one on energy alone.  Only lines above
+    # 1 % per decay pay more, so near-equal weak doublets are not reshuffled by rounding.
+    cost += 3.0 + min(12.0, 1.5 * max(0.0, math.log10(lg.intensity / 1e-2)) ** 2)
   return cost
 
 

@@ -166,6 +166,13 @@ def extra_attrs(x):
 
 
 # --------------------------------------------------------------------------- references
+def emitting_its(L, c):
+  """The IT transitions of isomer c that carry radiation.  An IT with no products is an exit added so the isomer's
+  atoms reach the ground state while its parent's transitions keep its de-excitation lines (Ir-187m, I-133m2,
+  Sb-129m2; 2026-12-05): its radiation is part of the parent's, so there is no isomer share to take off."""
+  return [ct for ct in L.by_parent.get(c, []) if ct.mode == 'it' and ct.products]
+
+
 def snapshot_files(L):
   """[(z, a, 'x' | 'g')]: the IAEA CSVs `fetch` downloads for the parents of `L` (x-rays of every parent,
   gammas of every parent that feeds an IT isomer)."""
@@ -175,7 +182,7 @@ def snapshot_files(L):
     for t in ts:
       c = t.child
       if (p in L.nuc and c in L.nuc and L.nuc[c]['iso'] > 0
-          and any(ct.mode == 'it' for ct in L.by_parent.get(c, []))):
+          and emitting_its(L, c)):
         feeds_isomer.add((L.nuc[p]['z'], L.nuc[p]['a']))
   return todo + [(z, a, 'g') for z, a in sorted(feeds_isomer)]
 
@@ -249,7 +256,7 @@ class References:
       c = t.child
       if c not in self.L.nuc or self.L.nuc[c]['iso'] == 0 or self.L.nuc[c]['z'] != dz:
         continue
-      its = [ct for ct in self.L.by_parent.get(c, []) if ct.mode == 'it']
+      its = emitting_its(self.L, c)
       if not its:
         continue
       # The isomer's strongest IT photon that p's own decay does not also emit within 0.5 keV: Te-125m's

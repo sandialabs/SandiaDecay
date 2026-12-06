@@ -21,7 +21,8 @@ ELEMENTS = ('n H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn 
 SYM2Z = {s.upper(): z for z, s in enumerate(ELEMENTS)}
 
 # SandiaDecay mode -> ENSDF decay-mode tokens (an EC dataset covers beta-plus too).
-SD_MODES = {'b-': ('B-',), 'ec': ('EC', 'B+'), 'b+': ('EC', 'B+'), 'a': ('A',), 'it': ('IT',),
+# 'EC+B+' titles 16 datasets (Zn-65, Br-76, Ga-65 ...).
+SD_MODES = {'b-': ('B-',), 'ec': ('EC', 'B+', 'EC+B+'), 'b+': ('EC', 'B+', 'EC+B+'), 'a': ('A',), 'it': ('IT',),
             'b-n': ('B-N',)}
 
 
@@ -124,6 +125,17 @@ class Index:
       if scored:
         scored.sort(key=lambda x: x[0])
         best = [d for s, d in scored if s - scored[0][0] < 1e-9]
-        return max(best, key=lambda d: sum(len(lv.gammas) for lv in d.ds.levels))
+        return max(best, key=_preference)
       return None
-    return max(cands, key=lambda d: sum(len(lv.gammas) for lv in d.ds.levels))
+    return max(cands, key=_preference)
+
+
+def _preference(d):
+  """Tie-break between datasets for one parent state: a single-source dataset over a mixed one (titles such as
+  '(4.8 H+24.3 M)' or 'MIXED SOURCE', whose parent record names only one of the states; La-132, In-108,
+  Sb-132, Tc-94), then a normalized one (an N record), then the most gammas."""
+  m = re.search(r'\(([^)]*)\)', d.dsid)          # the first parenthesis: the half-life(s), not a J such as '(5+)'
+  hl = re.sub(r'E\+\d', 'E', m.group(1)) if m is not None else ''    # an exponent ('1.2E+3 S') is not a second state
+  mixed = 'MIXED' in d.dsid or ' + ' in d.dsid or '+' in hl
+  normalized = any(ln[5:8] == '  N' for ln in d.lines)
+  return (not mixed, normalized, sum(len(lv.gammas) for lv in d.ds.levels))

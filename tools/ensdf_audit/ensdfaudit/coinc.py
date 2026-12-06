@@ -161,7 +161,7 @@ class Engine:
     return out
 
 
-def regenerate(comp, threshold=1e-6, energy_tol=0.3, lib_scale=1.0):
+def regenerate(comp, threshold=1e-6, energy_tol=0.3, lib_scale=1.0, extra_transition=None):
   """Coincidence lists for every library gamma of one transition, in the library's
   convention (following-direction P(partner | this gamma), ICC-aware, indirect
   cascades, isomers treated as prompt).
@@ -177,6 +177,8 @@ def regenerate(comp, threshold=1e-6, energy_tol=0.3, lib_scale=1.0):
   library's on ENSDF's scale: library intensities are per decay through the SandiaDecay
   transition, ENSDF's per decay through the decay mode, so lib_scale = the transition's branch
   ratio / ENSDF's BR (they differ where SandiaDecay splits a mode by child isomer).
+  `extra_transition` ({id(placement): transition intensity per branch decay}) gives flux to evaluated lines that
+  have none (no intensity in the data set, not in the library), so their level's other lines do not take it.
   """
   scaled = lambda g: g.intensity * lib_scale
   s = comp.scheme
@@ -191,8 +193,13 @@ def regenerate(comp, threshold=1e-6, energy_tol=0.3, lib_scale=1.0):
     p0 = paired.get(id(g))
     if p0 is None:
       continue
+    # Another placement shares the line only if ENSDF measured it (a RI or TI value, not a limit).
+    # A %IG beside a blank or limit RI is no measured split: At-205's uncertain 1167.81 -> 783
+    # placement of 384.61 keV carries the 369 keV line's %IG; Ir-188's uncertain 1307.9 keV
+    # ('not observed' in this decay, RI < 5.2, %IG 0.4(4)) took 73 % of the measured 1307.64 line.
     group = [p0] + [p for p in s.placements if id(p) not in taken and p.lvl_i is not None
-                    and p.lvl_f is not None and abs(p.energy - g.energy) <= energy_tol]
+                    and p.lvl_f is not None and abs(p.energy - g.energy) <= energy_tol
+                    and (p.g.ri.is_number or p.g.ti.is_number)]
     ws = [(p, p.photon or 0.0) for p in group]
     tot = sum(x for _, x in ws)
     w[id(g)] = [(p, x / tot) for p, x in ws if x > 0] if tot > 0 else [(p0, 1.0)]
@@ -212,6 +219,8 @@ def regenerate(comp, threshold=1e-6, energy_tol=0.3, lib_scale=1.0):
       for p, x in w.get(id(g), []):
         trans[id(p)] = trans.get(id(p), 0.0) + scaled(g) * x
         photon[id(p)] = 0.0
+  for k, v in (extra_transition or {}).items():
+    trans.setdefault(k, v)
   eng = Engine(s, photon=photon, transition=trans)
   gam = [g for g in comp.tr.gammas if id(g) in w and not is_e0(g)]
   out, need_id = {}, set()

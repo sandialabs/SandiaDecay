@@ -25,6 +25,10 @@ Plan format:
      {"op": "remove_transition", "tr": [...], "tr_occurrence": 1, "covered_by": 0}   # or "products": [...]
      {"op": "set_xrays", "tr": [...], "shell": "K", "old": [["Ka1", "27.472", "0.466"], ...],
       "new": [["Ka1", "27.472", "0.4661"], ...]}    # one shell's x-rays, replaced or added (xray_plan.py)
+     {"op": "set_branch_ratio", "tr": [...], "old": "1", "new": "0.086", "why": "..."}
+     {"op": "add_transition", "tr": ["Ir187m","Ir187","it"], "branchRatio": "1", "after": ["Ir187","Os187","ec"],
+      "comment": "..."}                             # a transition with no products, placed after `after`
+     {"op": "set_nuclide_attr", "nuclide": "I133m2", "attr": "halfLife", "old": "9", "new": "1.7E-07"}
    Any op may carry "tr_occurrence" to pick one of several transitions with the same key.
    ]}
 
@@ -332,6 +336,8 @@ class Editor:
     else:
       self._check(sig(tr) == [list(x) for x in op['products']],
                   'remove_transition %s: products differ from the plan' % (tr,))
+    self._check((tr.line, 'set_branch_ratio') not in self.once,
+                'remove_transition %s: the plan also sets its branch ratio' % (tr,))
     for i in range(tr.line, tr.end_line + 1):
       self.deletes.add(i)
 
@@ -472,6 +478,78 @@ class Editor:
       self.deletes.add(i)
     self.inserts.setdefault(ks[0][0], []).extend(
       '%s<xray energy="%s" relintensity="%s"/>' % (indent, e, r) for e, r in op['new'])
+
+  def op_set_branch_ratio(self, op):
+    """Set a transition's branchRatio attribute; `old` must equal its current text.  Its products are
+    untouched: they stay conditional on the transition (rescale them with set_intensity where the old
+    ratio had been folded into them)."""
+    tr = self._tr(op['tr'], op.get('tr_occurrence'))
+    self._check(tr.a.get('branchRatio') == op['old'], 'set_branch_ratio %s: expected %s, found %s' % (
+      tr, op['old'], tr.a.get('branchRatio')))
+    try:
+      ok = 0.0 <= float(op['new']) <= 1.0
+    except ValueError:
+      ok = False
+    self._check(ok, 'set_branch_ratio %s: new value %r is not a number in [0, 1]' % (tr, op['new']))
+    self._check(tr.line not in self.deletes, 'set_branch_ratio %s: the transition was removed by an earlier op' % tr)
+    key = (tr.line, 'set_branch_ratio')
+    self._check(key not in self.once, 'set_branch_ratio %s: applied twice' % tr)
+    self.once.add(key)
+    self.lines[tr.line], n = _set_attr_text(self.lines[tr.line], 'branchRatio', op['new'])
+    self._check(n == 1, 'branchRatio attribute not found')
+
+  def op_add_transition(self, op):
+    """Add a <transition> with no products, e.g. the IT exit of an isomer whose de-excitation lines its parent's
+    transitions already carry, so the isomer's atoms reach the ground state instead of piling up.  Fail-closed: parent
+    and child must be nuclides, no transition with this key may exist (in the file or earlier in the plan), and
+    branchRatio must be a number in [0, 1].  The new element goes right after the transition `after` names
+    ([parent, child, mode]; the file is not kept in nuclide order, so the plan says where).  An optional `comment`
+    becomes its only child."""
+    parent, child, mode = op['tr']
+    for s in (parent, child):
+      self._check(s in self.lib.nuclides, 'add_transition %s: no nuclide %s' % (op['tr'], s))
+    key = (parent, child, mode)
+    self._check(not any(t.key == key for t in self.lib.transitions) and key not in getattr(self, '_added', set()),
+                'add_transition %s: the transition already exists' % (op['tr'],))
+    try:
+      ok = 0.0 <= float(op['branchRatio']) <= 1.0
+    except (TypeError, ValueError):
+      ok = False
+    self._check(ok, 'add_transition %s: branchRatio %r is not a number in [0, 1]' % (op['tr'], op.get('branchRatio')))
+    anchor = self._tr(op['after'], op.get('after_occurrence'))
+    self._check(anchor.line not in self.deletes, 'add_transition %s: the anchor was removed' % (op['tr'],))
+    self._added = getattr(self, '_added', set()) | {key}
+    indent = re.match(r'^(\s*)', self.lines[anchor.line]).group(1)
+    head = '%s<transition branchRatio="%s" child="%s" mode="%s" parent="%s"' % (indent, op['branchRatio'], child, mode,
+                                                                              parent)
+    if op.get('comment'):
+      new = [head + '>', '%s\t<!-- %s -->' % (indent, op['comment'].replace('--', '- -')), indent + '</transition>']
+    else:
+      new = [head + '/>']
+    self.inserts.setdefault(anchor.end_line + 1, []).extend(new)
+
+  def op_set_nuclide_attr(self, op):
+    """Change an existing attribute of a <nuclide> element (e.g. halfLife, in seconds); `old` must equal its
+    current text."""
+    sym, attr = op['nuclide'], op['attr']
+    a = self.lib.nuclides.get(sym)
+    self._check(a is not None, 'set_nuclide_attr: no nuclide %s' % sym)
+    self._check(op.get('old') is not None and a.get(attr) == op['old'],
+                'set_nuclide_attr %s %s: expected %r, found %r' % (sym, attr, op.get('old'), a.get(attr)))
+    if attr == 'halfLife':
+      try:
+        ok = float(op['new']) > 0.0
+      except (TypeError, ValueError):
+        ok = False
+      self._check(ok, 'set_nuclide_attr %s: halfLife %r is not a positive number' % (sym, op['new']))
+    pat = re.compile(r'<nuclide\b[^>]*\bsymbol="%s"' % re.escape(sym))
+    hits = [i for i, ln in enumerate(self.lines) if pat.search(ln)]
+    self._check(len(hits) == 1, 'set_nuclide_attr %s: %d nuclide lines match' % (sym, len(hits)))
+    once = (hits[0], 'set_nuclide_attr:' + attr)
+    self._check(once not in self.once, 'set_nuclide_attr %s %s: applied twice' % (sym, attr))
+    self.once.add(once)
+    self.lines[hits[0]], n = _set_attr_text(self.lines[hits[0]], attr, op['new'])
+    self._check(n == 1, 'set_nuclide_attr %s: attribute %s not found' % (sym, attr))
 
   def op_add_transition_comment(self, op):
     """Insert an XML comment as the transition's first child (survives the enricher,

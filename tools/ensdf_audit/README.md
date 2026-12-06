@@ -55,7 +55,7 @@ python3 ensdf_audit.py report --out DIR [--rois rois.tsv] [--ages 20 1 5e6]
 
 ```
 python3 coinc_plan.py ensdf_YYMMDD.zip ../../sandia.decay.xml plan.json [--parents FILE|all] \
-    [--report links.tsv] [--apply out.xml]
+    [--report links.tsv] [--evaluable gammas.tsv] [--apply out.xml]
 ```
 
 Rebuilds the `<coincidentGamma>` lists of the transitions of the parents in `--parents` (default
@@ -74,7 +74,10 @@ a dataset: a partner id that names no product, or a link to or from a verified E
 dropped; a value above 1 is recomputed from the enricher's level scheme (fl/tl, library intensities,
 conversion coefficients; Ir-186 146.2 -> 137.2 keV was 74, now 0.34), or dropped when the two gammas are not
 both placed in one cascade.  The new lists carry no `a2`/`a4`, so run
-`enrich_cascade_data` on the result.  Running it again on its own output gives an empty plan.
+`enrich_cascade_data` on the result.  Running it again on its own output gives an empty plan.  `--evaluable`
+lists the gammas whose links it recomputes (energy text and occurrence per transition), so a later step that
+judges links on the enricher's edges can leave ENSDF's alone: a line ENSDF places twice (Br-76 1568.25 and
+1568.63 keV in one record) gets one edge but links from both placements.
 
 The 2019 lists it replaced were often off, mostly through conversion: Th-228 131.6 -> 84.4 keV was
 5.4e-5 where the 84.4 keV level gives 1/(1+alpha) = 0.045; Lu-177 208.4 -> 112.9 keV 0.032 vs 0.31;
@@ -208,8 +211,10 @@ A plan is a JSON list of operations:
 - on coincidences: `set_coinc`, `replace_coinc_list`, `drop_dangling_coinc`, `set_id` (give an id-less gamma
   an id that no product uses or references).  Link ids must name a gamma of the transition;
 - on the products of one kind (e.g. all betas): `replace_products`, asserting the current list exactly;
-- on transitions: `remove_transition` (one of several with the same parent, child and mode; it must be
-  covered by another copy, or its products asserted).  Any op takes `tr_occurrence` to pick one of them;
+- on transitions: `set_branch_ratio` (the old text asserted, the new one in [0, 1]; products stay conditional on the
+  transition, so rescale the gammas, particle records and x-rays where the old ratio was folded into them);
+  `remove_transition` (one of several with the same parent, child and mode; it must be covered by another copy, or
+  its products asserted; never one the plan also re-ratios).  Any op takes `tr_occurrence` to pick one of them;
 - on x-rays: `scale_xrays`, `set_xray_pattern`, `set_xrays` (one shell's lines, replaced or added);
 - comments: `add_transition_comment`.
 

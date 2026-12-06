@@ -231,7 +231,11 @@ class CoincPlan(unittest.TestCase):
     ops, report, counts = [], [], {}
     import collections
     counts = collections.Counter()
-    coinc_plan.plan_transition(tr, scheme.Scheme(ensdf.Dataset(TOY, 'toy'), 100), None, ops, report, counts)
+    evaluated = []
+    coinc_plan.plan_transition(tr, scheme.Scheme(ensdf.Dataset(TOY, 'toy'), 100), None, ops, report, counts,
+                               evaluated)
+    # Every placed line is evaluated, by energy text and occurrence; 150 keV (not in ENSDF) is not.
+    self.assertEqual(sorted(e[3:] for e in evaluated), [('100.0', 0), ('200.0', 0), ('200.0', 1), ('300.0', 0)])
     ed = xmledit.Editor(self.xml)
     ed.apply({'ops': ops})
     out = os.path.join(self.dir.name, 'out.xml')
@@ -271,6 +275,57 @@ class CoincPlan(unittest.TestCase):
     self.assertEqual(links[0], ['0', '0.2'])                 # kept as it was
     self.assertEqual(links[1][0], '1')
     self.assertAlmostEqual(float(links[1][1]), 0.75, places=6)
+
+  def test_a_placement_without_an_ri_takes_no_share_of_a_line(self):
+    # ENSDF also places 300 keV, uncertain and with a blank RI, from a 400 keV level to 100 keV, and still
+    # gives it a %IG (At-205 384.61 keV carries the 369 keV line's %IG).  The library's one 300 keV line
+    # is the 300 -> 0 transition: nothing follows it, so it must get no links (not 100 keV at 1/6).
+    toy = TOY[:8] + [rec('TOY    L 400.0        2+'), rec('TOY    G 300.0'.ljust(79) + '?'),
+                     rec('TOY  2 G %IG=5.0 3')] + TOY[8:]
+    sch = scheme.Scheme(ensdf.Dataset(toy, 'toy'), 100)
+    q = [p for p in sch.placements if p.g.q == '?']
+    self.assertEqual([(p.ei, p.ef) for p in q], [(400.0, 100.0)])
+    self.assertAlmostEqual(q[0].photon, 0.05)         # the %IG is read; it must not split the line
+    tr = sdxml.Library(self.xml).transitions[0]
+    ops = []
+    coinc_plan.plan_transition(tr, sch, None, ops, [], collections.Counter())
+    self.assertEqual([o for o in ops if o['op'] == 'replace_coinc_list' and o['energy'] == '300.0'], [])
+    top = {i: float(p) for i, p in [o for o in ops if o['op'] == 'replace_coinc_list'
+                                    and o['energy'] == '200.0' and o.get('occurrence') == 1][0]['links']}
+    self.assertAlmostEqual(top['2'], 0.25, places=6)   # the 500 -> 300 cascade is unchanged
+    # A measured transition intensity (TI, no RI) does share the line: 0.05 of 0.15 goes to 400 -> 100.
+    toy[9] = rec(('TOY    G 300.0'.ljust(55) + '0.0').ljust(64) + '5.0')
+    del toy[10]
+    ops = []
+    coinc_plan.plan_transition(tr, scheme.Scheme(ensdf.Dataset(toy, 'toy'), 100), None, ops, [],
+                               collections.Counter())
+    links = [o for o in ops if o['op'] == 'replace_coinc_list' and o['energy'] == '300.0'][0]['links']
+    self.assertEqual(links[0][0], '0')
+    self.assertAlmostEqual(float(links[0][1]), 0.5 / 3, places=6)
+
+  def test_adopted_share_gives_an_unmeasured_line_its_flux(self):
+    # The 500 keV level also emits 400 keV (to 100 keV) with no intensity in the data set, and a 150 keV line feeds
+    # it.  Without flux for 400 keV, 200 keV looks like the level's whole decay (La-132 1944.4 keV, 816.6 keV).
+    toy = TOY + [rec('TOY    G 400.0'), rec('TOY    L 650.0'),
+                 rec('TOY    G 150.0        50.0          E2                     0.0')]
+    tr = sdxml.Library(self.xml).transitions[0]
+
+    def links(shares):
+      saved, coinc_plan.ADOPTED_SHARES = coinc_plan.ADOPTED_SHARES, shares
+      try:
+        ops = []
+        coinc_plan.plan_transition(tr, scheme.Scheme(ensdf.Dataset(toy, 'toy'), 100), None, ops, [],
+                                   collections.Counter())
+      finally:
+        coinc_plan.ADOPTED_SHARES = saved
+      return {i: float(p) for i, p in [o for o in ops if o['op'] == 'replace_coinc_list'
+                                       and o['energy'] == '150.0'][0]['links']}
+    self.assertAlmostEqual(links({})['1'], 0.75, places=6)
+    # Adopted 400 : 200 keV = 3 : 1, so 200 keV takes a quarter: 0.25 x 0.75 to the 300 -> 100 keV line, and the
+    # 100 keV photon (alpha 1) 0.25 x 0.75 x 0.5 + 0.75 x 0.5.
+    shared = links({tuple(tr.key): {'400.0': {'400.0': 300.0, '200.0': 100.0}}})
+    self.assertAlmostEqual(shared['1'], 0.1875, places=6)
+    self.assertAlmostEqual(shared['0'], 0.46875, places=6)
 
   def test_split_transition_uses_one_intensity_scale(self):
     # The transition carries half the decay mode, so its intensities are twice the per-mode ones; the
@@ -372,6 +427,135 @@ class XmleditChildren(unittest.TestCase):
       with self.assertRaises(xmledit.EditError):     # a link to an id that names no gamma
         xmledit.Editor(path).apply({'ops': [{'op': 'replace_coinc_list', 'tr': tr, 'energy': '300.0',
                                              'links': [['42', '0.5']]}]})
+
+
+class SetBranchRatio(unittest.TestCase):
+  XML = """<?xml version="1.0"?>
+<document xmlns="sandia.decay.xsd">
+	<transition branchRatio="1" child="B" mode="ec" parent="A">
+		<gamma energy="100" intensity="0.5"/>
+	</transition>
+</document>"""
+
+  def test_sets_and_asserts(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = os.path.join(tmp, 'x.xml')
+      with open(path, 'w') as f:
+        f.write(self.XML)
+      ed = xmledit.Editor(path)
+      with self.assertRaises(xmledit.EditError):
+        ed.apply({'ops': [{'op': 'set_branch_ratio', 'tr': ['A', 'B', 'ec'], 'old': '0.5', 'new': '0.086'}]})
+      ed = xmledit.Editor(path)
+      ed.apply({'ops': [{'op': 'set_branch_ratio', 'tr': ['A', 'B', 'ec'], 'old': '1', 'new': '0.086'}]})
+      ed.write(path)
+      ET.parse(path)
+      t = sdxml.Library(path).transition('A', 'B', 'ec')
+      self.assertEqual(t.br, 0.086)
+      self.assertEqual([g.a['intensity'] for g in t.gammas], ['0.5'])
+
+  def test_refuses_bad_plans(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = os.path.join(tmp, 'x.xml')
+      with open(path, 'w') as f:
+        f.write(self.XML)
+      sbr = {'op': 'set_branch_ratio', 'tr': ['A', 'B', 'ec'], 'old': '1', 'new': '0.5'}
+      rm = {'op': 'remove_transition', 'tr': ['A', 'B', 'ec'], 'tr_occurrence': 0,
+            'products': [['gamma', '100', '0.5']]}
+      for ops in ([sbr, dict(sbr)],                       # applied twice
+                  [dict(sbr, new='1.5')], [dict(sbr, new='x')],   # not a branch ratio
+                  [rm, sbr], [sbr, rm]):                  # a transition the plan also removes
+        ed = xmledit.Editor(path)
+        with self.assertRaises(xmledit.EditError, msg=str(ops)):
+          ed.apply({'ops': ops})
+
+
+class AddTransitionAndNuclideAttr(unittest.TestCase):
+  XML = """<?xml version="1.0"?>
+<document xmlns="sandia.decay.xsd">
+	<nuclide atomicNumber="1" halfLife="9" isomerNumber="2" massNumber="10" symbol="Am2"/>
+	<nuclide atomicNumber="1" halfLife="5" isomerNumber="1" massNumber="10" symbol="Am"/>
+	<nuclide atomicNumber="1" halfLife="INF" isomerNumber="0" massNumber="10" symbol="A"/>
+	<transition branchRatio="1" child="A" mode="it" parent="Am">
+		<gamma energy="100" intensity="0.5"/>
+	</transition>
+	<transition branchRatio="1" child="B" mode="a" parent="C"/>
+</document>"""
+
+  def _path(self, tmp):
+    path = os.path.join(tmp, 'x.xml')
+    with open(path, 'w') as f:
+      f.write(self.XML)
+    return path
+
+  def test_adds_after_the_anchor_and_sets_the_half_life(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = self._path(tmp)
+      ed = xmledit.Editor(path)
+      ed.apply({'ops': [
+        {'op': 'add_transition', 'tr': ['Am2', 'Am', 'it'], 'branchRatio': '0.88', 'after': ['Am', 'A', 'it'],
+         'comment': 'a -- b'},
+        {'op': 'add_transition', 'tr': ['Am2', 'A', 'it'], 'branchRatio': '0.12', 'after': ['Am', 'A', 'it']},
+        {'op': 'set_nuclide_attr', 'nuclide': 'Am2', 'attr': 'halfLife', 'old': '9', 'new': '1.7E-07'}]})
+      ed.write(path)
+      ET.parse(path)                                  # well formed
+      lib = sdxml.Library(path)
+      self.assertEqual([t.key for t in lib.transitions],
+                       [('Am', 'A', 'it'), ('Am2', 'Am', 'it'), ('Am2', 'A', 'it'), ('C', 'B', 'a')])
+      self.assertEqual([t.br for t in lib.transitions_of('Am2')], [0.88, 0.12])
+      self.assertEqual([len(t.products) for t in lib.transitions_of('Am2')], [0, 0])
+      self.assertEqual(lib.half_life('Am2'), 1.7e-7)
+      self.assertEqual(lib.half_life('Am'), 5.0)
+      self.assertIn('<!-- a - - b -->', open(path).read())
+
+  def test_refuses_bad_plans(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      path = self._path(tmp)
+      add = {'op': 'add_transition', 'tr': ['Am2', 'Am', 'it'], 'branchRatio': '1', 'after': ['Am', 'A', 'it']}
+      hl = {'op': 'set_nuclide_attr', 'nuclide': 'Am2', 'attr': 'halfLife', 'old': '9', 'new': '1E-6'}
+      for ops in ([dict(add, tr=['Am', 'A', 'it'])],          # exists
+                  [add, dict(add)],                          # added twice
+                  [dict(add, tr=['Am2', 'Zz', 'it'])],       # no such child
+                  [dict(add, branchRatio='1.2')], [dict(add, branchRatio='x')],
+                  [dict(add, after=['Q', 'A', 'it'])],       # no such anchor
+                  [dict(hl, old='8')],                       # value asserted wrong
+                  [dict(hl, attr='spin', old=None)],         # only existing attributes
+                  [dict(hl, new='0')], [dict(hl, new='abc')],
+                  [hl, dict(hl)],                            # applied twice (checks saw the file as parsed)
+                  [dict(hl, nuclide='Zz')]):
+        ed = xmledit.Editor(path)
+        with self.assertRaises((xmledit.EditError, KeyError), msg=str(ops)):
+          ed.apply({'ops': ops})
+
+
+class XrayPlanIsomerExits(unittest.TestCase):
+  XML = """<?xml version="1.0"?>
+<document xmlns="sandia.decay.xsd">
+	<nuclide atomicNumber="77" halfLife="10" isomerNumber="0" massNumber="187" symbol="Ir187"/>
+	<nuclide atomicNumber="77" halfLife="0.03" isomerNumber="1" massNumber="187" symbol="Ir187m"/>
+	<nuclide atomicNumber="77" halfLife="2" isomerNumber="2" massNumber="187" symbol="Ir187m2"/>
+	<nuclide atomicNumber="78" halfLife="100" isomerNumber="0" massNumber="187" symbol="Pt187"/>
+	<transition branchRatio="0.1" child="Ir187m" mode="ec" parent="Pt187">
+		<electronCapture energy="0" intensity="1"/>
+	</transition>
+	<transition branchRatio="0.1" child="Ir187m2" mode="ec" parent="Pt187">
+		<electronCapture energy="0" intensity="1"/>
+	</transition>
+	<transition branchRatio="1" child="Ir187" mode="it" parent="Ir187m"/>
+	<transition branchRatio="1" child="Ir187" mode="it" parent="Ir187m2">
+		<gamma energy="186.2" intensity="0.2"/>
+	</transition>
+</document>"""
+
+  def test_an_it_exit_without_products_has_no_isomer_share(self):
+    import xray_plan
+    with tempfile.TemporaryDirectory() as tmp:
+      path = os.path.join(tmp, 'x.xml')
+      with open(path, 'w') as f:
+        f.write(self.XML)
+      L = xray_plan.Library(path)
+      self.assertEqual(xray_plan.emitting_its(L, 'Ir187m'), [])
+      self.assertEqual([t.parent for t in xray_plan.emitting_its(L, 'Ir187m2')], ['Ir187m2'])
+      self.assertEqual([f for f in xray_plan.snapshot_files(L) if f[2] == 'g'], [(78, 187, 'g')])
 
 
 class SetXrays(unittest.TestCase):
@@ -488,6 +672,65 @@ class ZipIndex(unittest.TestCase):
       self.assertEqual(idx.find((91, 234), (92, 234), 'b-', 1, 69.54).dsid, '234PA B- DECAY (1.159 M)')
       self.assertEqual(idx.find((91, 234), (92, 234), 'b-', 0, 24120.0).dsid, '234PA B- DECAY (6.70 H)')
       self.assertIsNone(idx.find((91, 234), (92, 234), 'b-', 0, 1.0))       # no state with that half-life
+
+  def test_ec_plus_b_plus_title_and_single_source_preferred(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      with open(os.path.join(tmp, 'ensdf.065'), 'w') as f:
+        # Zn-65's data set is titled "EC+B+ DECAY" (16 data sets are)
+        f.write(rec(' 65CU    65ZN EC+B+ DECAY (243.93 D)') + '\n' + rec(' 65ZN  P ' + '0.0'.ljust(10) + ' ' * 20 + '243.93 D') +
+                '\n' + rec(' 65CU   L 0.0') + '\n\n')
+        # La-132: a mixed-source data set "(4.8 H+24.3 M)" whose parent record is the 4.8 h state, with more gammas
+        # than the single-source one, which has the N record
+        f.write(rec('132BA    132LA EC DECAY (4.8 H+24.3 M)') + '\n' + rec('132LA  P ' + '0.0'.ljust(10) + ' ' * 20 + '4.8 H') +
+                '\n' + rec('132BA  L 0.0') + '\n' + rec('132BA  G 464.5        100') + '\n' +
+                rec('132BA  G 567.1        10') + '\n\n')
+        f.write(rec('132BA    132LA EC DECAY (4.8 H)') + '\n' + rec('132LA  P ' + '0.0'.ljust(10) + ' ' * 20 + '4.8 H') +
+                '\n' + rec('132BA  N 0.76') + '\n' + rec('132BA  L 0.0') + '\n' + rec('132BA  G 464.5        100') +
+                '\n\n')
+      idx = zipindex.Index(tmp)
+      for mode in ('ec', 'b+'):
+        self.assertEqual(idx.find((30, 65), (29, 65), mode, 0, 243.93 * 86400).dsid, '65ZN EC+B+ DECAY (243.93 D)')
+      self.assertEqual(idx.find((57, 132), (56, 132), 'ec', 0, 4.8 * 3600).dsid, '132LA EC DECAY (4.8 H)')
+
+  def test_single_source_wins_over_a_normalized_mixed_one(self):
+    # The two criteria apart: here the mixed set has the N record and the single-source one does not.  A half-life
+    # with an exponent ('1.2E+3 S') is one state; '(1.2E+3 S+5 M)' is two.
+    with tempfile.TemporaryDirectory() as tmp:
+      with open(os.path.join(tmp, 'ensdf.132'), 'w') as f:
+        for title, norm in (('132LA EC DECAY (4.8 H+24.3 M)', True), ('132LA EC DECAY (4.8 H)', False)):
+          f.write(rec('132BA    ' + title) + '\n' + rec('132LA  P ' + '0.0'.ljust(10) + ' ' * 20 + '4.8 H') + '\n' +
+                  (rec('132BA  N 0.76') + '\n' if norm else '') + rec('132BA  L 0.0') + '\n' +
+                  rec('132BA  G 464.5        100') + '\n\n')
+      self.assertEqual(zipindex.Index(tmp).find((57, 132), (56, 132), 'ec', 0, 4.8 * 3600).dsid,
+                       '132LA EC DECAY (4.8 H)')
+    with tempfile.TemporaryDirectory() as tmp:
+      with open(os.path.join(tmp, 'ensdf.100'), 'w') as f:
+        for title, norm in (('100MO    100NB B- DECAY (1.2E+3 S+5 M)', True), ('100MO    100NB B- DECAY (1.2E+3 S)', False)):
+          f.write(rec(title) + '\n' + rec('100NB  P ' + '0.0'.ljust(10) + ' ' * 20 + '1.2E+3 S') + '\n' +
+                  (rec('100MO  N 1.0') + '\n' if norm else '') + rec('100MO  L 0.0') + '\n' +
+                  rec('100MO  G 535.6        100') + '\n\n')
+      self.assertEqual(zipindex.Index(tmp).find((41, 100), (42, 100), 'b-', 0, 1.2e3).dsid,
+                       '100NB B- DECAY (1.2E+3 S)')
+
+
+class StrongLineAndUnquantifiedPlacement(unittest.TestCase):
+  def test_strong_line_takes_the_placement_with_an_intensity(self):
+    # Ag-105: library 344.52 keV (0.414 per decay); ENSDF 344.61 keV RI 1000 (0.42) and 344.51 keV '?' without RI.
+    toy = [rec('105PD    105AG EC DECAY'), rec('105PD  N 0.042        1.0      1.0'), rec('105PD  L 0.0'),
+           rec('105PD  L 306.3'), rec('105PD  L 344.6'), rec('105PD  G 344.61       1000'),
+           rec('105PD  L 650.8'), rec('105PD  G 344.51                                                                ?')]
+    sch = scheme.Scheme(ensdf.Dataset(toy, 'ag105'), 105)
+    lv = g4_levels([(0, '-', 0.0), (3, '-', 306.4), (5, '-', 344.9), (11, '-', 650.9)],
+                   [(5, 0, 344.9), (11, 3, 344.5)])
+    res = placement.place([LibGamma(344.52, 0.414)], sch, lv)
+    self.assertEqual(res[0].p.energy, 344.61)
+    self.assertEqual(self.edges(res), [[(5, 0)]])
+    # a weak line next to the same pair is not pushed off the energy-closest placement
+    res = placement.place([LibGamma(344.52, 0.004)], sch, lv)
+    self.assertEqual(res[0].p.energy, 344.51)
+
+  def edges(self, results):
+    return [[(a, b) for a, b, e in r.edges] for r in results]
 
 
 @unittest.skipUnless(os.path.exists(os.path.join(SNAP, '214PO__214bi_bM_decay.ens')), 'snapshots not fetched')

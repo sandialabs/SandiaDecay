@@ -27,8 +27,11 @@ The new lists carry no a2/a4: run tools/cascade_enrich/enrich_cascade_data on th
 
 Usage:
   coinc_plan.py <ensdf zip|dir> <sandia.decay.xml> <plan.json> [--parents FILE|all] [--report links.tsv]
-                [--apply out.xml]
+                [--evaluable gammas.tsv] [--apply out.xml]
 --parents names a file of parent symbols (whitespace separated; default config/common_nuclides.txt).
+--evaluable lists the gammas whose links this script recomputes (parent, child, mode, energy text, occurrence among
+the transition's gammas of that energy text): a link between two of them is ENSDF's, whatever the edges a later
+enrichment gives the records (a line ENSDF places twice gets one edge, but links from both placements).
 """
 
 import collections
@@ -47,6 +50,14 @@ DEFAULT_G4 = os.environ.get('G4LEVELGAMMADATA',
 THRESHOLD = 1e-6
 SAME_REL = 0.005    # a link within 0.5 % of the regenerated value keeps its current text
 MAX_P = 1.0005      # a kept link above this is not a probability: dropped
+# Lines a decay data set places with no intensity, given their Adopted Levels share of their level's decay (gamma RI
+# per level there): with no flux the level's measured lines look like its whole decay.  La-132 (4.8 h): the 1944.4 keV
+# level emits 816.6 keV (no RI) besides 912.50 and 1479.7 keV, Adopted Levels 100 : 7 : 4; links to 912.5 / 1479.7 keV
+# came out 0.783 / 0.215, about 8x (fifth review).  Giving every such line the flux ENSDF's level balance leaves changed
+# 710 lists in 64 parents and is a separate review.  transition key -> {ENSDF energy: {ENSDF energy: adopted RI}}.
+ADOPTED_SHARES = {
+  ('La132', 'Ba132', 'ec'): {'816.6': {'816.6': 100.0, '912.50': 7.0, '1479.7': 4.0}},
+}
 
 
 def fmt(p):
@@ -121,14 +132,23 @@ class Topology:
     return self.reach(gi.tl, gj.fl) * gj.intensity / self.out[gj.fl]
 
 
-def plan_transition(tr, sch, levels, ops, report, counts):
-  """Ops for one transition.  With no ENSDF scheme (sch None) only broken links are dropped."""
+def plan_transition(tr, sch, levels, ops, report, counts, evaluated=None):
+  """Ops for one transition.  With no ENSDF scheme (sch None) only broken links are dropped.  `evaluated`, if a
+  list, gets (parent, child, mode, energy text, occurrence) of every gamma whose links are recomputed."""
   if sch is None:
     lists, evaluable = {}, set()
   else:
     results = placement.place(tr.gammas, sch, levels, tr.br or 1.0)
+    extra = {}
+    for etext, shares in ADOPTED_SHARES.get(tuple(tr.key), {}).items():
+      p = [q for q in sch.placements if q.g.e.text == etext and q.lvl_i is not None and q.lvl_f is not None]
+      assert len(p) == 1 and p[0].transition is None and not p[0].photon, (tr.key, etext)
+      others = [q for q in sch.placements if q.lvl_i is p[0].lvl_i and q is not p[0]]
+      assert sorted(q.g.e.text for q in others) == sorted(k for k in shares if k != etext), (tr.key, etext)
+      assert all(q.transition for q in others), (tr.key, etext)
+      extra[id(p[0])] = sum(q.transition for q in others) * shares[etext] / sum(shares[q.g.e.text] for q in others)
     lists, _ = coinc.regenerate(_Comp(tr, sch, results), threshold=THRESHOLD,
-                                lib_scale=(tr.br or 1.0) / (sch.ds.BR or 1.0))
+                                lib_scale=(tr.br or 1.0) / (sch.ds.BR or 1.0), extra_transition=extra)
     # Gammas whose links can be evaluated: placed by ENSDF (not uncertain or ambiguous), emitting photons.
     evaluable = {id(r.lg) for r in results
                  if r.p is not None and r.p.lvl_i is not None and r.p.lvl_f is not None
@@ -139,6 +159,9 @@ def plan_transition(tr, sch, levels, ops, report, counts):
   for g in tr.gammas:
     occ_of[id(g)] = occ[g.a['energy']]
     occ[g.a['energy']] += 1
+  if evaluated is not None:
+    evaluated.extend((tr.parent, tr.child, tr.mode, g.a['energy'], occ_of[id(g)])
+                     for g in tr.gammas if id(g) in evaluable)
 
   def select(g):
     op = {'energy': g.a['energy']}
@@ -248,7 +271,7 @@ def plan_transition(tr, sch, levels, ops, report, counts):
 def main(argv):
   args = list(argv)
   opts = {}
-  for flag in ('--parents', '--report', '--apply', '--g4'):
+  for flag in ('--parents', '--report', '--evaluable', '--apply', '--g4'):
     if flag in args:
       i = args.index(flag)
       opts[flag] = args[i + 1]
@@ -264,7 +287,7 @@ def main(argv):
   idx = zipindex.Index(ensdf_src)
   lib = sdxml.Library(xml_path)
   keys = collections.Counter(t.key for t in lib.transitions)
-  ops, report, counts = [], [], collections.Counter()
+  ops, report, counts, evaluated = [], [], collections.Counter(), []
   g4cache = {}
   for tr in lib.transitions:
     if (parents is not None and tr.parent not in parents) or len(tr.gammas) < 2:
@@ -274,7 +297,7 @@ def main(argv):
       continue
     if tr.parent not in lib.nuclides or tr.child not in lib.nuclides:
       counts['transitions with an unknown nuclide (broken links only)'] += 1
-      plan_transition(tr, None, None, ops, report, counts)
+      plan_transition(tr, None, None, ops, report, counts, evaluated)
       continue
     pn, cn = lib.nuclides[tr.parent], lib.nuclides[tr.child]
     cza = (int(cn['atomicNumber']), int(cn['massNumber']))
@@ -282,7 +305,7 @@ def main(argv):
                  int(pn.get('isomerNumber', '0')), lib.half_life(tr.parent))
     if d is None:
       counts['transitions without a decay dataset (broken links only)'] += 1
-      plan_transition(tr, None, None, ops, report, counts)
+      plan_transition(tr, None, None, ops, report, counts, evaluated)
       continue
     if cza not in g4cache:
       try:
@@ -292,7 +315,7 @@ def main(argv):
     levels = g4cache[cza]
     counts['transitions'] += 1
     plan_transition(tr, scheme.Scheme(d.ds, cza[1], alpha_fallback=g4_alpha(levels)), levels, ops, report,
-                    counts)
+                    counts, evaluated)
   with open(plan_path, 'w') as f:
     json.dump({'description': 'Coincidence lists regenerated from ENSDF decay-dataset placements '
                               '(%s); see coinc_plan.py' % os.path.basename(os.path.normpath(ensdf_src)),
@@ -301,6 +324,11 @@ def main(argv):
     with open(opts['--report'], 'w') as f:
       f.write('parent\tchild\tmode\tgamma\tintensity\tpartner\told\tnew\tchange\tadjacent\n')
       for r in report:
+        f.write('\t'.join(str(x) for x in r) + '\n')
+  if '--evaluable' in opts:
+    with open(opts['--evaluable'], 'w') as f:
+      f.write('parent\tchild\tmode\tenergy\toccurrence\n')
+      for r in evaluated:
         f.write('\t'.join(str(x) for x in r) + '\n')
   for k, v in sorted(counts.items()):
     print('  %7d  %s' % (v, k))
